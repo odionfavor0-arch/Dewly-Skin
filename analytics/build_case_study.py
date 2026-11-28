@@ -15,15 +15,16 @@ seg = {s["stage"]: s["count"] for s in S["segments"]}
 flow_rev = sum(r["revenue"] for r in S["revenue_by_source"] if r["source"] not in ("Campaigns", "Direct and organic"))
 lapsed = (seg.get("Lapsed", 0) + seg.get("Inactive", 0)) / T["customers"]
 
-flows = [("Welcome", "Pop-up sign-up", "W", 5), ("Browse recovery", "Viewed, no cart, 60 min", "B", 2),
-         ("Cart recovery", "Cart, no checkout, 60 min", "C", 3), ("Checkout recovery", "Checkout, no order, 60 min", "K", 3),
-         ("Post-purchase", "Order delivered", "P", 5), ("Replenishment", "Days of supply", "R", 2),
-         ("Win-back", "90 days, no order", "X", 3), ("VIP", "$200 in 12 months", "V", 2)]
+flows = [("Welcome + education", "Joins from 5 sources", ["W1", "WP1", "WP2", "WP3", "WB1", "WB2", "WB3", "W5", "N1", "N2", "N3", "N4"]),
+         ("Browse recovery", "Viewed, no cart, 60 min", ["B1", "B2"]), ("Cart recovery", "Cart, no checkout, 60 min", ["C1", "C2", "C3"]),
+         ("Checkout recovery", "Checkout, no order, 60 min", ["K1", "K2", "K3"]), ("Post-purchase", "Order delivered", ["P1", "P2", "P3", "P4", "P5"]),
+         ("Replenishment", "Days of supply", ["R1", "R2"]), ("Win-back", "90 days, no order", ["X1", "X2", "X3"]), ("VIP", "$200 in 12 months", ["V1", "V2"])]
 rows = ""
-for name, trig, pre, n in flows:
-    es = [F[f"{pre}{i}"] for i in range(1, n + 1)]
+for name, trig, ids in flows:
+    es = [F[i] for i in ids]
     sent = sum(e["sent"] for e in es); orders = sum(e["orders"] for e in es); rev = sum(e["revenue"] for e in es)
-    rows += f"<tr><td>{name}</td><td>{trig}</td><td class=n>{n}</td><td class=n>{fmt(sent)}</td><td class=n>{fmt(orders)}</td><td class=n>{usd(rev)}</td><td class=n>${rev/sent:.2f}</td></tr>"
+    rows += f"<tr><td>{name}</td><td>{trig}</td><td class=n>{len(ids)}</td><td class=n>{fmt(sent)}</td><td class=n>{fmt(orders)}</td><td class=n>{usd(rev)}</td><td class=n>${rev/sent:.2f}</td></tr>"
+WM = S["welcome_map"]
 src = "".join(f"<tr><td>{r['source']}</td><td class=n>{fmt(r['orders'])}</td><td class=n>{usd(r['revenue'])}</td><td class=n>{pct(r['revenue']/T['revenue_usd'])}</td></tr>" for r in S["revenue_by_source"])
 w1, r1 = F["W1"], F["R1"]
 
@@ -45,7 +46,7 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <div class="band">
 <p class="muted">Lifecycle marketing case study · Favour Osereme Odion · simulated data, as of {S['as_of']}</p>
 <h1>Dewly Skin: turning a pop-up sign-up into a second order</h1>
-<p>Dewly Skin is a fictional US skincare brand selling seven products at $22 to $79. I designed its email lifecycle (eight flows, 25 emails, each with one job) and built a 24-month simulated dataset to test the system end to end.</p>
+<p>Dewly Skin is a fictional US skincare brand selling seven products at $22 to $79. I designed its email lifecycle (eight flows and 32 emails, each email with one job) and built a 24-month simulated dataset to test the system end to end.</p>
 <div class="kpis">
 <div><b>{fmt(T['customers'])}</b><span>customers from {fmt(T['profiles'])} sign-ups</span></div>
 <div><b>{usd(T['revenue_usd'])}</b><span>delivered revenue, {pct(T['gross_margin'],0)} gross margin</span></div>
@@ -54,18 +55,19 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 </div></div>
 
 <h2>The problem</h2>
-<p>About {pct(T['signup_rate_last_month'])} of visitors join through a 10%-off pop-up. Most come from TikTok, Instagram and Meta ads and arrive curious, not ready to buy. The average first order is ${T['first_order_aov_usd']:.2f}, so the business depends on a second order. That depends on the first product working, and on the customer reordering before it runs out.</p>
+<p>About {pct(T['signup_rate_last_month'])} of site visitors join the list, mostly through a 10%-off pop-up, and more join from quizzes, lead ads, giveaways and live classes. Most visitors come from TikTok, Instagram and Meta ads and arrive curious, not ready to buy. The average first order is ${T['first_order_aov_usd']:.2f}, so the business depends on a second order. That depends on the first product working, and on the customer reordering before it runs out.</p>
 
 <h2>What I built</h2>
 <table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody>{rows}</tbody></table>
 <ul>
-<li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block wireframe and one number to watch.</li>
+<li><b>Paths, not sequences.</b> After email 1, welcome splits on whether the person viewed a product. Product viewers get education and objection handling for that product; everyone else gets help finding their skin concern, then myths and proof. Day 9 splits again by engagement.</li>
+<li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block layout and one number to watch.</li>
 <li><b>Timed from behavior.</b> Post-purchase counts from delivery, replenishment from each product's days of supply, and welcome emails 2 to 5 send at 10am in the subscriber's own timezone.</li>
 <li><b>Higher intent wins.</b> Checkout recovery outranks cart, cart outranks welcome, and welcome outranks browse. Browse recovery is skipped if any email went out in the last 16 hours.</li>
 <li><b>Two discounts only.</b> WELCOME10 for the first order, BACK15 in the last win-back email. Recovery emails answer questions instead.</li>
 </ul>
 
-<div class="pb"></div>
+
 <h2>Results in the simulation</h2>
 <div class="cols"><div>
 <table><thead><tr><th>Source</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Share</th></tr></thead><tbody>{src}</tbody></table>
@@ -73,7 +75,8 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 </div><div>
 <ul>
 <li>Welcome email 1 reaches everyone and earns {usd(w1['revenue'])}, {pct(w1['orders']/w1['sent'],2)} orders per send.</li>
-<li>Welcome emails 2 to 4 each earn under 1% orders per send. The skin quiz (email 3) is worth keeping because it records skin type for {fmt(sum(S['quiz_answers'].values()))} people.</li>
+<li>Welcome branches on behavior. {pct(WM['by_path']['product']['bought']/WM['product_path'])} of people on the product path ordered, against {pct(WM['by_path']['brand']['bought']/WM['brand_path'])} on the brand path. {fmt(WM['switched'])} brand-path people started browsing and switched to the objections email.</li>
+<li>{fmt(sum(S['quiz_answers'].values()))} subscribers have a saved skin concern, from the quiz or a one-tap answer in welcome.</li>
 <li>Replenishment email 1 earns ${r1['revenue']/r1['sent']:.2f} per send, the highest of any email.</li>
 <li>{pct(lapsed,0)} of customers have gone more than 90 days without an order.</li>
 </ul></div></div>
@@ -81,13 +84,14 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <h2>What I would do next</h2>
 <ul>
 <li>Move effort to retention: replenishment by skin type, and a second win-back path for customers with two or more orders.</li>
-<li>Test the skin quiz as welcome email 2, so every later email can use skin type sooner.</li>
+<li>Ask for the skin concern in welcome email 1, so more people reach the product path sooner.</li>
+<li>Build the hidden-buyer flow for the subscribers who visited 3 or more times in 9 days without ordering.</li>
 <li>Test a 4-hour cart reminder against 60 minutes before adding more cart emails.</li>
 <li>Keep a 10% holdout on welcome and win-back to measure what the flows add, not just what they are credited with.</li>
 </ul>
 
 <h2>How the data was built</h2>
-<p>A Python script follows each subscriber through time: the pop-up visit, welcome emails, abandoned carts, first order, delivery, review, reorder and win-back. Because it simulates people instead of filling columns at random, the tables agree with each other. 32 automated checks confirm it: no order before sign-up, gross profit equals revenue minus product cost on every order, every lifecycle stage follows its rule, and every number on the site matches the CSV files.</p>
+<p>A Python script follows each subscriber through time: the pop-up visit, welcome emails, abandoned carts, first order, delivery, review, reorder and win-back. 35 automated checks confirm it: no order before sign-up, gross profit equals revenue minus product cost on every order, every lifecycle stage follows its rule, and every number on the site matches the CSV files.</p>
 <p class="muted">All data is simulated. Rates are assumptions, not observed results or benchmarks. Ad spend is not modelled, so no ROAS or CAC is reported. No live Klaviyo account is connected; the repository includes a Klaviyo build plan.</p>
 </body></html>"""
 

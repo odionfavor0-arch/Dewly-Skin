@@ -8,19 +8,20 @@ A complete email lifecycle system for **Dewly Skin**, a fictional US direct-to-c
 
 | Part | Where | What it shows |
 |---|---|---|
-| Website | `src/` (React + Vite) | Overview, all eight flows with an email blueprint per email, customer segments, a profile explorer, revenue by source, a welcome-flow calculator and sized A/B tests |
-| Flow specs | `docs/flow-specifications.md` | Trigger, entry, exits, rules, timing, goal, subject, preview text and wireframe for all 25 emails, with their results in the data. Generated from `src/flows.js`, so it always matches the site |
+| Website | `src/` (React + Vite) | Overview, an animated welcome-flow map where dots are subscribers, all eight flows with an email blueprint per email, customer segments, a profile explorer, revenue by source, a welcome-flow calculator and sized A/B tests |
+| Flow specs | `docs/flow-specifications.md` | Trigger, entry, exits, rules, timing, goal, subject, preview text and wireframe for all 32 emails, with their results in the data. Generated from `src/flows.js`, so it always matches the site |
 | Data generator | `analytics/python/generate_data.py` | Simulates each subscriber through time: pop-up visit, welcome emails, abandoned carts, first order, delivery, review, reorder, win-back, VIP |
-| Validation | `analytics/python/validate.py` | 32 checks the data must pass, for example no order before sign-up and gross profit = revenue − product cost |
+| Validation | `analytics/python/validate.py` | 35 checks the data must pass, for example no order before sign-up and gross profit = revenue − product cost |
 | SQL | `analytics/sql/core_queries.sql` | Revenue by source, email funnels, 9-day conversion by sign-up month, repeat rate by cohort, RFM segments, cart-to-order timing |
 | Data | `data/` | Eight CSV tables plus `dewly_skin.sqlite` |
+| Media | `docs/media/` | GIFs and a video of the welcome flow animation, for posts and presentations |
 | Docs | `docs/` | Strategy, Klaviyo build plan, data dictionary, testing plan, governance, deployment, case study (PDF) |
 
 ## The eight flows
 
 | Flow | Trigger | Emails | Job |
 |---|---|---|---|
-| Welcome | Pop-up sign-up | 5 over 7 days | First order within 9 days, using WELCOME10 |
+| Welcome | Joins the list from any of 5 sources | 8 emails on two paths (product or brand), then a 4-email education track | First order within 9 days; keep teaching the ones not ready yet |
 | Browse recovery | Product view, no cart for 60 min | 2 | Bring back browsers, with no discount |
 | Cart recovery | Cart, no checkout for 60 min | 3 | Recover the cart |
 | Checkout recovery | Checkout, no order for 60 min | 3 | Remove the last doubt about shipping or returns |
@@ -32,16 +33,16 @@ A complete email lifecycle system for **Dewly Skin**, a fictional US direct-to-c
 ## Headline numbers (simulated)
 
 - 5,000 customers from 26,525 pop-up sign-ups over 24 months
-- 4.1% pop-up sign-up rate, 42,059 visitors in October 2026
-- $387,182 delivered revenue at a 70% gross margin after product cost
-- Flows bring in 40% of revenue; the welcome flow alone brings in $81,767
+- 4.0% sign-up rate, 41,946 visitors in October 2026
+- $373,354 delivered revenue at a 70% gross margin after product cost
+- Flows bring in 46% of revenue; the welcome flow and its education track bring in $101,452
 - 30% of customers ordered more than once
 
 ## Run it
 
 ```bash
 npm install
-npm run data      # rebuild the dataset and run all 32 checks (needs Python 3.11+, pandas, numpy)
+npm run data      # rebuild the dataset and run all 35 checks (needs Python 3.11+, pandas, numpy)
 node analytics/build_flow_docs.mjs   # regenerate docs/flow-specifications.md
 npm run dev       # local site
 npm run build     # production build in dist/

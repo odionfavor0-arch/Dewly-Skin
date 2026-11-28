@@ -114,6 +114,14 @@ def main():
     perf_rev = perf.groupby("email_id").revenue_usd.sum()
     check("revenue credited to emails matches the orders table",
           (src_rev.reindex(perf_rev.index, fill_value=0) - perf_rev).abs().max() < 1)
+    # welcome flow structure
+    w_ids = perf[perf.flow == "welcome"].email_id.unique()
+    check("welcome uses the branching emails (W1, WP1-3, WB1-3, W5)", set(w_ids) == {"W1", "WP1", "WP2", "WP3", "WB1", "WB2", "WB3", "W5"})
+    check("every profile that reached the split took exactly one path",
+          set(prof.welcome_path.fillna("").unique()) <= {"", "product", "brand"})
+    rec = orders[(orders.source == "browse")]
+    rs = rec.customer_id.map(p.signed_up_at)
+    check("no browse-recovery order inside the 9-day welcome window", ((rec.ordered_at - rs).dt.days >= 9).all())
     unsub = prof.dropna(subset=["unsubscribed_at"])
     check("unsubscribed profiles have email_consent = False", (~unsub.email_consent).all())
 

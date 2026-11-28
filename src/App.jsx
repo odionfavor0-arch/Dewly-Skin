@@ -3,6 +3,7 @@ import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Legend, Cart
 import S from './data/summary.json'
 import PROFILES from './data/profiles_sample.json'
 import { FLOWS } from './flows.js'
+import { WelcomeDiagram, WelcomeSources, WELCOME_NUMBERS } from './WelcomeFlow.jsx'
 
 const fmt = n => Math.round(n).toLocaleString('en-US')
 const usd = n => '$' + fmt(n)
@@ -127,6 +128,12 @@ function Flows({ hash }) {
   const [sel, setSel] = useState(0)
   useEffect(() => setSel(0), [flow.key])
   const e = flow.emails[Math.min(sel, flow.emails.length - 1)]
+  const chips = (
+    <div className="chips" role="group" aria-label="Choose a flow">
+      {FLOWS.map(f => <button key={f.key} className="chip" aria-pressed={f.key === flow.key} onClick={() => { location.hash = 'flow-' + f.key }}>{f.name}</button>)}
+    </div>
+  )
+  if (flow.branching) return <>{chips}<WelcomeView flow={flow} /></>
   const flowTotals = flow.emails.reduce((a, x) => { const p = PERF[x.id]; return { sent: a.sent + p.sent, orders: a.orders + p.orders, revenue: a.revenue + p.revenue } }, { sent: 0, orders: 0, revenue: 0 })
   return (
     <>
@@ -195,14 +202,88 @@ function EmailPanel({ e, i }) {
 }
 
 function Block({ b: [k, t, s] }) {
-  if (k === 'pair' || k === 'trio') return (
+  if (k === 'pair' || k === 'trio' || k === 'row4') return (
     <div>
-      <div className={k === 'pair' ? 'row2' : 'row3'}>{t.split('|').map(x => <div key={x} className="blk small"><b>{x}</b></div>)}</div>
+      <div className={k === 'pair' ? 'row2' : k === 'row4' ? 'row4' : 'row3'}>{t.split('|').map(x => <div key={x} className="blk small"><b>{x}</b></div>)}</div>
       {s && <div className="note" style={{ textAlign: 'center', marginTop: 2 }}>{s}</div>}
     </div>
   )
   const cls = { hero: 'blk hero', code: 'blk code', cta: 'blk cta', pre: 'blk small', logo: 'blk small', foot: 'blk small' }[k] || 'blk'
   return <div className={cls}><b>{t}</b>{s && <span>{s}</span>}</div>
+}
+
+/* ---------------------------------------------------------------- welcome, branching */
+const PATH_GROUPS = [
+  ['all1', 'Everyone', 'The first email goes to every new subscriber, two minutes after they join.', ['W1']],
+  ['product', 'Product path', 'For people who viewed a product by day 1. They already have something in mind, so these emails teach and answer doubts about that product.', ['WP1', 'WP2', 'WP3']],
+  ['brand', 'Brand path', 'For people who have not browsed yet. These emails find their skin concern and build trust before selling. If they start browsing after day 1, they jump to the objections email.', ['WB1', 'WB2', 'WB3']],
+  ['all2', 'Both paths meet', 'Everyone still without an order gets the deadline reminder.', ['W5']],
+  ['nurture', 'Education track, after day 9', 'For people who clicked or browsed but did not buy. One email a week, then they move to regular campaigns.', ['N1', 'N2', 'N3', 'N4']],
+]
+function WelcomeView({ flow }) {
+  const [picked, setPicked] = useState('W1')
+  const { M, ORDERED, pSwitch } = WELCOME_NUMBERS
+  const byId = Object.fromEntries(flow.emails.map(e => [e.id, e]))
+  const pick = id => { setPicked(id); document.getElementById('email-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'center' }) }
+  return (
+    <>
+      <h2>Welcome: two paths, decided by what each subscriber does</h2>
+      <p>Nobody gets "email 2" just because a day passed. After the first email, the flow checks behavior. People who looked at a product get emails about that product and its objections. People who didn't get help finding their skin concern, then myths and proof. On day 9 the flow splits again by engagement. {fmt(ORDERED)} of {fmt(M.entered)} subscribers ({pct(ORDERED / M.entered)}) ordered within the flow and its education track.</p>
+      <div className="facts">
+        <div className="card"><h3>Entry and trigger</h3><p style={{ margin: 0 }}>{flow.trigger}</p><div style={{ marginTop: 10 }}><WelcomeSources /></div></div>
+        <div className="card"><h3>Filters</h3><p>{flow.entry}</p><p style={{ margin: 0 }}>{flow.filter}</p><h3 style={{ marginTop: 12 }}>Exits</h3><ul>{flow.exits.map(x => <li key={x}>{x}</li>)}</ul></div>
+        <div className="card"><h3>Frequency, timing and priority</h3><ul>{flow.rules.map(x => <li key={x}>{x}</li>)}</ul></div>
+      </div>
+      <WelcomeDiagram onPick={pick} picked={picked} />
+      <h2 style={{ marginTop: 34 }}>Every email, by path</h2>
+      <p>Each email has one goal. Tap "Show the layout" for the block-by-block layout.</p>
+      {PATH_GROUPS.map(([k, title, note, ids]) => (
+        <section key={k} style={{ marginBottom: 22 }}>
+          <h3 style={{ fontSize: 20 }}>{title}</h3>
+          <p className="note" style={{ fontSize: 15 }}>{note}</p>
+          <div className="grid2">{ids.map(id => <EmailCard key={id} e={byId[id]} on={picked === id} />)}</div>
+        </section>
+      ))}
+    </>
+  )
+}
+
+function EmailCard({ e, on }) {
+  const [open, setOpen] = useState(false)
+  const [variant, setVariant] = useState('popup')
+  const p = PERF[e.id]
+  const rate = { click: p.clicked / p.sent, order: p.orders / p.sent }[e.target.metric]
+  const wire = variant === 'quiz' && e.wireQuiz ? e.wireQuiz : e.wire
+  return (
+    <div className="card" id={'email-' + e.id} style={on ? { borderColor: 'var(--teal)', boxShadow: '0 0 0 2px var(--teal)' } : undefined}>
+      <span className="tag">{e.when}</span><span className={'tag' + (rate >= e.target.value ? '' : ' warn')}>{rate >= e.target.value ? 'Meets target' : 'Below target'}</span>
+      <h3>{e.name}</h3>
+      <dl className="meta">
+        <dt>Goal</dt><dd>{e.goal}</dd>
+        <dt>Who gets it</dt><dd>{e.who}</dd>
+        <dt>Subject</dt><dd>{e.subject}</dd>
+        <dt>Preview</dt><dd>{e.preview}</dd>
+        <dt>Watch</dt><dd>{e.watch} Target {pct(e.target.value)}, actual {pct(rate, 2)}.</dd>
+      </dl>
+      <div className="nums">
+        <div><b>{fmt(p.sent)}</b><span>sent</span></div>
+        <div><b>{pct(p.clicked / p.sent, 2)}</b><span>clicked</span></div>
+        <div><b>{fmt(p.orders)}</b><span>orders</span></div>
+      </div>
+      {e.wire.length > 0 && <button className="chip" onClick={() => setOpen(x => !x)} aria-expanded={open}>{open ? 'Hide the layout' : 'Show the layout'}</button>}
+      {open && (
+        <div className="wire" style={{ marginTop: 12 }}>
+          {e.wireQuiz && (
+            <div className="chips" role="group" aria-label="Layout version" style={{ marginBottom: 10 }}>
+              <button className="chip" aria-pressed={variant === 'popup'} onClick={() => setVariant('popup')}>Joined from the pop-up</button>
+              <button className="chip" aria-pressed={variant === 'quiz'} onClick={() => setVariant('quiz')}>Joined from the quiz: breakouts</button>
+            </div>
+          )}
+          <div className="email">{wire.map((b, k) => <Block key={k} b={b} />)}</div>
+        </div>
+      )}
+    </div>
+  )
 }
 
 /* ---------------------------------------------------------------- customers */
@@ -415,7 +496,7 @@ const CHECKS = ['Exactly 5,000 customers', 'No order or event before sign-up', '
 function DataMethod() {
   return (
     <>
-      <h2>Every number is calculated from one simulated dataset, and 32 checks run before the site is built</h2>
+      <h2>Every number is calculated from one simulated dataset, and 35 checks run before the site is built</h2>
       <p>A Python script follows each subscriber through time: the pop-up visit, the welcome emails, abandoned carts, the first order, delivery, reviews, reorders, win-back. Because it simulates people rather than filling columns at random, the tables agree with each other.</p>
       <div className="grid2" style={{ marginBottom: 18 }}>
         <div className="card">

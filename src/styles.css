@@ -128,3 +128,30 @@ footer { font-size: 14px; color: var(--mut); }
   .stack td::before { content: attr(data-l); float: left; width: 9em; margin-left: -9em; color: var(--mut); font-size: 13px; }
 }
 @media (prefers-reduced-motion: no-preference) { .panel { animation: in .25s ease; } @keyframes in { from { opacity: .4 } } }
+
+.row4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.wf { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(12px, 2vw, 22px); }
+.wf-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.wf-scrub { display: grid; gap: 4px; margin-bottom: 10px; font-weight: 600; color: var(--ink); }
+.wf-scrub input { accent-color: var(--teal); width: 100%; min-height: 32px; padding: 0; }
+.wf-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.wf-svg { width: 100%; height: auto; display: block; max-width: 620px; }
+.wf-side { position: sticky; top: 16px; }
+.wf-side ul { list-style: none; padding: 0; margin: 6px 0 0; font-size: 14px; }
+.wf-side li { margin: 4px 0; }
+.wf-side time { color: var(--mut); font-variant-numeric: tabular-nums; margin-right: 6px; white-space: nowrap; }
+.story { border-left: 4px solid; padding: 4px 0 8px 12px; margin: 0 0 12px; border-radius: 0; }
+.wfn rect { stroke-width: 1.4; }
+.wfn .t { font-size: 12.5px; font-weight: 700; fill: var(--ink); }
+.wfn .s { font-size: 10.5px; fill: var(--mut); }
+.wfn-entry rect { fill: var(--ink); stroke: var(--ink); } .wfn-entry .t, .wfn-entry .s { fill: var(--bg); }
+.wfn-filter rect { fill: var(--blush2); stroke: var(--stone); stroke-dasharray: 4 3; }
+.wfn-email rect { fill: var(--card); stroke: var(--teal); }
+.wfn-email { cursor: pointer; } .wfn-email:hover rect, .wfn-email.on rect { fill: var(--tealbg); stroke-width: 2.4; }
+.wfn-email:focus-visible { outline: none; } .wfn-email:focus-visible rect { stroke-width: 3; }
+.wfn-wait rect { fill: var(--bg); stroke: var(--line); } .wfn-wait .t { font-weight: 500; font-size: 11.5px; fill: var(--mut); }
+.wfn-split rect { fill: var(--blush); stroke: var(--plum); }
+.wfn-out rect { fill: var(--blush2); stroke: var(--plum); }
+@media (max-width: 900px) { .wf-grid { grid-template-columns: 1fr; } .wf-side { position: static; } }
+.wf-swipe { display: none; }
+@media (max-width: 600px) { .wf-svgwrap { overflow-x: auto; margin: 0 -12px; padding: 0 12px; } .wf-svg { min-width: 540px; } .wf-swipe { display: block; } }

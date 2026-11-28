@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install pandas numpy
-      - name: Rebuild the dataset and run the 32 checks
+      - name: Rebuild the dataset and run the 35 checks
         run: python analytics/python/generate_data.py && python analytics/python/validate.py
       - uses: actions/setup-node@v4
         with: { node-version: 20 }

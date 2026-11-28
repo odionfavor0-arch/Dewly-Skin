@@ -63,13 +63,20 @@ SKIN_TYPES = (["dry", "oily", "combination", "sensitive"], [0.32, 0.26, 0.34, 0.
 # Each flow email: id, name, delay rule, open rate, click rate (of recipients),
 # share of clicks that order. Delays are applied by the simulation below.
 FLOWS = {
+    # Welcome is a branching flow: W1 for everyone, then a product path (viewed a
+    # product) or a brand path (has not), both ending in W5. See welcome() below.
     "welcome": [
-        ("W1", "Your code", 0.58, 0.120, 0.25),
-        ("W2", "Why Dewly", 0.44, 0.040, 0.20),
-        ("W3", "Skin quiz", 0.41, 0.050, 0.18),
-        ("W4", "Proof", 0.38, 0.035, 0.20),
-        ("W5", "Last call", 0.42, 0.060, 0.28),
+        ("W1", "Your code and where to start", 0.58, 0.120, 0.25),
+        ("WP1", "Meet the product you looked at", 0.52, 0.090, 0.22),
+        ("WP2", "Will it work on my skin?", 0.50, 0.080, 0.26),
+        ("WP3", "Reviews from skin like yours", 0.47, 0.070, 0.25),
+        ("WB1", "Your routine starts here", 0.45, 0.060, 0.15),
+        ("WB2", "Five skincare myths", 0.41, 0.040, 0.12),
+        ("WB3", "Real results, real timelines", 0.38, 0.035, 0.16),
+        ("W5", "Last call", 0.43, 0.065, 0.28),
     ],
+    "nurture": [("N1", "Routine basics: the order matters", 0.36, 0.035, 0.10), ("N2", "Ingredients 101", 0.34, 0.030, 0.10),
+                ("N3", "SPF, every day, even indoors?", 0.33, 0.030, 0.10), ("N4", "Your questions, answered", 0.32, 0.030, 0.12)],
     "browse": [("B1", "Still thinking about it?", 0.45, 0.060, 0.30), ("B2", "How it works on skin like yours", 0.40, 0.040, 0.28)],
     "cart": [("C1", "Your cart is saved", 0.52, 0.120, 0.45), ("C2", "Questions before you buy?", 0.46, 0.070, 0.45),
              ("C3", "Still here for 24 more hours", 0.42, 0.050, 0.45)],
@@ -88,6 +95,11 @@ FLOWS = {
 # real order rate; the export computes it from what actually happened).
 FLOW_EMAIL = {e[0]: (flow, e) for flow, emails in FLOWS.items() for e in emails}
 
+SOURCES = [  # sign-up source, share, intent multiplier
+    ("popup", 0.55, 1.0), ("quiz", 0.15, 1.3), ("social_lead_ad", 0.15, 0.8), ("giveaway", 0.10, 0.5), ("webinar", 0.05, 1.4),
+]
+CONCERNS = (["breakouts", "dryness", "dullness", "sensitivity"], [0.30, 0.30, 0.22, 0.18])
+CONCERN_PRODUCT = {"breakouts": "P06", "dryness": "P03", "dullness": "P05", "sensitivity": "P02"}
 VIP_TIERS = [(200, "VIP"), (100, "Insider"), (0, "Member")]
 REFUND_RATE, CANCEL_RATE = 0.025, 0.012
 
@@ -234,46 +246,133 @@ class Sim:
 
     # ---------------------------------------------------------------- welcome
     def welcome(self, c: dict) -> dict | None:
-        tz = c["tz"]
-        t0 = c["signed_up_at"]
-        self.events.append((c["id"], t0 - timedelta(minutes=int(self.rng.integers(1, 6))), "viewed_product",
-                            str(self.rng.choice(self.pids, p=self.pw)), "signup session"))
-        self.events.append((c["id"], t0, "subscribed", "", c["channel"]))
-        plan = [t0 + timedelta(minutes=2)] + [self.at_local(t0, tz, d) for d in (1, 3, 5, 7)]
-        pause_until = None
-        last_email = None
-        for k, (eid, _, op, ctr, conv) in enumerate(FLOWS["welcome"]):
-            t = plan[k]
-            if pause_until and t < pause_until:
-                t = pause_until
+        """Branching welcome flow.
+
+        W1 (2 min) -> wait to 10am next day -> split: viewed a product since joining?
+          yes: WP1 product education (day 1) -> WP2 objections (day 3) -> WP3 reviews (day 5)
+          no:  WB1 routine (day 1) -> split: viewed since? yes -> WP2, WP3 / no -> WB2 myths (day 3) -> WB3 proof (day 5)
+        -> W5 last call (day 7) -> code expires day 9 -> split on engagement:
+          3+ product views: hidden-buyer segment (gets the education track until that flow is built)
+          clicked or viewed: education nurture N1-N4, weekly from day 14
+          nothing: no more flow emails, low-frequency campaigns
+        Exits: an order (any time). Cart/checkout recovery pauses welcome 24 hours.
+        Browse recovery is suppressed while someone is in welcome: the product path covers it.
+        """
+        tz, t0, rng = c["tz"], c["signed_up_at"], self.rng
+        wf = c["wf"]
+        wf.update(path="", switched=False, outcome="", bought_email="", views=0, visits=0, clicks=0, high_intent=False)
+        first_view = c["concern"] and CONCERN_PRODUCT[c["concern"]] or str(rng.choice(self.pids, p=self.pw))
+        self.events.append((c["id"], t0 - timedelta(minutes=int(rng.integers(1, 6))), "viewed_product", first_view, "signup session"))
+        self.events.append((c["id"], t0, "subscribed", "", c["source"]))
+        if c["concern"]:
+            self.events.append((c["id"], t0, "answered_quiz", "", c["concern"]))
+        state = {"pause": None, "last": None, "viewed": [], "order": None}
+        mult = c["intent"]
+
+        def views(pids, t):
+            if pids:
+                wf["visits"] += 1  # one site visit, however many products were viewed
+            for p in pids:
+                state["viewed"].append((t, p))
+            wf["views"] = len(state["viewed"])
+
+        def organic(t_from, t_to, p):
+            """Chance the person comes back to the site on their own between two emails."""
+            if rng.random() < p * mult and t_to > t_from:
+                tv = t_from + (t_to - t_from) * float(rng.uniform(0.1, 0.9))
+                tv, v = self.browse(c["id"], tv, 0.9)
+                views(v, tv)
+
+        def email(eid, t):
+            """Send one welcome email. Returns True if the flow should stop (ordered)."""
+            if state["pause"] and t < state["pause"]:
+                t = state["pause"]
             if not self.can_email(c, t):
-                break
-            opened = self.rng.random() < op
-            clicked = opened and self.rng.random() < ctr / op
-            last_email = t
-            if eid == "W3" and clicked:
-                skin = str(self.rng.choice(SKIN_TYPES[0], p=SKIN_TYPES[1]))
-                c["skin_type"] = skin
-                self.events.append((c["id"], t + timedelta(minutes=1), "answered_quiz", "", skin))
+                wf["outcome"] = "unsubscribed"
+                return True
+            flow = "nurture" if eid.startswith("N") else "welcome"
+            _, (_, _, op, ctr, conv) = FLOW_EMAIL[eid]
+            boost = mult * (1.25 if wf["path"] == "product" and eid in ("W5",) else 1.0)
+            opened = rng.random() < op
+            clicked = opened and rng.random() < min(0.95, ctr * min(boost, 1.4)) / op
+            state["last"] = t
             if not clicked:
-                self.sends.append((c["id"], "welcome", eid, t, opened, False, False, 0.0))
-                continue
-            ts = t + timedelta(minutes=int(self.rng.integers(1, 20)))
-            if self.rng.random() < conv:
-                ts, _ = self.browse(c["id"], ts, 0.8)
-                o = self.place_order(c, ts + timedelta(minutes=int(self.rng.integers(2, 25))), "welcome", eid)
+                self.sends.append((c["id"], flow, eid, t, opened, False, False, 0.0))
+                return False
+            wf["clicks"] += 1
+            if eid == "WB1" and not c["concern"]:
+                c["concern"] = str(rng.choice(CONCERNS[0], p=CONCERNS[1]))
+                self.events.append((c["id"], t + timedelta(minutes=1), "answered_quiz", "", c["concern"]))
+            ts = t + timedelta(minutes=int(rng.integers(1, 20)))
+            if rng.random() < min(0.9, conv * boost):
+                # on the product path they buy the product they kept coming back to
+                basket = [state["viewed"][-1][1]] if (eid.startswith("WP") or (eid == "W5" and wf["path"] == "product")) and state["viewed"] else None
+                ts, v = self.browse(c["id"], ts, 0.8)
+                views(v, ts)
+                src = "nurture" if flow == "nurture" else "welcome"
+                o = self.place_order(c, ts + timedelta(minutes=int(rng.integers(2, 25))), src, eid, basket)
                 ok = o["status"] == "delivered"
-                self.sends.append((c["id"], "welcome", eid, t, True, True, ok, o["revenue_usd"] if ok else 0.0))
+                self.sends.append((c["id"], flow, eid, t, True, True, ok, o["revenue_usd"] if ok else 0.0))
                 if ok:
-                    return o
-                continue
-            self.sends.append((c["id"], "welcome", eid, t, True, True, False, 0.0))
+                    state["order"], wf["bought_email"], wf["outcome"] = o, eid, "bought"
+                    return True
+                return False
+            self.sends.append((c["id"], flow, eid, t, True, True, False, 0.0))
             t_end, intent, prods = self.session_with_intent(c, ts, 0.30, 0.55)
-            o, trig = self.abandon(c, t_end, intent, prods, True, last_email)
-            if o and o["status"] != "cancelled":
-                return o
-            if trig and intent in ("cart", "checkout"):
-                pause_until = trig + timedelta(hours=24)
+            views(prods, ts)
+            if intent in ("cart", "checkout"):
+                o, trig = self.abandon(c, t_end, intent, prods, True, state["last"])
+                if o and o["status"] != "cancelled":
+                    state["order"], wf["outcome"], wf["bought_email"] = o, "bought", intent
+                    return True
+                if trig:
+                    state["pause"] = trig + timedelta(hours=24)
+            return False
+
+        d = lambda day: self.at_local(t0, tz, day)
+        if email("W1", t0 + timedelta(minutes=2)):
+            return state["order"]
+        organic(t0 + timedelta(minutes=30), d(1), 0.22)
+        wf["path"] = "product" if state["viewed"] else "brand"
+        if wf["path"] == "product":
+            seq = [("WP1", 1), ("WP2", 3), ("WP3", 5)]
+            for k, (eid, day) in enumerate(seq):
+                if email(eid, d(day)):
+                    return state["order"]
+                if k < len(seq) - 1:
+                    organic(d(day), d(seq[k + 1][1]), 0.16)
+        else:
+            if email("WB1", d(1)):
+                return state["order"]
+            organic(d(1), d(3), 0.12)
+            if state["viewed"]:
+                wf["switched"] = True
+                for eid, day in (("WP2", 3), ("WP3", 5)):
+                    if email(eid, d(day)):
+                        return state["order"]
+            else:
+                if email("WB2", d(3)):
+                    return state["order"]
+                organic(d(3), d(5), 0.10)
+                if email("WB3", d(5)):
+                    return state["order"]
+        organic(d(5), d(7), 0.10)
+        if email("W5", d(7)):
+            return state["order"]
+        organic(d(7), d(9), 0.06)
+        # day 9: code expires, split on engagement
+        if wf["visits"] >= 3:
+            wf["outcome"], wf["high_intent"] = "hidden_buyer", True
+        elif wf["clicks"] > 0 or wf["views"] > 0:
+            wf["outcome"] = "nurture"
+        else:
+            wf["outcome"] = "unengaged"
+            return None
+        for eid, day in (("N1", 14), ("N2", 21), ("N3", 28), ("N4", 35)):
+            if email(eid, d(day)):
+                if state["order"]:
+                    wf["outcome"] = "bought_nurture"
+                return state["order"]
         return None
 
     # ---------------------------------------------------------------- after the first order
@@ -405,7 +504,10 @@ def build_profiles(rng):
             unsub = t0 + timedelta(days=float(rng.exponential(30 * 40)))
             code_exp = datetime.combine((t0.astimezone(tz) + timedelta(days=9)).date(),
                                         datetime.max.time().replace(microsecond=0), tzinfo=tz).astimezone(timezone.utc)
+            src = SOURCES[rng.choice(len(SOURCES), p=[x[1] for x in SOURCES])]
+            concern = str(rng.choice(CONCERNS[0], p=CONCERNS[1])) if src[0] == "quiz" else ""
             profiles.append(dict(id=f"C{pid:05d}", signed_up_at=t0, state=s[0], tz=tz, tz_name=s[2], channel=ch[0],
+                                 source=src[0], intent=src[2], concern=concern, wf={},
                                  propensity=ch[4], unsub_at=unsub, code_expires=code_exp, orders=0,
                                  last_order=t0, skin_type="", sms=bool(rng.random() < 0.31)))
     return profiles
@@ -429,7 +531,7 @@ def run():
     # buyers rises smoothly with k and k can be solved to hit exactly 5,000.
     cand = [c for c in profiles if c["orders"] == 0]
     u = rng.random(len(cand))
-    delay = rng.exponential(75, len(cand)) + 9
+    delay = rng.exponential(75, len(cand)) + 36
     t_first = [c["signed_up_at"] + timedelta(days=float(d)) for c, d in zip(cand, delay)]
     eligible = [t < AS_OF and t < c["unsub_at"] + timedelta(days=60) for c, t in zip(cand, t_first)]
     prop = np.array([c["propensity"] for c in cand]) * 0.14
@@ -535,7 +637,8 @@ def export(profiles, sim):
                  timezone=c["tz_name"], acquisition_channel=dict((x[0], x[1]) for x in CHANNELS)[c["channel"]],
                  signed_up_at=c["signed_up_at"], email_consent=bool(c["unsub_at"] > AS_OF),
                  unsubscribed_at=c["unsub_at"] if c["unsub_at"] <= AS_OF else pd.NaT,
-                 sms_consent=c["sms"], skin_type=c["skin_type"] or "")
+                 sms_consent=c["sms"], signup_source=c["source"], skin_concern=c["concern"],
+                 welcome_path=c["wf"].get("path", ""), welcome_outcome=c["wf"].get("outcome", ""))
         if c["id"] in g.index:
             x = g.loc[c["id"]]
             days = (AS_OF - x.last_order_at).days
@@ -623,6 +726,68 @@ def export(profiles, sim):
           f"{len(ev):,} events, {len(sends):,} flow emails")
 
 
+def welcome_map(prof, orders, sends):
+    """Counts for every box and arrow of the welcome flow diagram."""
+    w = prof
+    ok = orders[orders.status != "cancelled"]
+    first = ok.sort_values("ordered_at").groupby("customer_id").first()
+    m = {"entered": int(len(w)), "sources": {k: int(v) for k, v in w.signup_source.value_counts().items()}}
+    bought = w[w.welcome_outcome.isin(["bought", "bought_nurture"])]
+    fe = first.reindex(bought.customer_id)
+    m["bought_w1"] = int(((w.welcome_path == "") & (w.welcome_outcome == "bought")).sum())
+    m["reached_split"] = int((w.welcome_path != "").sum())
+    m["product_path"] = int((w.welcome_path == "product").sum())
+    m["brand_path"] = int((w.welcome_path == "brand").sum())
+    sw = sends[sends.flow == "welcome"]
+    by_path = {}
+    for path in ("product", "brand"):
+        ids = set(w[w.welcome_path == path].customer_id)
+        b = w[(w.welcome_path == path) & (w.welcome_outcome == "bought")]
+        by_path[path] = dict(people=len(ids), bought=int(len(b)))
+    m["by_path"] = by_path
+    m["switched"] = int(sends[(sends.email_id == "WP2")].customer_id.isin(set(w[w.welcome_path == "brand"].customer_id)).sum())
+    out = w.welcome_outcome.value_counts()
+    m["outcomes"] = {k: int(out.get(k, 0)) for k in ["bought", "hidden_buyer", "nurture", "unengaged", "bought_nurture", "unsubscribed"]}
+    # where the day-9 groups went: hidden buyers and nurture both get N1-N4; some of them buy there
+    m["bought_in_nurture_from"] = {k: int(v) for k, v in w[w.welcome_outcome == "bought_nurture"].welcome_path.value_counts().items()}
+    cnt = sends.groupby("email_id").agg(sent=("customer_id", "size"), orders=("ordered", "sum"))
+    m["emails"] = {k: dict(sent=int(r.sent), orders=int(r.orders)) for k, r in cnt.iterrows() if k.startswith(("W", "N"))}
+    recov = orders[(orders.source.isin(["cart", "checkout"])) & orders.customer_id.isin(set(w[w.welcome_outcome == "bought"].customer_id)) & (orders.order_number == 1)]
+    m["bought_via_recovery"] = int(len(recov))
+    return m
+
+
+def welcome_stories(prof, orders, ev, sends):
+    """Pick three real profiles from the data to follow through welcome."""
+    rng = np.random.default_rng(11)
+    o1 = orders[(orders.order_number == 1) & (orders.status == "delivered")].set_index("customer_id")
+    p = prof.set_index("customer_id")
+    def mins(cid):
+        return (pd.Timestamp(o1.loc[cid, "ordered_at"]) - pd.Timestamp(p.loc[cid, "signed_up_at"])).total_seconds() / 60
+    a = [c for c in prof[(prof.signup_source == "popup") & (prof.welcome_outcome == "bought") & (prof.welcome_path == "")].customer_id
+         if c in o1.index and o1.loc[c, "email_id"] == "W1" and mins(c) < 40]
+    b = [c for c in prof[(prof.signup_source == "quiz") & (prof.welcome_path == "product") & (prof.welcome_outcome == "bought")].customer_id
+         if c in o1.index and o1.loc[c, "email_id"] in ("WP2", "WP3", "W5")]
+    c_ = list(prof[(prof.signup_source == "social_lead_ad") & (prof.welcome_path == "brand") & (prof.welcome_outcome == "nurture")
+                   & (prof.delivered_orders == 0)].customer_id)
+    names = [("Maya", a), ("Jordan", b), ("Priya", c_)]
+    out = []
+    for name, pool in names:
+        cid = pool[int(rng.integers(0, len(pool)))]
+        t0 = pd.Timestamp(p.loc[cid, "signed_up_at"])
+        end = t0 + pd.Timedelta(days=40)
+        e = ev[(ev.customer_id == cid) & (pd.to_datetime(ev.ts) <= end)]
+        sn = sends[(sends.customer_id == cid) & (pd.to_datetime(sends.sent_at) <= end)]
+        tl = [dict(h=round((pd.Timestamp(t) - t0).total_seconds() / 3600, 2), k=k, p=pp or "", d=str(dd) if dd == dd else "") for t, k, pp, dd in e[["ts", "event_type", "product_id", "detail"]].itertuples(index=False)]
+        tl += [dict(h=round((pd.Timestamp(t) - t0).total_seconds() / 3600, 2), k="email", p=eid,
+                    d="ordered" if o_ else "clicked" if c2 else "opened" if op else "sent")
+               for t, eid, op, c2, o_ in sn[["sent_at", "email_id", "opened", "clicked", "ordered"]].itertuples(index=False)]
+        tl.sort(key=lambda x: x["h"])
+        out.append(dict(name=name, id=cid, source=p.loc[cid, "signup_source"], concern=p.loc[cid, "skin_concern"] or "",
+                        path=p.loc[cid, "welcome_path"], outcome=p.loc[cid, "welcome_outcome"], state=p.loc[cid, "state"], timeline=tl))
+    return out
+
+
 def site_summary(prof, orders, items, ev, sends, perf, traffic, rfm, prods):
     good = orders[orders.status == "delivered"]
     first = good[good.order_number == 1]
@@ -647,7 +812,7 @@ def site_summary(prof, orders, items, ev, sends, perf, traffic, rfm, prods):
                           signup_rate=round(r.new_subscribers / r.visitors, 4)) for ch, r in mix.sort_values("visitors", ascending=False).iterrows()]
     good = good.copy()
     good["month"] = pd.to_datetime(good.ordered_at).dt.tz_convert(None).dt.to_period("M").astype(str)
-    src_label = {"welcome": "Welcome flow", "browse": "Browse recovery", "cart": "Cart recovery", "checkout": "Checkout recovery",
+    src_label = {"welcome": "Welcome flow", "nurture": "Welcome nurture", "browse": "Browse recovery", "cart": "Cart recovery", "checkout": "Checkout recovery",
                  "post_purchase": "Post-purchase", "replenish": "Replenishment", "winback": "Win-back", "campaign": "Campaigns", "direct": "Direct and organic"}
     good["source_label"] = good.source.map(src_label)
     piv = good.pivot_table(index="month", columns="source_label", values="revenue_usd", aggfunc="sum", fill_value=0).round(0)
@@ -676,7 +841,9 @@ def site_summary(prof, orders, items, ev, sends, perf, traffic, rfm, prods):
     # reviews and referrals
     s["reviews"] = int((ev.event_type == "submitted_review").sum())
     s["referrals"] = int((ev.event_type == "shared_referral").sum())
-    s["quiz_answers"] = {k: int(v) for k, v in prof[prof.skin_type != ""].skin_type.value_counts().items()}
+    s["quiz_answers"] = {k: int(v) for k, v in prof[prof.skin_concern.fillna("") != ""].skin_concern.value_counts().items()}
+    s["welcome_map"] = welcome_map(prof, orders, sends)
+    s["welcome_stories"] = welcome_stories(prof, orders, ev, sends)
     s["segments"] = [dict(stage=k, count=int(v)) for k, v in prof.lifecycle_stage.value_counts().items()]
     s["vip"] = [dict(tier=k, count=int(v)) for k, v in prof[prof.vip_tier != ""].vip_tier.value_counts().items()]
     grid = rfm.groupby(["R_score", "F_score"]).size().reset_index(name="n")
@@ -725,7 +892,7 @@ def site_summary(prof, orders, items, ev, sends, perf, traffic, rfm, prods):
         tl.sort(key=lambda x: x["t"])
         oo = [dict(id=o.order_id, t=iso(o.ordered_at), rev=o.revenue_usd, src=o.source, st=o.status) for o in od[od.customer_id == cid].itertuples()]
         out.append(dict(id=cid, state=r.state, channel=r.acquisition_channel, signed_up=iso(r.signed_up_at), stage=r.lifecycle_stage,
-                        tier=r.vip_tier, skin=r.skin_type, orders=int(r.delivered_orders), ltv=float(r.lifetime_revenue_usd),
+                        tier=r.vip_tier, skin=r.skin_concern if r.skin_concern == r.skin_concern else "", source=r.signup_source, orders=int(r.delivered_orders), ltv=float(r.lifetime_revenue_usd),
                         subscribed=bool(r.email_consent), timeline=tl[:80], order_list=oo))
     (SITE / "profiles_sample.json").write_text(json.dumps(out, separators=(",", ":")))
 

@@ -4,7 +4,7 @@
 
 1. Create a repository and push this folder to `main`.
 2. In the repository: Settings → Pages → Source → **GitHub Actions**.
-3. Each push runs `.github/workflows/ci.yml`. It rebuilds the dataset, runs the 32 checks, regenerates the flow spec, builds the site and publishes it.
+3. Each push runs `.github/workflows/ci.yml`. It rebuilds the dataset, runs the 35 checks, regenerates the flow spec, builds the site and publishes it.
 4. The site appears at `https://<your-username>.github.io/<repository-name>/`.
 
 The Vite config uses `base: './'`, so the site works under any repository name.

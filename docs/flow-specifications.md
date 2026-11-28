@@ -6,91 +6,134 @@ Priority when flows compete: checkout recovery > cart recovery > welcome > brows
 
 ## Welcome
 
-**Job:** Turn a pop-up sign-up into a first order within 9 days.
+**Job:** Turn a new subscriber into a first order, and teach the ones who aren't ready yet.
 
-**Trigger:** Joins the list through the website pop-up and gets WELCOME10.
+**Trigger:** Joins the list from any of five sources: website pop-up, skin quiz, Meta or TikTok lead ad, giveaway, or the live skin class (webinar). The source is saved on the profile as signup_source.
 
-**Who enters:** Everyone who signs up. One entry per person, ever.
+**Who enters:** Trigger filters: has never placed an order (people who opt in at checkout go straight to post-purchase), and did not come from a CRM import (old lists go through a re-permission flow first).
+
+**Flow filter:** Checked before every email: placed order zero times since starting this flow, and still subscribed.
+
+**Structure:** email 1 for everyone → wait until 10am next day → split: viewed a product since joining? Yes → product path (WP1 product education day 1, WP2 objections day 3, WP3 reviews day 5). No → brand path (WB1 routine day 1 → split: viewed a product since? Yes → WP2, WP3. No → WB2 myths day 3, WB3 proof day 5). Both → W5 last call day 7 → code expires day 9 → split by engagement: 3+ visits = hidden buyer; clicked or browsed = education track N1–N4 weekly from day 14; nothing = low-frequency campaigns.
 
 **Exits and hand-offs**
-- Places an order: leaves at once and enters post-purchase.
-- Starts checkout and stops for 60 minutes: checkout recovery takes over and welcome pauses 24 hours.
-- Adds to cart and stops for 60 minutes: cart recovery takes over and welcome pauses 24 hours.
+- Places an order, at any step: leaves at once and enters post-purchase.
+- Starts checkout or adds to cart, then stops for 60 minutes: checkout or cart recovery takes over and welcome pauses 24 hours.
 - Unsubscribes: leaves at once.
 
 **Rules**
-- Email 1 waits 2 minutes so the profile and sign-up source finish saving.
-- Emails 2 to 5 send at 10am in the subscriber's own timezone.
-- Every email after the first checks one thing first: have they ordered yet?
-- WELCOME10 is single-use, tied to the email address, and expires at midnight on day 9.
+- Email 1 waits 2 minutes so the profile and its source finish saving. Every later email sends at 10am in the subscriber's own timezone.
+- No more than one flow email per person per day, and no more than four marketing emails a week, campaigns included.
+- No campaigns during the first 3 days, so the welcome story is not interrupted.
+- Quiet hours: nothing sends between 9pm and 8am local time.
+- Browse recovery is switched off while someone is in welcome. The product path already does that job.
+- Priority when flows compete: checkout recovery, then cart recovery, then welcome, then browse recovery.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 2 min | Your code | Get the first order while they are still on the site. | Your 10% off is inside, {first_name\|there} | 26,525 | 12.09% | 3.14% | $37,137 |
-| 2 | Day 1 | Why Dewly | Build trust, so the discount is not the only reason to buy. | The 3-step routine we couldn't find, so we made it | 25,550 | 4.04% | 0.84% | $9,548 |
-| 3 | Day 3 | Skin quiz | Send each person to the right product, and learn their skin type. | Dry, oily or somewhere in between? | 25,147 | 5.13% | 0.82% | $9,696 |
-| 4 | Day 5 | Proof | Answer the doubt: will this work on my skin? | What reviewers say about the Barrier Repair Serum | 24,751 | 3.44% | 0.64% | $6,672 |
-| 5 | Day 7 | Last call | Turn the people still deciding into buyers before the code expires. | Your 10% ends in 48 hours | 24,438 | 6.10% | 1.69% | $18,715 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | 2 min | all | Your code and where to start | Get the first order while they are still on the site, and show them where to start. | Your 10% off is inside, {first_name\|there} | 26,525 | 11.87% | 3.14% | $38,265 |
+| 2 | Day 1 | product | Meet the product you looked at | Teach what the product they browsed does, who it is for and how to use it. | What the {last_viewed_product} actually does | 7,223 | 9.40% | 2.40% | $6,050 |
+| 3 | Day 3 | product | Will it work on my skin? | Answer the doubts that stop people buying skincare. | Will the {last_viewed_product} work on your skin? | 9,732 | 7.73% | 2.13% | $6,633 |
+| 4 | Day 5 | product | Reviews from skin like yours | Show proof from people with the same concern. | What people with {skin_concern\|your skin} say | 9,439 | 7.45% | 2.29% | $7,050 |
+| 5 | Day 1 | brand | Your routine starts here | Find out their skin concern, or use the one the quiz already gave us. | Start with one question: what's bugging your skin? | 18,303 | 5.58% | 0.91% | $7,888 |
+| 6 | Day 3 | brand | Five skincare myths | Teach before selling, so the brand becomes the one they trust. | Five skincare myths we hear every week | 15,227 | 3.66% | 0.47% | $3,060 |
+| 7 | Day 5 | brand | Real results, real timelines | Set honest expectations and show proof. | What 8 weeks of Dewly looks like | 15,046 | 3.09% | 0.56% | $3,434 |
+| 8 | Day 7 | all | Last call | Turn the people still deciding into buyers before the code expires. | Your 10% ends in 48 hours | 24,004 | 6.51% | 2.05% | $20,156 |
+| 9 | Day 14 | nurture | Routine basics | Keep teaching the people who engaged but did not buy. | The order you apply skincare matters | 13,031 | 3.48% | 0.37% | $2,400 |
+| 10 | Day 21 | nurture | Ingredients 101 | Explain the four ingredients Dewly uses and why. | Ceramides, niacinamide, squalane, zinc | 12,701 | 2.86% | 0.33% | $2,341 |
+| 11 | Day 28 | nurture | SPF, every day? | Answer a common question and introduce SPF. | Do you need SPF indoors? | 12,392 | 3.10% | 0.31% | $2,076 |
+| 12 | Day 35 | nurture | Your questions, answered | Invite replies, then hand over to regular campaigns. | Ask us anything about your skin | 12,091 | 3.03% | 0.37% | $2,100 |
 
 **Email blueprints**
 
-*Email 1, Your code.* Preview text: "Use WELCOME10 on your first order. Good for 9 days." Watch: Click rate on the code box and the main button.
+*W1, Your code and where to start.* Preview text: "WELCOME10 works on your first order for 9 days. Here's where to start." Watch: Click rate on the code block and the main button.
 
-1. Preheader — matches the preview text
-1. Logo — 120px, links home
-1. Hero image 600 × 400 — headline: Welcome to Dewly
-1. Code box · WELCOME10 — visible without scrolling
-1. Body, 2 lines — who we are, how to use the code
-1. Shop bestsellers — one main button
-1. Barrier Repair Serum / Daily Dew Moisturizer — the two most-bought first products
-1. One review — star count and one line
-1. Footer — address, unsubscribe, socials
+1. Preheader — Your 10% is inside. Start with your skin concern.
+1. Logo — links home
+1. Hero image or GIF — texture shot of the bestseller
+1. Welcome copy with the code — two lines: who Dewly is, then WELCOME10, good for 9 days
+1. Shop with my 10% — goes to the bestsellers landing page
+1. Shop by concern — four tiles: breakouts, dryness, dullness, sensitivity
+1. Bestseller: Barrier Repair Serum / Starter: Dew Routine Trio — product discovery
+1. Socials with loyalty — follow us and earn 50 points
+1. Footer — address, unsubscribe
 
-*Email 2, Why Dewly.* Preview text: "Why we started Dewly, and what we left out of every bottle." Watch: Click rate. Replies are a bonus signal.
-
-1. Preheader — teases the story
-1. Logo
-1. Founder photo — a real person, not a stock model
-1. Story, 3 short paragraphs — the skin problem, the search, the fix
-1. Ceramides / Niacinamide / Squalane — what is inside, one line each
-1. See the routine
-1. Small code reminder — WELCOME10 in one line
-1. Footer
-
-*Email 3, Skin quiz.* Preview text: "Tap your skin type. We'll show you where to start." Watch: Quiz clicks. Each one saves skin_type to the profile for later emails.
+*WP1, Meet the product you looked at.* Preview text: "Who it's for, how to use it, and what's inside." Watch: Click rate, and orders of that exact product.
 
 1. Preheader
 1. Logo
-1. Headline block — Which one sounds like your skin?
-1. Dry / Oily / Combination — each button saves skin_type
-1. What each type needs — one line each, plus a sensitive-skin link
-1. Find my routine — opens a filtered collection
+1. The product they viewed — dynamic, from the Viewed Product event
+1. What it does / Who it's for / How to use it — one line each
+1. Ingredient spotlight — the one ingredient that does the work
+1. Shop it with 10% off
+1. Code strip — WELCOME10, ends day 9
 1. Footer
 
-*Email 4, Proof.* Preview text: "Real reviews, sorted by skin type." Watch: Click rate. Compare with email 2 to see whether proof beats story.
+*WP2, Will it work on my skin?.* Preview text: "Purging, sensitive skin, and how long results take." Watch: Orders per send. This is where hesitant browsers decide.
 
 1. Preheader
 1. Logo
-1. Star rating block — average and number of reviews
-1. Review card — verified buyer, skin type, one line
-1. Review card — a different skin type
-1. Review card — a different concern
+1. Headline: your questions, answered
+1. Will it break me out? — purging vs reaction, in plain words
+1. I have sensitive skin — patch test, fragrance-free
+1. When will I see results? — 2 weeks, 4 weeks, 8 weeks
+1. 30-day returns, even opened — removes the risk
+1. Try it with 10% off
+1. Footer
+
+*WP3, Reviews from skin like yours.* Preview text: "Real reviews, filtered by skin concern." Watch: Orders per send.
+
+1. Preheader
+1. Logo
+1. Star rating for the viewed product
+1. Review cards filtered by concern — three, each with skin type
 1. Before / After — only with written consent
-1. Read the reviews
+1. Read more reviews
 1. Footer
 
-*Email 5, Last call.* Preview text: "WELCOME10 expires Thursday night. Here's what people buy first." Watch: Orders. This should be the second-best earner after email 1.
+*WB1, Your routine starts here.* Preview text: "Tap one. We'll build your routine around it." Watch: Concern taps. Each tap saves skin_concern for every later email.
+
+1. Preheader
+1. Logo
+1. Headline: what's bugging your skin? — quiz people see their own routine instead
+1. Breakouts / Dryness / Dullness / Sensitivity — each tap saves skin_concern
+1. Three steps is enough — cleanse, treat, protect
+1. Build my routine
+1. Footer
+
+*WB2, Five skincare myths.* Preview text: "Oily skin still needs moisturizer. Here's why." Watch: Click rate, and whether readers start browsing.
+
+1. Preheader
+1. Logo
+1. Headline: myth vs fact
+1. Myth: oily skin needs no moisturizer — fact in one line
+1. Myth: SPF only on sunny days
+1. Myth: tingling means it's working
+1. Two more myths
+1. Build a simple routine
+1. Footer
+
+*WB3, Real results, real timelines.* Preview text: "Week 1, week 4, week 8. Real reviews." Watch: Orders per send.
+
+1. Preheader
+1. Logo
+1. Results timeline — week 1, 4, 8
+1. Two reviews — different concerns
+1. 30-day returns
+1. Find my routine
+1. Footer
+
+*W5, Last call.* Preview text: "WELCOME10 expires Thursday night." Watch: Orders. Product-path people should convert at a higher rate here.
 
 1. Preheader — states the deadline
 1. Logo
 1. Deadline headline — a real date, no fake countdown
 1. Big code box · WELCOME10 — expiry date under it
-1. Serum / Moisturizer / Routine Trio — the most-bought first orders
+1. Dynamic block — product path: the product they viewed. Brand path: picks for their concern
 1. Use my 10%
-1. P.S. line — one sentence from the founder
 1. Footer
 
-Ends: Day 9, code expires, flow ends. Non-buyers stay on the newsletter list.
+Ends: Day 9, code expires, engagement split. 
 
 ## Browse recovery
 
@@ -110,14 +153,14 @@ Ends: Day 9, code expires, flow ends. Non-buyers stay on the newsletter list.
 - Shows the product they looked at, not a generic bestseller grid.
 - No discount. Browsing is low intent, and a code here trains people to window-shop for codes.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | Still thinking about it? | Remind them of the exact product while they still remember it. | Still thinking about the {product_name}? | 19,855 | 6.88% | 0.94% | $6,677 |
-| 2 | Day 2 | How it works on skin like yours | Answer the question that stopped them: is it right for my skin? | Is the {product_name} right for your skin? | 19,534 | 4.13% | 0.30% | $2,143 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | 60 min | all | Still thinking about it? | Remind them of the exact product while they still remember it. | Still thinking about the {product_name}? | 19,947 | 6.57% | 0.71% | $5,075 |
+| 2 | Day 2 | all | How it works on skin like yours | Answer the question that stopped them: is it right for my skin? | Is the {product_name} right for your skin? | 19,652 | 4.21% | 0.17% | $1,208 |
 
 **Email blueprints**
 
-*Email 1, Still thinking about it?.* Preview text: "Here's what it does, in 20 seconds." Watch: Click rate. Orders are a bonus at this stage.
+*B1, Still thinking about it?.* Preview text: "Here's what it does, in 20 seconds." Watch: Click rate. Orders are a bonus at this stage.
 
 1. Preheader
 1. Logo
@@ -127,7 +170,7 @@ Ends: Day 9, code expires, flow ends. Non-buyers stay on the newsletter list.
 1. Similar product / Similar product — same category
 1. Footer
 
-*Email 2, How it works on skin like yours.* Preview text: "A 30-second guide by skin type." Watch: Click rate, and whether it beats B1 on orders per send.
+*B2, How it works on skin like yours.* Preview text: "A 30-second guide by skin type." Watch: Click rate, and whether it beats B1 on orders per send.
 
 1. Preheader
 1. Logo
@@ -157,15 +200,15 @@ Ends: Day 2, flow ends. No third email. Low intent does not earn more pressure.
 - Within the welcome window, WELCOME10 still applies and is shown.
 - No new discount after the welcome window. Email 2 answers questions instead.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | Your cart is saved | Get them back to the cart while the decision is fresh. | You left something in your cart | 4,981 | 16.38% | 5.66% | $10,966 |
-| 2 | Day 1 | Questions before you buy? | Remove the doubt that is stopping the order. | A few answers before you decide | 4,683 | 8.76% | 2.22% | $3,900 |
-| 3 | Day 3 | Still here | A last, polite nudge before the flow lets go. | Your cart is still here | 4,544 | 6.07% | 1.61% | $2,721 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | 60 min | all | Your cart is saved | Get them back to the cart while the decision is fresh. | You left something in your cart | 5,297 | 16.12% | 4.98% | $9,770 |
+| 2 | Day 1 | all | Questions before you buy? | Remove the doubt that is stopping the order. | A few answers before you decide | 5,006 | 8.01% | 1.92% | $3,503 |
+| 3 | Day 3 | all | Still here | A last, polite nudge before the flow lets go. | Your cart is still here | 4,881 | 6.11% | 1.31% | $2,566 |
 
 **Email blueprints**
 
-*Email 1, Your cart is saved.* Preview text: "Your {product_name} is saved. Pick up where you left off." Watch: Placed order rate per send.
+*C1, Your cart is saved.* Preview text: "Your {product_name} is saved. Pick up where you left off." Watch: Placed order rate per send.
 
 1. Preheader
 1. Logo
@@ -175,7 +218,7 @@ Ends: Day 2, flow ends. No third email. Low intent does not earn more pressure.
 1. Help line — reply to this email with questions
 1. Footer
 
-*Email 2, Questions before you buy?.* Preview text: "Ingredients, routine order and our 30-day return promise." Watch: Orders per send, and replies.
+*C2, Questions before you buy?.* Preview text: "Ingredients, routine order and our 30-day return promise." Watch: Orders per send, and replies.
 
 1. Preheader
 1. Logo
@@ -185,7 +228,7 @@ Ends: Day 2, flow ends. No third email. Low intent does not earn more pressure.
 1. Finish my order
 1. Footer
 
-*Email 3, Still here.* Preview text: "We'll stop reminding you after this one." Watch: Orders per send and unsubscribe rate.
+*C3, Still here.* Preview text: "We'll stop reminding you after this one." Watch: Orders per send and unsubscribe rate.
 
 1. Preheader
 1. Logo
@@ -213,15 +256,15 @@ Ends: Day 3, flow ends. Cart stays saved for 30 days.
 - Email 2 answers shipping and returns, the two most common reasons for stopping here.
 - Pauses the welcome flow for 24 hours.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | Finish your order | Get them back into checkout with one tap. | Your order is almost done | 4,167 | 17.95% | 4.46% | $7,258 |
-| 2 | Day 1 | Shipping and returns, answered | Answer the questions people stop on. | Shipping, returns and everything in between | 3,967 | 9.23% | 1.54% | $2,424 |
-| 3 | Day 2 | Last reminder | One final reminder before the checkout expires. | Last reminder about your order | 3,891 | 8.94% | 1.41% | $2,226 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | 60 min | all | Finish your order | Get them back into checkout with one tap. | Your order is almost done | 4,560 | 18.25% | 4.91% | $8,785 |
+| 2 | Day 1 | all | Shipping and returns, answered | Answer the questions people stop on. | Shipping, returns and everything in between | 4,325 | 9.99% | 1.85% | $2,982 |
+| 3 | Day 2 | all | Last reminder | One final reminder before the checkout expires. | Last reminder about your order | 4,234 | 7.01% | 1.46% | $2,410 |
 
 **Email blueprints**
 
-*Email 1, Finish your order.* Preview text: "Everything is saved. It takes 30 seconds to finish." Watch: Placed order rate per send.
+*K1, Finish your order.* Preview text: "Everything is saved. It takes 30 seconds to finish." Watch: Placed order rate per send.
 
 1. Preheader
 1. Logo
@@ -230,7 +273,7 @@ Ends: Day 3, flow ends. Cart stays saved for 30 days.
 1. Shipping times — by region
 1. Footer
 
-*Email 2, Shipping and returns, answered.* Preview text: "Free returns for 30 days, even if it's opened." Watch: Orders per send.
+*K2, Shipping and returns, answered.* Preview text: "Free returns for 30 days, even if it's opened." Watch: Orders per send.
 
 1. Preheader
 1. Logo
@@ -239,7 +282,7 @@ Ends: Day 3, flow ends. Cart stays saved for 30 days.
 1. Finish checkout
 1. Footer
 
-*Email 3, Last reminder.* Preview text: "Your saved checkout closes soon." Watch: Orders per send and unsubscribes.
+*K3, Last reminder.* Preview text: "Your saved checkout closes soon." Watch: Orders per send and unsubscribes.
 
 1. Preheader
 1. Logo
@@ -266,17 +309,17 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 - Email 3 asks for a review 14 days after delivery, once the skin has had time to react.
 - Email 5 introduces referral only after the customer has had a month with the product.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 1 | How to use it | Help them use the product correctly from day one. | How to get the most from your {product_name} | 7,403 | 13.81% | 0.00% | $0 |
-| 2 | Day 4 | Your AM and PM routine | Place their product inside a full routine. | Where your {product_name} fits in your routine | 4,766 | 8.10% | 0.00% | $0 |
-| 3 | Day 14 | How is your skin? | Collect a review while the result is fresh. | Two weeks in. How's your skin? | 7,080 | 9.76% | 0.00% | $0 |
-| 4 | Day 21 | Pairs well with | Suggest the one product that completes their routine. | The step that goes with your {product_name} | 4,468 | 5.48% | 0.76% | $1,660 |
-| 5 | Day 30 | Give $10, get $10 | Turn a happy customer into a referral. | Give a friend $10 off Dewly | 4,156 | 4.36% | 0.00% | $0 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | Day 1 | all | How to use it | Help them use the product correctly from day one. | How to get the most from your {product_name} | 7,340 | 14.21% | 0.00% | $0 |
+| 2 | Day 4 | all | Your AM and PM routine | Place their product inside a full routine. | Where your {product_name} fits in your routine | 4,755 | 7.87% | 0.00% | $0 |
+| 3 | Day 14 | all | How is your skin? | Collect a review while the result is fresh. | Two weeks in. How's your skin? | 6,988 | 9.86% | 0.00% | $0 |
+| 4 | Day 21 | all | Pairs well with | Suggest the one product that completes their routine. | The step that goes with your {product_name} | 4,421 | 5.23% | 0.66% | $1,725 |
+| 5 | Day 30 | all | Give $10, get $10 | Turn a happy customer into a referral. | Give a friend $10 off Dewly | 4,123 | 3.90% | 0.00% | $0 |
 
 **Email blueprints**
 
-*Email 1, How to use it.* Preview text: "How much to use, when, and what to pair it with." Watch: Click rate on the how-to video.
+*P1, How to use it.* Preview text: "How much to use, when, and what to pair it with." Watch: Click rate on the how-to video.
 
 1. Preheader
 1. Logo
@@ -285,7 +328,7 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 1. Watch the 30-second how-to
 1. Footer
 
-*Email 2, Your AM and PM routine.* Preview text: "Morning and night, in order." Watch: Click rate.
+*P2, Your AM and PM routine.* Preview text: "Morning and night, in order." Watch: Click rate.
 
 1. Preheader
 1. Logo
@@ -294,7 +337,7 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 1. See the full routine
 1. Footer
 
-*Email 3, How is your skin?.* Preview text: "Tap a star. It takes 10 seconds." Watch: Reviews submitted per send.
+*P3, How is your skin?.* Preview text: "Tap a star. It takes 10 seconds." Watch: Reviews submitted per send.
 
 1. Preheader
 1. Logo
@@ -302,7 +345,7 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 1. Why reviews matter — one line
 1. Footer
 
-*Email 4, Pairs well with.* Preview text: "Picked for the routine you started." Watch: Orders per send.
+*P4, Pairs well with.* Preview text: "Picked for the routine you started." Watch: Orders per send.
 
 1. Preheader
 1. Logo
@@ -311,7 +354,7 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 1. Add it to my routine
 1. Footer
 
-*Email 5, Give $10, get $10.* Preview text: "You get $10 too when they order." Watch: Referral links shared.
+*P5, Give $10, get $10.* Preview text: "You get $10 too when they order." Watch: Referral links shared.
 
 1. Preheader
 1. Logo
@@ -339,14 +382,14 @@ Ends: Day 30, hands off to replenishment. Replenishment is already counting down
 - Email 2 goes 5 days after the expected run-out date.
 - No discount. Running out is reason enough.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Supply − 7 days | Running low? | Get the reorder before they run out. | Running low on {product_name}? | 5,533 | 15.87% | 5.66% | $17,356 |
-| 2 | Supply + 5 days | Your refill, one tap away | Catch the people who ran out and did not reorder. | Your {product_name} refill is ready | 4,749 | 9.98% | 3.05% | $7,653 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | Supply − 7 days | all | Running low? | Get the reorder before they run out. | Running low on {product_name}? | 5,456 | 15.69% | 5.33% | $15,926 |
+| 2 | Supply + 5 days | all | Your refill, one tap away | Catch the people who ran out and did not reorder. | Your {product_name} refill is ready | 4,683 | 9.44% | 2.61% | $6,428 |
 
 **Email blueprints**
 
-*Email 1, Running low?.* Preview text: "Reorder in one tap, delivered before you run out." Watch: Orders per send.
+*R1, Running low?.* Preview text: "Reorder in one tap, delivered before you run out." Watch: Orders per send.
 
 1. Preheader
 1. Logo
@@ -355,7 +398,7 @@ Ends: Day 30, hands off to replenishment. Replenishment is already counting down
 1. Subscribe and save — optional, one line
 1. Footer
 
-*Email 2, Your refill, one tap away.* Preview text: "Same product, same price, in 2 to 4 days." Watch: Orders per send.
+*R2, Your refill, one tap away.* Preview text: "Same product, same price, in 2 to 4 days." Watch: Orders per send.
 
 1. Preheader
 1. Logo
@@ -383,15 +426,15 @@ Ends: Run-out + 5 days, flow ends. Win-back starts at day 90 if they still have 
 - Email 2 asks what changed and offers a preference update.
 - Only email 3 carries an offer: BACK15, single-use.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 90 | We saved your routine | Remind them what worked for them. | Your Dewly routine is saved | 3,591 | 6.43% | 2.17% | $4,220 |
-| 2 | Day 97 | What changed? | Learn why they stopped, and keep the relationship. | Can we ask you something? | 3,402 | 3.44% | 0.76% | $1,259 |
-| 3 | Day 111 | 15% to come back | Use the one offer in the flow on the people still undecided. | 15% off your next order, just for you | 3,155 | 6.78% | 2.00% | $2,869 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | Day 90 | all | We saved your routine | Remind them what worked for them. | Your Dewly routine is saved | 3,597 | 6.51% | 2.28% | $4,910 |
+| 2 | Day 97 | all | What changed? | Learn why they stopped, and keep the relationship. | Can we ask you something? | 3,362 | 3.90% | 1.04% | $2,043 |
+| 3 | Day 111 | all | 15% to come back | Use the one offer in the flow on the people still undecided. | 15% off your next order, just for you | 3,124 | 7.33% | 2.05% | $2,859 |
 
 **Email blueprints**
 
-*Email 1, We saved your routine.* Preview text: "The products you used, ready to reorder." Watch: Orders per send.
+*X1, We saved your routine.* Preview text: "The products you used, ready to reorder." Watch: Orders per send.
 
 1. Preheader
 1. Logo
@@ -400,7 +443,7 @@ Ends: Run-out + 5 days, flow ends. Win-back starts at day 90 if they still have 
 1. What's new — one new product, one line
 1. Footer
 
-*Email 2, What changed?.* Preview text: "One tap tells us what to send you, or not." Watch: Preference clicks and replies.
+*X2, What changed?.* Preview text: "One tap tells us what to send you, or not." Watch: Preference clicks and replies.
 
 1. Preheader
 1. Logo
@@ -409,7 +452,7 @@ Ends: Run-out + 5 days, flow ends. Win-back starts at day 90 if they still have 
 1. Email less often link
 1. Footer
 
-*Email 3, 15% to come back.* Preview text: "BACK15 works once, for the next 7 days." Watch: Orders per send, and margin after the discount.
+*X3, 15% to come back.* Preview text: "BACK15 works once, for the next 7 days." Watch: Orders per send, and margin after the discount.
 
 1. Preheader
 1. Logo
@@ -436,14 +479,14 @@ Ends: Day 111, flow ends. Silent customers move to a low-frequency segment.
 - Early access to launches, 48 hours before everyone else.
 - Referral link shown again, since VIPs refer most.
 
-| # | When | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
-|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 1 | You're a Dewly VIP | Make them feel noticed. | You're officially a Dewly VIP | 277 | 19.86% | 0.00% | $0 |
-| 2 | Day 8 | Early access | Deliver the first benefit and ask for a referral. | You get it first: our new launch | 273 | 17.95% | 0.00% | $0 |
+| # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
+|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | Day 1 | all | You're a Dewly VIP | Make them feel noticed. | You're officially a Dewly VIP | 258 | 23.64% | 0.00% | $0 |
+| 2 | Day 8 | all | Early access | Deliver the first benefit and ask for a referral. | You get it first: our new launch | 255 | 12.55% | 0.00% | $0 |
 
 **Email blueprints**
 
-*Email 1, You're a Dewly VIP.* Preview text: "Here's what that means for you." Watch: Open rate and replies.
+*V1, You're a Dewly VIP.* Preview text: "Here's what that means for you." Watch: Open rate and replies.
 
 1. Preheader
 1. Logo
@@ -452,7 +495,7 @@ Ends: Day 111, flow ends. Silent customers move to a low-frequency segment.
 1. See my benefits
 1. Footer
 
-*Email 2, Early access.* Preview text: "48 hours before anyone else." Watch: Click rate and referral links shared.
+*V2, Early access.* Preview text: "48 hours before anyone else." Watch: Click rate and referral links shared.
 
 1. Preheader
 1. Logo

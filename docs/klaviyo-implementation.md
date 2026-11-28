@@ -22,7 +22,7 @@ This is a build specification. No live Klaviyo account is connected.
 
 | Flow | Trigger | Trigger filter | Flow filter (checked before every email) | Smart Sending |
 |---|---|---|---|---|
-| Welcome | Added to list (pop-up) | `signup_source = popup` | Placed Order zero times since starting this flow | Off for email 1, on for 2 to 5 |
+| Welcome | Added to list (any of the 5 sign-up forms) | Placed Order zero times over all time; `signup_source` is not `crm_import` | Placed Order zero times since starting this flow; can receive email marketing | Off for email 1, on for the rest |
 | Browse recovery | Viewed Product | — | Added to Cart zero times since starting; Placed Order zero times since starting | On, 16 hours |
 | Cart recovery | Added to Cart | — | Started Checkout zero times since starting; Placed Order zero times since starting | On |
 | Checkout recovery | Started Checkout | — | Placed Order zero times since starting | Off |
@@ -32,6 +32,25 @@ This is a build specification. No live Klaviyo account is connected.
 | VIP | Segment: `vip_tier = VIP` | Has not been in the flow before | — | On |
 
 All waits for emails 2 onward in welcome, post-purchase and replenishment use "Wait until 10:00 in the recipient's timezone".
+
+## Welcome flow build, step by step
+
+1. Trigger: Added to List. Trigger filters as above.
+2. Email W1, no delay. Dynamic block: if `skin_concern` is set (quiz), show the discovery block for that concern; otherwise show "shop by concern" tiles and bestsellers.
+3. Time delay: 1 day, at 10:00 in the recipient's timezone.
+4. Conditional split: Viewed Product at least once since starting this flow.
+   - Yes → WP1 (dynamic product block from the last Viewed Product event) → delay 2 days → WP2 → delay 2 days → WP3.
+   - No → WB1 → delay 2 days → conditional split: Viewed Product at least once since starting this flow.
+     - Yes → WP2 → delay 2 days → WP3.
+     - No → WB2 → delay 2 days → WB3.
+5. All branches → delay to day 7 → W5 (dynamic block: last viewed product if any, else picks for `skin_concern`).
+6. Delay to day 9, then conditional split on Active on Site count since starting this flow:
+   - 3 or more → add to the "Hidden buyers" list (for the hidden-buyer flow; until it exists, continue to step 7).
+   - Clicked Email or Viewed Product at least once → step 7.
+   - Neither → update profile property `engagement = low` and end. Campaigns use that property to send to them at most once a week.
+7. Education track N1–N4, weekly from day 14, same flow filter.
+
+WB1's concern buttons are links with `?concern=breakouts` (and so on). A small site script or a Klaviyo form updates `skin_concern` on click.
 
 ## Coupons
 
