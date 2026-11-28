@@ -1,0 +1,1066 @@
+{
+ "as_of": "2026-10-31",
+ "totals": {
+  "profiles": 26525,
+  "customers": 5000,
+  "subscribed_now": 20800,
+  "orders_all": 7956,
+  "orders_delivered": 7861,
+  "refunded": 61,
+  "cancelled": 34,
+  "revenue_usd": 387181.65,
+  "gross_profit_usd": 270783.25,
+  "aov_usd": 49.25,
+  "first_order_aov_usd": 46.24,
+  "repeat_customers": 1509,
+  "events": 223603,
+  "flow_emails": 240886,
+  "visitors_last_month": 42059,
+  "signups_last_month": 1706,
+  "signup_rate_last_month": 0.0406,
+  "gross_margin": 0.6994,
+  "repeat_rate": 0.3018
+ },
+ "channels": [
+  {
+   "channel": "TikTok and Instagram (organic)",
+   "visitors": 169055,
+   "signups": 5703,
+   "signup_rate": 0.0337
+  },
+  {
+   "channel": "Meta ads",
+   "visitors": 105098,
+   "signups": 4863,
+   "signup_rate": 0.0463
+  },
+  {
+   "channel": "Google search",
+   "visitors": 46513,
+   "signups": 2455,
+   "signup_rate": 0.0528
+  },
+  {
+   "channel": "Influencers",
+   "visitors": 45376,
+   "signups": 1998,
+   "signup_rate": 0.044
+  },
+  {
+   "channel": "Direct",
+   "visitors": 43577,
+   "signups": 1282,
+   "signup_rate": 0.0294
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2024-11",
+   "Browse recovery": 0,
+   "Campaigns": 170,
+   "Cart recovery": 190,
+   "Checkout recovery": 63,
+   "Direct and organic": 79,
+   "Post-purchase": 0,
+   "Replenishment": 0,
+   "Welcome flow": 1670,
+   "Win-back": 0
+  },
+  {
+   "month": "2024-12",
+   "Browse recovery": 38,
+   "Campaigns": 940,
+   "Cart recovery": 217,
+   "Checkout recovery": 310,
+   "Direct and organic": 855,
+   "Post-purchase": 0,
+   "Replenishment": 130,
+   "Welcome flow": 1964,
+   "Win-back": 0
+  },
+  {
+   "month": "2025-01",
+   "Browse recovery": 168,
+   "Campaigns": 2240,
+   "Cart recovery": 301,
+   "Checkout recovery": 204,
+   "Direct and organic": 739,
+   "Post-purchase": 54,
+   "Replenishment": 412,
+   "Welcome flow": 2470,
+   "Win-back": 0
+  },
+  {
+   "month": "2025-02",
+   "Browse recovery": 135,
+   "Campaigns": 2298,
+   "Cart recovery": 222,
+   "Checkout recovery": 296,
+   "Direct and organic": 1799,
+   "Post-purchase": 38,
+   "Replenishment": 198,
+   "Welcome flow": 2455,
+   "Win-back": 22
+  },
+  {
+   "month": "2025-03",
+   "Browse recovery": 188,
+   "Campaigns": 3618,
+   "Cart recovery": 575,
+   "Checkout recovery": 319,
+   "Direct and organic": 2450,
+   "Post-purchase": 117,
+   "Replenishment": 450,
+   "Welcome flow": 2311,
+   "Win-back": 200
+  },
+  {
+   "month": "2025-04",
+   "Browse recovery": 160,
+   "Campaigns": 2551,
+   "Cart recovery": 690,
+   "Checkout recovery": 287,
+   "Direct and organic": 2070,
+   "Post-purchase": 58,
+   "Replenishment": 606,
+   "Welcome flow": 2310,
+   "Win-back": 87
+  },
+  {
+   "month": "2025-05",
+   "Browse recovery": 193,
+   "Campaigns": 3624,
+   "Cart recovery": 548,
+   "Checkout recovery": 322,
+   "Direct and organic": 2552,
+   "Post-purchase": 102,
+   "Replenishment": 625,
+   "Welcome flow": 2529,
+   "Win-back": 91
+  },
+  {
+   "month": "2025-06",
+   "Browse recovery": 206,
+   "Campaigns": 4814,
+   "Cart recovery": 479,
+   "Checkout recovery": 222,
+   "Direct and organic": 3296,
+   "Post-purchase": 22,
+   "Replenishment": 558,
+   "Welcome flow": 3218,
+   "Win-back": 182
+  },
+  {
+   "month": "2025-07",
+   "Browse recovery": 268,
+   "Campaigns": 4210,
+   "Cart recovery": 499,
+   "Checkout recovery": 506,
+   "Direct and organic": 3599,
+   "Post-purchase": 64,
+   "Replenishment": 1289,
+   "Welcome flow": 2844,
+   "Win-back": 440
+  },
+  {
+   "month": "2025-08",
+   "Browse recovery": 298,
+   "Campaigns": 4977,
+   "Cart recovery": 670,
+   "Checkout recovery": 506,
+   "Direct and organic": 3982,
+   "Post-purchase": 120,
+   "Replenishment": 1407,
+   "Welcome flow": 2793,
+   "Win-back": 108
+  },
+  {
+   "month": "2025-09",
+   "Browse recovery": 362,
+   "Campaigns": 4996,
+   "Cart recovery": 605,
+   "Checkout recovery": 414,
+   "Direct and organic": 3972,
+   "Post-purchase": 162,
+   "Replenishment": 1219,
+   "Welcome flow": 3243,
+   "Win-back": 641
+  },
+  {
+   "month": "2025-10",
+   "Browse recovery": 244,
+   "Campaigns": 4912,
+   "Cart recovery": 643,
+   "Checkout recovery": 642,
+   "Direct and organic": 4193,
+   "Post-purchase": 130,
+   "Replenishment": 1047,
+   "Welcome flow": 3434,
+   "Win-back": 281
+  },
+  {
+   "month": "2025-11",
+   "Browse recovery": 475,
+   "Campaigns": 5848,
+   "Cart recovery": 810,
+   "Checkout recovery": 378,
+   "Direct and organic": 5095,
+   "Post-purchase": 126,
+   "Replenishment": 1546,
+   "Welcome flow": 2776,
+   "Win-back": 348
+  },
+  {
+   "month": "2025-12",
+   "Browse recovery": 381,
+   "Campaigns": 7467,
+   "Cart recovery": 887,
+   "Checkout recovery": 660,
+   "Direct and organic": 3628,
+   "Post-purchase": 0,
+   "Replenishment": 1363,
+   "Welcome flow": 3388,
+   "Win-back": 647
+  },
+  {
+   "month": "2026-01",
+   "Browse recovery": 577,
+   "Campaigns": 7481,
+   "Cart recovery": 851,
+   "Checkout recovery": 722,
+   "Direct and organic": 4367,
+   "Post-purchase": 42,
+   "Replenishment": 1167,
+   "Welcome flow": 3378,
+   "Win-back": 574
+  },
+  {
+   "month": "2026-02",
+   "Browse recovery": 334,
+   "Campaigns": 6926,
+   "Cart recovery": 748,
+   "Checkout recovery": 750,
+   "Direct and organic": 4328,
+   "Post-purchase": 28,
+   "Replenishment": 845,
+   "Welcome flow": 4093,
+   "Win-back": 369
+  },
+  {
+   "month": "2026-03",
+   "Browse recovery": 654,
+   "Campaigns": 8578,
+   "Cart recovery": 853,
+   "Checkout recovery": 568,
+   "Direct and organic": 5508,
+   "Post-purchase": 136,
+   "Replenishment": 1311,
+   "Welcome flow": 4366,
+   "Win-back": 516
+  },
+  {
+   "month": "2026-04",
+   "Browse recovery": 538,
+   "Campaigns": 7110,
+   "Cart recovery": 1037,
+   "Checkout recovery": 516,
+   "Direct and organic": 5508,
+   "Post-purchase": 60,
+   "Replenishment": 1656,
+   "Welcome flow": 4288,
+   "Win-back": 312
+  },
+  {
+   "month": "2026-05",
+   "Browse recovery": 618,
+   "Campaigns": 8077,
+   "Cart recovery": 1040,
+   "Checkout recovery": 543,
+   "Direct and organic": 5777,
+   "Post-purchase": 38,
+   "Replenishment": 1231,
+   "Welcome flow": 3582,
+   "Win-back": 432
+  },
+  {
+   "month": "2026-06",
+   "Browse recovery": 424,
+   "Campaigns": 7951,
+   "Cart recovery": 1196,
+   "Checkout recovery": 874,
+   "Direct and organic": 5430,
+   "Post-purchase": 0,
+   "Replenishment": 1445,
+   "Welcome flow": 4798,
+   "Win-back": 433
+  },
+  {
+   "month": "2026-07",
+   "Browse recovery": 468,
+   "Campaigns": 8684,
+   "Cart recovery": 1173,
+   "Checkout recovery": 606,
+   "Direct and organic": 6702,
+   "Post-purchase": 42,
+   "Replenishment": 1219,
+   "Welcome flow": 4374,
+   "Win-back": 635
+  },
+  {
+   "month": "2026-08",
+   "Browse recovery": 717,
+   "Campaigns": 8790,
+   "Cart recovery": 1109,
+   "Checkout recovery": 492,
+   "Direct and organic": 6450,
+   "Post-purchase": 38,
+   "Replenishment": 1636,
+   "Welcome flow": 5265,
+   "Win-back": 460
+  },
+  {
+   "month": "2026-09",
+   "Browse recovery": 878,
+   "Campaigns": 10597,
+   "Cart recovery": 1090,
+   "Checkout recovery": 751,
+   "Direct and organic": 5926,
+   "Post-purchase": 133,
+   "Replenishment": 1563,
+   "Welcome flow": 5235,
+   "Win-back": 837
+  },
+  {
+   "month": "2026-10",
+   "Browse recovery": 496,
+   "Campaigns": 9594,
+   "Cart recovery": 1155,
+   "Checkout recovery": 958,
+   "Direct and organic": 7326,
+   "Post-purchase": 150,
+   "Replenishment": 2086,
+   "Welcome flow": 4982,
+   "Win-back": 733
+  }
+ ],
+ "monthly_signups": [
+  {
+   "month": "2024-11",
+   "signups": 599
+  },
+  {
+   "month": "2024-12",
+   "signups": 637
+  },
+  {
+   "month": "2025-01",
+   "signups": 672
+  },
+  {
+   "month": "2025-02",
+   "signups": 737
+  },
+  {
+   "month": "2025-03",
+   "signups": 772
+  },
+  {
+   "month": "2025-04",
+   "signups": 824
+  },
+  {
+   "month": "2025-05",
+   "signups": 902
+  },
+  {
+   "month": "2025-06",
+   "signups": 905
+  },
+  {
+   "month": "2025-07",
+   "signups": 909
+  },
+  {
+   "month": "2025-08",
+   "signups": 1072
+  },
+  {
+   "month": "2025-09",
+   "signups": 1053
+  },
+  {
+   "month": "2025-10",
+   "signups": 1142
+  },
+  {
+   "month": "2025-11",
+   "signups": 1065
+  },
+  {
+   "month": "2025-12",
+   "signups": 1199
+  },
+  {
+   "month": "2026-01",
+   "signups": 1188
+  },
+  {
+   "month": "2026-02",
+   "signups": 1215
+  },
+  {
+   "month": "2026-03",
+   "signups": 1330
+  },
+  {
+   "month": "2026-04",
+   "signups": 1320
+  },
+  {
+   "month": "2026-05",
+   "signups": 1340
+  },
+  {
+   "month": "2026-06",
+   "signups": 1442
+  },
+  {
+   "month": "2026-07",
+   "signups": 1425
+  },
+  {
+   "month": "2026-08",
+   "signups": 1568
+  },
+  {
+   "month": "2026-09",
+   "signups": 1503
+  },
+  {
+   "month": "2026-10",
+   "signups": 1706
+  }
+ ],
+ "revenue_by_source": [
+  {
+   "source": "Campaigns",
+   "orders": 2536,
+   "revenue": 136453.0
+  },
+  {
+   "source": "Direct and organic",
+   "orders": 1834,
+   "revenue": 95631.0
+  },
+  {
+   "source": "Welcome flow",
+   "orders": 1826,
+   "revenue": 81766.8
+  },
+  {
+   "source": "Replenishment",
+   "orders": 458,
+   "revenue": 25009.0
+  },
+  {
+   "source": "Cart recovery",
+   "orders": 459,
+   "revenue": 17586.1
+  },
+  {
+   "source": "Checkout recovery",
+   "orders": 302,
+   "revenue": 11908.2
+  },
+  {
+   "source": "Browse recovery",
+   "orders": 245,
+   "revenue": 8819.8
+  },
+  {
+   "source": "Win-back",
+   "orders": 167,
+   "revenue": 8347.75
+  },
+  {
+   "source": "Post-purchase",
+   "orders": 34,
+   "revenue": 1660.0
+  }
+ ],
+ "flows": {
+  "browse": [
+   {
+    "email_id": "B1",
+    "name": "Still thinking about it?",
+    "sent": 19855,
+    "sent_12m": 14900,
+    "opened": 9236,
+    "clicked": 1366,
+    "orders": 186,
+    "revenue": 6676.8
+   },
+   {
+    "email_id": "B2",
+    "name": "How it works on skin like yours",
+    "sent": 19534,
+    "sent_12m": 14694,
+    "opened": 7921,
+    "clicked": 806,
+    "orders": 59,
+    "revenue": 2143.0
+   }
+  ],
+  "cart": [
+   {
+    "email_id": "C1",
+    "name": "Your cart is saved",
+    "sent": 4981,
+    "sent_12m": 3624,
+    "opened": 2679,
+    "clicked": 816,
+    "orders": 282,
+    "revenue": 10965.7
+   },
+   {
+    "email_id": "C2",
+    "name": "Questions before you buy?",
+    "sent": 4683,
+    "sent_12m": 3434,
+    "opened": 2239,
+    "clicked": 410,
+    "orders": 104,
+    "revenue": 3899.5
+   },
+   {
+    "email_id": "C3",
+    "name": "Still here for 24 more hours",
+    "sent": 4544,
+    "sent_12m": 3345,
+    "opened": 1946,
+    "clicked": 276,
+    "orders": 73,
+    "revenue": 2720.9
+   }
+  ],
+  "checkout": [
+   {
+    "email_id": "K1",
+    "name": "Finish your order",
+    "sent": 4167,
+    "sent_12m": 2959,
+    "opened": 2331,
+    "clicked": 748,
+    "orders": 186,
+    "revenue": 7258.3
+   },
+   {
+    "email_id": "K2",
+    "name": "Shipping and returns, answered",
+    "sent": 3967,
+    "sent_12m": 2832,
+    "opened": 1902,
+    "clicked": 366,
+    "orders": 61,
+    "revenue": 2423.9
+   },
+   {
+    "email_id": "K3",
+    "name": "Last reminder",
+    "sent": 3891,
+    "sent_12m": 2783,
+    "opened": 1760,
+    "clicked": 348,
+    "orders": 55,
+    "revenue": 2226.0
+   }
+  ],
+  "post_purchase": [
+   {
+    "email_id": "P1",
+    "name": "How to use it",
+    "sent": 7403,
+    "sent_12m": 5021,
+    "opened": 4616,
+    "clicked": 1022,
+    "orders": 0,
+    "revenue": 0.0
+   },
+   {
+    "email_id": "P2",
+    "name": "Your AM and PM routine",
+    "sent": 4766,
+    "sent_12m": 3126,
+    "opened": 2431,
+    "clicked": 386,
+    "orders": 0,
+    "revenue": 0.0
+   },
+   {
+    "email_id": "P3",
+    "name": "How is your skin?",
+    "sent": 7080,
+    "sent_12m": 4873,
+    "opened": 3472,
+    "clicked": 691,
+    "orders": 0,
+    "revenue": 0.0
+   },
+   {
+    "email_id": "P4",
+    "name": "Pairs well with",
+    "sent": 4468,
+    "sent_12m": 2972,
+    "opened": 1871,
+    "clicked": 245,
+    "orders": 34,
+    "revenue": 1660.0
+   },
+   {
+    "email_id": "P5",
+    "name": "Give $10, get $10",
+    "sent": 4156,
+    "sent_12m": 2788,
+    "opened": 1643,
+    "clicked": 181,
+    "orders": 0,
+    "revenue": 0.0
+   }
+  ],
+  "replenish": [
+   {
+    "email_id": "R1",
+    "name": "Running low?",
+    "sent": 5533,
+    "sent_12m": 3901,
+    "opened": 2908,
+    "clicked": 878,
+    "orders": 313,
+    "revenue": 17356.0
+   },
+   {
+    "email_id": "R2",
+    "name": "Your refill, one tap away",
+    "sent": 4749,
+    "sent_12m": 3405,
+    "opened": 2147,
+    "clicked": 474,
+    "orders": 145,
+    "revenue": 7653.0
+   }
+  ],
+  "vip": [
+   {
+    "email_id": "V1",
+    "name": "You're a Dewly VIP",
+    "sent": 277,
+    "sent_12m": 209,
+    "opened": 191,
+    "clicked": 55,
+    "orders": 0,
+    "revenue": 0.0
+   },
+   {
+    "email_id": "V2",
+    "name": "Early access, before everyone",
+    "sent": 273,
+    "sent_12m": 207,
+    "opened": 177,
+    "clicked": 49,
+    "orders": 0,
+    "revenue": 0.0
+   }
+  ],
+  "welcome": [
+   {
+    "email_id": "W1",
+    "name": "Your code",
+    "sent": 26525,
+    "sent_12m": 16301,
+    "opened": 15294,
+    "clicked": 3208,
+    "orders": 833,
+    "revenue": 37136.7
+   },
+   {
+    "email_id": "W2",
+    "name": "Why Dewly",
+    "sent": 25550,
+    "sent_12m": 15708,
+    "opened": 11172,
+    "clicked": 1033,
+    "orders": 215,
+    "revenue": 9548.1
+   },
+   {
+    "email_id": "W3",
+    "name": "Skin quiz",
+    "sent": 25147,
+    "sent_12m": 15493,
+    "opened": 10318,
+    "clicked": 1290,
+    "orders": 206,
+    "revenue": 9695.7
+   },
+   {
+    "email_id": "W4",
+    "name": "Proof",
+    "sent": 24751,
+    "sent_12m": 15286,
+    "opened": 9376,
+    "clicked": 851,
+    "orders": 159,
+    "revenue": 6671.7
+   },
+   {
+    "email_id": "W5",
+    "name": "Last call",
+    "sent": 24438,
+    "sent_12m": 15127,
+    "opened": 10301,
+    "clicked": 1491,
+    "orders": 413,
+    "revenue": 18714.6
+   }
+  ],
+  "winback": [
+   {
+    "email_id": "X1",
+    "name": "We saved your routine",
+    "sent": 3591,
+    "sent_12m": 2651,
+    "opened": 1365,
+    "clicked": 231,
+    "orders": 78,
+    "revenue": 4220.0
+   },
+   {
+    "email_id": "X2",
+    "name": "What changed?",
+    "sent": 3402,
+    "sent_12m": 2547,
+    "opened": 1170,
+    "clicked": 117,
+    "orders": 26,
+    "revenue": 1259.0
+   },
+   {
+    "email_id": "X3",
+    "name": "15% to come back",
+    "sent": 3155,
+    "sent_12m": 2412,
+    "opened": 1115,
+    "clicked": 214,
+    "orders": 63,
+    "revenue": 2868.75
+   }
+  ]
+ },
+ "welcome": {
+  "entered": 26525,
+  "buyers": 1826,
+  "recovered_in_window": 226
+ },
+ "reviews": 373,
+ "referrals": 72,
+ "quiz_answers": {
+  "dry": 428,
+  "combination": 416,
+  "oily": 347,
+  "sensitive": 99
+ },
+ "segments": [
+  {
+   "stage": "Subscriber, no order",
+   "count": 16907
+  },
+  {
+   "stage": "Unsubscribed, no order",
+   "count": 4618
+  },
+  {
+   "stage": "Lapsed",
+   "count": 2198
+  },
+  {
+   "stage": "Inactive",
+   "count": 1448
+  },
+  {
+   "stage": "Active",
+   "count": 678
+  },
+  {
+   "stage": "At risk",
+   "count": 351
+  },
+  {
+   "stage": "New customer",
+   "count": 325
+  }
+ ],
+ "vip": [
+  {
+   "tier": "Member",
+   "count": 4175
+  },
+  {
+   "tier": "Insider",
+   "count": 639
+  },
+  {
+   "tier": "VIP",
+   "count": 186
+  }
+ ],
+ "rfm_grid": [
+  {
+   "r": 1,
+   "f": 1,
+   "n": 787
+  },
+  {
+   "r": 1,
+   "f": 2,
+   "n": 148
+  },
+  {
+   "r": 1,
+   "f": 3,
+   "n": 41
+  },
+  {
+   "r": 1,
+   "f": 4,
+   "n": 22
+  },
+  {
+   "r": 1,
+   "f": 5,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "f": 1,
+   "n": 702
+  },
+  {
+   "r": 2,
+   "f": 2,
+   "n": 181
+  },
+  {
+   "r": 2,
+   "f": 3,
+   "n": 57
+  },
+  {
+   "r": 2,
+   "f": 4,
+   "n": 47
+  },
+  {
+   "r": 2,
+   "f": 5,
+   "n": 13
+  },
+  {
+   "r": 3,
+   "f": 1,
+   "n": 695
+  },
+  {
+   "r": 3,
+   "f": 2,
+   "n": 155
+  },
+  {
+   "r": 3,
+   "f": 3,
+   "n": 70
+  },
+  {
+   "r": 3,
+   "f": 4,
+   "n": 61
+  },
+  {
+   "r": 3,
+   "f": 5,
+   "n": 19
+  },
+  {
+   "r": 4,
+   "f": 1,
+   "n": 687
+  },
+  {
+   "r": 4,
+   "f": 2,
+   "n": 170
+  },
+  {
+   "r": 4,
+   "f": 3,
+   "n": 70
+  },
+  {
+   "r": 4,
+   "f": 4,
+   "n": 53
+  },
+  {
+   "r": 4,
+   "f": 5,
+   "n": 20
+  },
+  {
+   "r": 5,
+   "f": 1,
+   "n": 620
+  },
+  {
+   "r": 5,
+   "f": 2,
+   "n": 192
+  },
+  {
+   "r": 5,
+   "f": 3,
+   "n": 83
+  },
+  {
+   "r": 5,
+   "f": 4,
+   "n": 73
+  },
+  {
+   "r": 5,
+   "f": 5,
+   "n": 32
+  }
+ ],
+ "cohorts": [
+  {
+   "cohort": "2024 Q4",
+   "customers": 134,
+   "repeat_60": 0.209,
+   "repeat_90": 0.2836,
+   "repeat_180": 0.3358
+  },
+  {
+   "cohort": "2025 Q1",
+   "customers": 379,
+   "repeat_60": 0.2111,
+   "repeat_90": 0.3008,
+   "repeat_180": 0.343
+  },
+  {
+   "cohort": "2025 Q2",
+   "customers": 475,
+   "repeat_60": 0.1874,
+   "repeat_90": 0.2926,
+   "repeat_180": 0.3663
+  },
+  {
+   "cohort": "2025 Q3",
+   "customers": 548,
+   "repeat_60": 0.2135,
+   "repeat_90": 0.3084,
+   "repeat_180": 0.3613
+  },
+  {
+   "cohort": "2025 Q4",
+   "customers": 636,
+   "repeat_60": 0.2013,
+   "repeat_90": 0.2987,
+   "repeat_180": 0.3553
+  },
+  {
+   "cohort": "2026 Q1",
+   "customers": 724,
+   "repeat_60": 0.2127,
+   "repeat_90": 0.297,
+   "repeat_180": 0.3508
+  },
+  {
+   "cohort": "2026 Q2",
+   "customers": 295,
+   "repeat_60": 0.1525,
+   "repeat_90": 0.2373,
+   "repeat_180": 0.278
+  }
+ ],
+ "products": [
+  {
+   "id": "P01",
+   "name": "Cloud Gel Cleanser",
+   "category": "Cleanser",
+   "price": 22,
+   "unit_cost": 6.2,
+   "days_supply": 60,
+   "units": 1691,
+   "first_order_units": 1019
+  },
+  {
+   "id": "P02",
+   "name": "Barrier Repair Serum",
+   "category": "Serum",
+   "price": 38,
+   "unit_cost": 10.6,
+   "days_supply": 45,
+   "units": 2945,
+   "first_order_units": 1855
+  },
+  {
+   "id": "P03",
+   "name": "Daily Dew Moisturizer",
+   "category": "Moisturizer",
+   "price": 32,
+   "unit_cost": 9.0,
+   "days_supply": 60,
+   "units": 2111,
+   "first_order_units": 1229
+  },
+  {
+   "id": "P04",
+   "name": "Clear Day SPF 50",
+   "category": "Sunscreen",
+   "price": 28,
+   "unit_cost": 8.4,
+   "days_supply": 45,
+   "units": 1493,
+   "first_order_units": 931
+  },
+  {
+   "id": "P05",
+   "name": "Night Renewal Oil",
+   "category": "Treatment",
+   "price": 42,
+   "unit_cost": 12.6,
+   "days_supply": 75,
+   "units": 1034,
+   "first_order_units": 638
+  },
+  {
+   "id": "P06",
+   "name": "Soft Exfoliating Toner",
+   "category": "Toner",
+   "price": 26,
+   "unit_cost": 7.3,
+   "days_supply": 90,
+   "units": 1010,
+   "first_order_units": 614
+  },
+  {
+   "id": "P07",
+   "name": "Dew Routine Trio",
+   "category": "Bundle",
+   "price": 79,
+   "unit_cost": 25.8,
+   "days_supply": 60,
+   "units": 882,
+   "first_order_units": 510
+  }
+ ]
+}

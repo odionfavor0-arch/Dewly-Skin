@@ -1,0 +1,8 @@
+product_id,product_name,category,price_usd,unit_cost_usd,days_supply
+P01,Cloud Gel Cleanser,Cleanser,22,6.2,60
+P02,Barrier Repair Serum,Serum,38,10.6,45
+P03,Daily Dew Moisturizer,Moisturizer,32,9.0,60
+P04,Clear Day SPF 50,Sunscreen,28,8.4,45
+P05,Night Renewal Oil,Treatment,42,12.6,75
+P06,Soft Exfoliating Toner,Toner,26,7.3,90
+P07,Dew Routine Trio,Bundle,79,25.8,60

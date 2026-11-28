@@ -1,0 +1,121 @@
+month,channel,visitors,new_subscribers,first_orders_within_30d
+2024-11,Direct,1682,49,6
+2024-11,Google search,1715,91,11
+2024-11,Influencers,1525,68,8
+2024-11,Meta ads,3762,187,19
+2024-11,TikTok and Instagram (organic),6264,204,28
+2024-12,Direct,1996,55,7
+2024-12,Google search,1531,78,7
+2024-12,Influencers,1650,73,8
+2024-12,Meta ads,4241,195,18
+2024-12,TikTok and Instagram (organic),7092,236,23
+2025-01,Direct,2034,59,8
+2025-01,Google search,1860,106,17
+2025-01,Influencers,1963,87,11
+2025-01,Meta ads,4100,179,22
+2025-01,TikTok and Instagram (organic),7351,241,31
+2025-02,Direct,2132,64,5
+2025-02,Google search,2196,124,17
+2025-02,Influencers,2239,92,11
+2025-02,Meta ads,4291,205,24
+2025-02,TikTok and Instagram (organic),7177,252,25
+2025-03,Direct,2055,59,12
+2025-03,Google search,2361,124,14
+2025-03,Influencers,1926,83,10
+2025-03,Meta ads,5051,232,24
+2025-03,TikTok and Instagram (organic),7926,274,32
+2025-04,Direct,1985,64,11
+2025-04,Google search,2281,113,13
+2025-04,Influencers,1875,90,7
+2025-04,Meta ads,5791,262,25
+2025-04,TikTok and Instagram (organic),8611,295,30
+2025-05,Direct,2042,56,5
+2025-05,Google search,2430,121,19
+2025-05,Influencers,2426,113,12
+2025-05,Meta ads,6340,285,28
+2025-05,TikTok and Instagram (organic),9476,327,37
+2025-06,Direct,2700,88,11
+2025-06,Google search,2362,126,16
+2025-06,Influencers,2372,100,5
+2025-06,Meta ads,5481,252,29
+2025-06,TikTok and Instagram (organic),10292,339,55
+2025-07,Direct,2465,76,7
+2025-07,Google search,2072,112,17
+2025-07,Influencers,2211,98,9
+2025-07,Meta ads,5982,285,29
+2025-07,TikTok and Instagram (organic),10961,338,35
+2025-08,Direct,2928,81,11
+2025-08,Google search,3222,159,23
+2025-08,Influencers,3030,129,14
+2025-08,Meta ads,6400,322,38
+2025-08,TikTok and Instagram (organic),11039,381,38
+2025-09,Direct,3346,94,8
+2025-09,Google search,3242,164,22
+2025-09,Influencers,3383,141,14
+2025-09,Meta ads,7456,305,23
+2025-09,TikTok and Instagram (organic),9721,349,39
+2025-10,Direct,2820,84,10
+2025-10,Google search,3447,175,23
+2025-10,Influencers,2977,127,17
+2025-10,Meta ads,7701,346,33
+2025-10,TikTok and Instagram (organic),11943,410,57
+2025-11,Direct,3106,94,13
+2025-11,Google search,3280,164,15
+2025-11,Influencers,3000,129,10
+2025-11,Meta ads,6086,303,27
+2025-11,TikTok and Instagram (organic),10958,375,29
+2025-12,Direct,3363,100,14
+2025-12,Google search,3429,174,16
+2025-12,Influencers,3657,141,17
+2025-12,Meta ads,7288,329,44
+2025-12,TikTok and Instagram (organic),13011,455,50
+2026-01,Direct,3237,93,10
+2026-01,Google search,2815,164,24
+2026-01,Influencers,3481,149,16
+2026-01,Meta ads,7171,354,36
+2026-01,TikTok and Instagram (organic),13038,428,35
+2026-02,Direct,3148,96,6
+2026-02,Google search,3191,168,18
+2026-02,Influencers,3456,160,18
+2026-02,Meta ads,7955,373,43
+2026-02,TikTok and Instagram (organic),12408,418,42
+2026-03,Direct,3327,102,6
+2026-03,Google search,4716,220,28
+2026-03,Influencers,3745,158,23
+2026-03,Meta ads,8305,398,53
+2026-03,TikTok and Instagram (organic),12232,452,47
+2026-04,Direct,3269,93,5
+2026-04,Google search,3743,203,19
+2026-04,Influencers,3259,153,19
+2026-04,Meta ads,8838,392,48
+2026-04,TikTok and Instagram (organic),14940,479,64
+2026-05,Direct,3136,92,5
+2026-05,Google search,4342,218,24
+2026-05,Influencers,3706,171,27
+2026-05,Meta ads,8402,398,37
+2026-05,TikTok and Instagram (organic),14481,461,42
+2026-06,Direct,4061,117,16
+2026-06,Google search,3723,204,30
+2026-06,Influencers,3633,173,20
+2026-06,Meta ads,11485,474,46
+2026-06,TikTok and Instagram (organic),13901,474,59
+2026-07,Direct,4683,135,16
+2026-07,Google search,3677,198,26
+2026-07,Influencers,4001,173,23
+2026-07,Meta ads,9022,432,57
+2026-07,TikTok and Instagram (organic),14871,487,62
+2026-08,Direct,3705,112,13
+2026-08,Google search,4721,260,35
+2026-08,Influencers,4370,193,18
+2026-08,Meta ads,9336,422,50
+2026-08,TikTok and Instagram (organic),16974,581,57
+2026-09,Direct,3867,113,14
+2026-09,Google search,4440,224,29
+2026-09,Influencers,3883,175,17
+2026-09,Meta ads,10488,470,53
+2026-09,TikTok and Instagram (organic),15200,521,56
+2026-10,Direct,4675,135,12
+2026-10,Google search,4436,258,22
+2026-10,Influencers,5185,223,12
+2026-10,Meta ads,10722,518,46
+2026-10,TikTok and Instagram (organic),17041,572,47

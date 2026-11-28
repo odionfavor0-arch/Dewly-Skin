@@ -1,0 +1,584 @@
+month,flow,email_id,sent,opened,clicked,orders,revenue_usd,email_name
+2024-11,browse,B1,13,6,0,0,0.0,Still thinking about it?
+2024-11,browse,B2,9,2,1,0,0.0,How it works on skin like yours
+2024-11,cart,C1,17,11,3,1,28.8,Your cart is saved
+2024-11,cart,C2,15,7,2,2,57.8,Questions before you buy?
+2024-11,cart,C3,13,7,3,2,103.1,Still here for 24 more hours
+2024-11,checkout,K1,17,8,1,1,28.8,Finish your order
+2024-11,checkout,K2,16,5,0,0,0.0,"Shipping and returns, answered"
+2024-11,checkout,K3,16,7,3,1,34.2,Last reminder
+2024-11,post_purchase,P1,42,24,3,0,0.0,How to use it
+2024-11,post_purchase,P2,34,22,5,0,0.0,Your AM and PM routine
+2024-11,post_purchase,P3,15,8,1,0,0.0,How is your skin?
+2024-11,post_purchase,P4,4,3,1,0,0.0,Pairs well with
+2024-11,welcome,W1,599,351,79,20,716.4,Your code
+2024-11,welcome,W2,561,243,23,6,231.3,Why Dewly
+2024-11,welcome,W3,513,230,36,5,261.9,Skin quiz
+2024-11,welcome,W4,468,169,17,3,106.2,Proof
+2024-11,welcome,W5,427,171,30,6,354.6,Last call
+2024-12,browse,B1,74,37,6,0,0.0,Still thinking about it?
+2024-12,browse,B2,74,34,2,1,38.0,How it works on skin like yours
+2024-12,cart,C1,48,22,7,3,163.0,Your cart is saved
+2024-12,cart,C2,45,18,2,1,32.0,Questions before you buy?
+2024-12,cart,C3,41,17,3,1,22.0,Still here for 24 more hours
+2024-12,checkout,K1,34,17,3,2,117.0,Finish your order
+2024-12,checkout,K2,31,17,7,1,63.0,"Shipping and returns, answered"
+2024-12,checkout,K3,29,14,4,2,130.5,Last reminder
+2024-12,post_purchase,P1,88,57,16,0,0.0,How to use it
+2024-12,post_purchase,P2,77,36,6,0,0.0,Your AM and PM routine
+2024-12,post_purchase,P3,73,37,9,0,0.0,How is your skin?
+2024-12,post_purchase,P4,59,19,2,0,0.0,Pairs well with
+2024-12,post_purchase,P5,43,10,1,0,0.0,"Give $10, get $10"
+2024-12,replenish,R1,18,9,2,2,130.0,Running low?
+2024-12,replenish,R2,6,2,0,0,0.0,"Your refill, one tap away"
+2024-12,welcome,W1,637,377,66,19,754.2,Your code
+2024-12,welcome,W2,626,281,31,5,207.0,Why Dewly
+2024-12,welcome,W3,620,244,28,7,377.1,Skin quiz
+2024-12,welcome,W4,616,216,21,4,160.2,Proof
+2024-12,welcome,W5,600,250,27,10,465.3,Last call
+2025-01,browse,B1,136,77,16,4,146.0,Still thinking about it?
+2025-01,browse,B2,121,43,5,1,22.0,How it works on skin like yours
+2025-01,cart,C1,68,34,11,3,174.0,Your cart is saved
+2025-01,cart,C2,62,34,9,2,66.0,Questions before you buy?
+2025-01,cart,C3,61,23,3,2,60.8,Still here for 24 more hours
+2025-01,checkout,K1,46,28,8,3,85.6,Finish your order
+2025-01,checkout,K2,41,14,3,2,117.9,"Shipping and returns, answered"
+2025-01,checkout,K3,38,19,3,0,0.0,Last reminder
+2025-01,post_purchase,P1,107,74,14,0,0.0,How to use it
+2025-01,post_purchase,P2,85,49,7,0,0.0,Your AM and PM routine
+2025-01,post_purchase,P3,99,52,17,0,0.0,How is your skin?
+2025-01,post_purchase,P4,81,41,8,2,54.0,Pairs well with
+2025-01,post_purchase,P5,77,36,2,0,0.0,"Give $10, get $10"
+2025-01,replenish,R1,69,32,10,2,213.0,Running low?
+2025-01,replenish,R2,42,22,6,3,199.0,"Your refill, one tap away"
+2025-01,vip,V1,1,1,0,0,0.0,You're a Dewly VIP
+2025-01,welcome,W1,672,402,99,19,1030.5,Your code
+2025-01,welcome,W2,642,279,26,6,227.7,Why Dewly
+2025-01,welcome,W3,640,263,31,4,151.2,Skin quiz
+2025-01,welcome,W4,635,259,24,2,134.1,Proof
+2025-01,welcome,W5,636,269,42,19,927.0,Last call
+2025-02,browse,B1,195,99,6,2,56.0,Still thinking about it?
+2025-02,browse,B2,188,76,9,1,79.0,How it works on skin like yours
+2025-02,cart,C1,53,28,6,3,139.0,Your cart is saved
+2025-02,cart,C2,52,25,6,1,54.0,Questions before you buy?
+2025-02,cart,C3,48,24,1,1,28.8,Still here for 24 more hours
+2025-02,checkout,K1,69,41,19,7,230.2,Finish your order
+2025-02,checkout,K2,61,32,2,0,0.0,"Shipping and returns, answered"
+2025-02,checkout,K3,62,32,6,2,66.2,Last reminder
+2025-02,post_purchase,P1,157,98,22,0,0.0,How to use it
+2025-02,post_purchase,P2,132,63,8,0,0.0,Your AM and PM routine
+2025-02,post_purchase,P3,129,60,10,0,0.0,How is your skin?
+2025-02,post_purchase,P4,102,44,5,1,38.0,Pairs well with
+2025-02,post_purchase,P5,68,27,3,0,0.0,"Give $10, get $10"
+2025-02,replenish,R1,66,41,14,5,198.0,Running low?
+2025-02,replenish,R2,66,29,3,0,0.0,"Your refill, one tap away"
+2025-02,vip,V1,2,1,0,0,0.0,You're a Dewly VIP
+2025-02,vip,V2,2,2,2,0,0.0,"Early access, before everyone"
+2025-02,welcome,W1,737,407,96,30,1301.4,Your code
+2025-02,welcome,W2,702,296,22,4,181.8,Why Dewly
+2025-02,welcome,W3,672,269,35,7,315.0,Skin quiz
+2025-02,welcome,W4,640,226,27,3,111.6,Proof
+2025-02,welcome,W5,630,280,35,10,545.4,Last call
+2025-02,winback,X1,37,15,3,1,22.0,We saved your routine
+2025-02,winback,X2,23,7,2,0,0.0,What changed?
+2025-02,winback,X3,6,4,0,0,0.0,15% to come back
+2025-03,browse,B1,269,110,12,4,150.0,Still thinking about it?
+2025-03,browse,B2,266,111,8,1,38.0,How it works on skin like yours
+2025-03,cart,C1,79,34,11,5,200.8,Your cart is saved
+2025-03,cart,C2,73,33,9,3,94.0,Questions before you buy?
+2025-03,cart,C3,69,30,7,6,279.8,Still here for 24 more hours
+2025-03,checkout,K1,87,48,17,5,185.8,Finish your order
+2025-03,checkout,K2,83,34,4,0,0.0,"Shipping and returns, answered"
+2025-03,checkout,K3,82,34,5,3,133.4,Last reminder
+2025-03,post_purchase,P1,186,122,30,0,0.0,How to use it
+2025-03,post_purchase,P2,131,70,7,0,0.0,Your AM and PM routine
+2025-03,post_purchase,P3,174,85,16,0,0.0,How is your skin?
+2025-03,post_purchase,P4,130,52,8,2,117.0,Pairs well with
+2025-03,post_purchase,P5,131,51,5,0,0.0,"Give $10, get $10"
+2025-03,replenish,R1,127,65,17,8,338.0,Running low?
+2025-03,replenish,R2,87,40,8,3,112.0,"Your refill, one tap away"
+2025-03,vip,V1,1,1,1,0,0.0,You're a Dewly VIP
+2025-03,vip,V2,1,0,0,0,0.0,"Early access, before everyone"
+2025-03,welcome,W1,772,438,99,24,1177.2,Your code
+2025-03,welcome,W2,747,327,26,6,199.8,Why Dewly
+2025-03,welcome,W3,745,291,39,7,315.9,Skin quiz
+2025-03,welcome,W4,750,287,18,2,106.2,Proof
+2025-03,welcome,W5,751,314,47,10,512.1,Last call
+2025-03,winback,X1,62,20,3,1,111.0,We saved your routine
+2025-03,winback,X2,59,16,3,1,38.0,What changed?
+2025-03,winback,X3,45,14,3,1,51.0,15% to come back
+2025-04,browse,B1,309,135,24,5,160.0,Still thinking about it?
+2025-04,browse,B2,302,117,10,0,0.0,How it works on skin like yours
+2025-04,cart,C1,97,52,23,12,484.6,Your cart is saved
+2025-04,cart,C2,84,42,11,6,161.4,Questions before you buy?
+2025-04,cart,C3,78,28,4,2,44.0,Still here for 24 more hours
+2025-04,checkout,K1,90,49,15,3,111.6,Finish your order
+2025-04,checkout,K2,85,38,7,1,25.2,"Shipping and returns, answered"
+2025-04,checkout,K3,82,49,13,3,150.4,Last reminder
+2025-04,post_purchase,P1,194,122,31,0,0.0,How to use it
+2025-04,post_purchase,P2,149,70,10,0,0.0,Your AM and PM routine
+2025-04,post_purchase,P3,183,92,15,0,0.0,How is your skin?
+2025-04,post_purchase,P4,121,55,9,1,58.0,Pairs well with
+2025-04,post_purchase,P5,130,55,10,0,0.0,"Give $10, get $10"
+2025-04,replenish,R1,153,85,34,8,354.0,Running low?
+2025-04,replenish,R2,115,55,13,5,252.0,"Your refill, one tap away"
+2025-04,vip,V1,6,5,1,0,0.0,You're a Dewly VIP
+2025-04,vip,V2,6,3,1,0,0.0,"Early access, before everyone"
+2025-04,welcome,W1,824,471,104,20,955.8,Your code
+2025-04,welcome,W2,794,329,32,5,256.5,Why Dewly
+2025-04,welcome,W3,784,322,41,10,421.2,Skin quiz
+2025-04,welcome,W4,745,293,24,6,203.4,Proof
+2025-04,welcome,W5,735,304,46,12,473.4,Last call
+2025-04,winback,X1,67,18,3,1,32.0,We saved your routine
+2025-04,winback,X2,49,19,3,1,28.0,What changed?
+2025-04,winback,X3,56,16,4,1,27.2,15% to come back
+2025-05,browse,B1,435,209,27,3,155.0,Still thinking about it?
+2025-05,browse,B2,426,180,13,1,38.0,How it works on skin like yours
+2025-05,cart,C1,136,70,20,13,412.4,Your cart is saved
+2025-05,cart,C2,124,63,10,3,97.2,Questions before you buy?
+2025-05,cart,C3,117,48,7,1,38.0,Still here for 24 more hours
+2025-05,checkout,K1,110,57,14,5,148.8,Finish your order
+2025-05,checkout,K2,106,47,7,1,42.0,"Shipping and returns, answered"
+2025-05,checkout,K3,104,50,11,3,130.9,Last reminder
+2025-05,post_purchase,P1,195,123,20,0,0.0,How to use it
+2025-05,post_purchase,P2,132,67,11,0,0.0,Your AM and PM routine
+2025-05,post_purchase,P3,216,113,22,0,0.0,How is your skin?
+2025-05,post_purchase,P4,146,57,6,2,102.0,Pairs well with
+2025-05,post_purchase,P5,127,49,8,0,0.0,"Give $10, get $10"
+2025-05,replenish,R1,157,75,14,6,394.0,Running low?
+2025-05,replenish,R2,159,73,12,6,231.0,"Your refill, one tap away"
+2025-05,vip,V1,5,2,1,0,0.0,You're a Dewly VIP
+2025-05,vip,V2,4,3,0,0,0.0,"Early access, before everyone"
+2025-05,welcome,W1,901,519,98,29,1293.3,Your code
+2025-05,welcome,W2,870,371,53,9,289.8,Why Dewly
+2025-05,welcome,W3,849,359,39,7,435.6,Skin quiz
+2025-05,welcome,W4,847,307,26,2,63.0,Proof
+2025-05,welcome,W5,830,315,37,10,447.3,Last call
+2025-05,winback,X1,109,40,6,1,50.0,We saved your routine
+2025-05,winback,X2,110,46,3,0,0.0,What changed?
+2025-05,winback,X3,81,22,4,1,40.8,15% to come back
+2025-06,browse,B1,529,239,38,5,167.8,Still thinking about it?
+2025-06,browse,B2,516,202,19,1,38.0,How it works on skin like yours
+2025-06,cart,C1,125,70,21,11,350.0,Your cart is saved
+2025-06,cart,C2,111,55,9,1,28.0,Questions before you buy?
+2025-06,cart,C3,108,43,3,2,101.0,Still here for 24 more hours
+2025-06,checkout,K1,114,64,23,5,194.4,Finish your order
+2025-06,checkout,K2,108,52,11,1,28.0,"Shipping and returns, answered"
+2025-06,checkout,K3,110,50,7,0,0.0,Last reminder
+2025-06,post_purchase,P1,252,148,33,0,0.0,How to use it
+2025-06,post_purchase,P2,173,95,15,0,0.0,Your AM and PM routine
+2025-06,post_purchase,P3,205,105,20,0,0.0,How is your skin?
+2025-06,post_purchase,P4,141,63,8,1,22.0,Pairs well with
+2025-06,post_purchase,P5,123,43,5,0,0.0,"Give $10, get $10"
+2025-06,replenish,R1,141,72,31,9,498.0,Running low?
+2025-06,replenish,R2,135,64,13,1,60.0,"Your refill, one tap away"
+2025-06,vip,V1,3,1,0,0,0.0,You're a Dewly VIP
+2025-06,vip,V2,4,4,1,0,0.0,"Early access, before everyone"
+2025-06,welcome,W1,906,518,119,32,1237.5,Your code
+2025-06,welcome,W2,872,399,38,9,361.8,Why Dewly
+2025-06,welcome,W3,874,352,29,6,255.6,Skin quiz
+2025-06,welcome,W4,857,334,43,11,553.5,Proof
+2025-06,welcome,W5,842,367,55,20,809.1,Last call
+2025-06,winback,X1,111,44,7,3,182.0,We saved your routine
+2025-06,winback,X2,107,31,2,0,0.0,What changed?
+2025-06,winback,X3,107,28,3,0,0.0,15% to come back
+2025-07,browse,B1,670,307,47,7,240.0,Still thinking about it?
+2025-07,browse,B2,652,245,29,1,28.0,How it works on skin like yours
+2025-07,cart,C1,168,95,30,9,286.2,Your cart is saved
+2025-07,cart,C2,161,85,12,3,136.8,Questions before you buy?
+2025-07,cart,C3,158,68,8,2,76.0,Still here for 24 more hours
+2025-07,checkout,K1,140,83,32,7,269.2,Finish your order
+2025-07,checkout,K2,134,61,11,4,127.2,"Shipping and returns, answered"
+2025-07,checkout,K3,125,71,13,3,109.4,Last reminder
+2025-07,post_purchase,P1,256,155,37,0,0.0,How to use it
+2025-07,post_purchase,P2,163,93,12,0,0.0,Your AM and PM routine
+2025-07,post_purchase,P3,241,123,27,0,0.0,How is your skin?
+2025-07,post_purchase,P4,168,71,9,2,64.0,Pairs well with
+2025-07,post_purchase,P5,169,76,10,0,0.0,"Give $10, get $10"
+2025-07,replenish,R1,208,118,31,13,925.0,Running low?
+2025-07,replenish,R2,158,76,21,8,364.0,"Your refill, one tap away"
+2025-07,vip,V1,15,11,2,0,0.0,You're a Dewly VIP
+2025-07,vip,V2,11,6,3,0,0.0,"Early access, before everyone"
+2025-07,welcome,W1,909,524,107,25,1251.9,Your code
+2025-07,welcome,W2,886,401,34,10,440.1,Why Dewly
+2025-07,welcome,W3,854,366,35,6,160.2,Skin quiz
+2025-07,welcome,W4,864,304,24,7,243.0,Proof
+2025-07,welcome,W5,849,354,54,20,748.8,Last call
+2025-07,winback,X1,117,49,9,3,203.0,We saved your routine
+2025-07,winback,X2,115,42,0,0,0.0,What changed?
+2025-07,winback,X3,103,40,9,5,237.15,15% to come back
+2025-08,browse,B1,706,313,46,6,298.0,Still thinking about it?
+2025-08,browse,B2,692,264,24,0,0.0,How it works on skin like yours
+2025-08,cart,C1,166,76,35,12,421.1,Your cart is saved
+2025-08,cart,C2,148,62,9,4,177.0,Questions before you buy?
+2025-08,cart,C3,140,74,12,3,72.0,Still here for 24 more hours
+2025-08,checkout,K1,152,89,33,9,356.4,Finish your order
+2025-08,checkout,K2,141,66,11,2,53.2,"Shipping and returns, answered"
+2025-08,checkout,K3,142,58,16,2,96.0,Last reminder
+2025-08,post_purchase,P1,290,179,39,0,0.0,How to use it
+2025-08,post_purchase,P2,180,96,15,0,0.0,Your AM and PM routine
+2025-08,post_purchase,P3,282,157,33,0,0.0,How is your skin?
+2025-08,post_purchase,P4,166,58,11,2,120.0,Pairs well with
+2025-08,post_purchase,P5,156,64,8,0,0.0,"Give $10, get $10"
+2025-08,replenish,R1,198,95,32,15,873.0,Running low?
+2025-08,replenish,R2,172,84,21,8,534.0,"Your refill, one tap away"
+2025-08,vip,V1,13,8,1,0,0.0,You're a Dewly VIP
+2025-08,vip,V2,16,12,5,0,0.0,"Early access, before everyone"
+2025-08,welcome,W1,1072,623,133,33,1465.2,Your code
+2025-08,welcome,W2,1023,441,48,7,311.4,Why Dewly
+2025-08,welcome,W3,1014,422,50,11,521.1,Skin quiz
+2025-08,welcome,W4,991,328,16,3,68.4,Proof
+2025-08,welcome,W5,994,413,51,11,426.6,Last call
+2025-08,winback,X1,119,46,4,2,54.0,We saved your routine
+2025-08,winback,X2,105,39,5,0,0.0,What changed?
+2025-08,winback,X3,111,35,5,2,54.4,15% to come back
+2025-09,browse,B1,733,372,59,7,302.0,Still thinking about it?
+2025-09,browse,B2,719,296,23,2,60.0,How it works on skin like yours
+2025-09,cart,C1,172,88,27,12,429.0,Your cart is saved
+2025-09,cart,C2,161,76,7,1,42.0,Questions before you buy?
+2025-09,cart,C3,160,70,12,4,134.0,Still here for 24 more hours
+2025-09,checkout,K1,134,83,24,8,291.5,Finish your order
+2025-09,checkout,K2,127,54,10,2,101.0,"Shipping and returns, answered"
+2025-09,checkout,K3,123,55,8,1,22.0,Last reminder
+2025-09,post_purchase,P1,297,184,47,0,0.0,How to use it
+2025-09,post_purchase,P2,189,88,11,0,0.0,Your AM and PM routine
+2025-09,post_purchase,P3,293,136,24,0,0.0,How is your skin?
+2025-09,post_purchase,P4,185,87,11,3,162.0,Pairs well with
+2025-09,post_purchase,P5,160,64,7,0,0.0,"Give $10, get $10"
+2025-09,replenish,R1,245,138,46,14,919.0,Running low?
+2025-09,replenish,R2,192,93,21,9,300.0,"Your refill, one tap away"
+2025-09,vip,V1,9,6,3,0,0.0,You're a Dewly VIP
+2025-09,vip,V2,9,4,0,0,0.0,"Early access, before everyone"
+2025-09,welcome,W1,1053,607,113,31,1426.5,Your code
+2025-09,welcome,W2,1029,462,43,10,514.8,Why Dewly
+2025-09,welcome,W3,1018,407,52,8,317.7,Skin quiz
+2025-09,welcome,W4,1000,398,33,4,115.2,Proof
+2025-09,welcome,W5,981,414,60,17,868.5,Last call
+2025-09,winback,X1,151,59,11,5,374.0,We saved your routine
+2025-09,winback,X2,140,41,5,2,149.0,What changed?
+2025-09,winback,X3,107,42,9,2,118.15,15% to come back
+2025-10,browse,B1,886,404,66,8,244.0,Still thinking about it?
+2025-10,browse,B2,875,338,28,0,0.0,How it works on skin like yours
+2025-10,cart,C1,228,129,34,11,423.1,Your cart is saved
+2025-10,cart,C2,213,93,17,4,140.0,Questions before you buy?
+2025-10,cart,C3,206,92,17,2,80.0,Still here for 24 more hours
+2025-10,checkout,K1,215,107,39,11,493.4,Finish your order
+2025-10,checkout,K2,202,107,25,4,119.4,"Shipping and returns, answered"
+2025-10,checkout,K3,195,88,12,1,28.8,Last reminder
+2025-10,post_purchase,P1,318,194,40,0,0.0,How to use it
+2025-10,post_purchase,P2,195,93,15,0,0.0,Your AM and PM routine
+2025-10,post_purchase,P3,297,155,27,0,0.0,How is your skin?
+2025-10,post_purchase,P4,193,81,13,2,130.0,Pairs well with
+2025-10,post_purchase,P5,184,75,8,0,0.0,"Give $10, get $10"
+2025-10,replenish,R1,250,128,34,13,615.0,Running low?
+2025-10,replenish,R2,212,97,21,6,432.0,"Your refill, one tap away"
+2025-10,vip,V1,13,8,1,0,0.0,You're a Dewly VIP
+2025-10,vip,V2,13,8,2,0,0.0,"Early access, before everyone"
+2025-10,welcome,W1,1142,655,136,45,1854.9,Your code
+2025-10,welcome,W2,1090,462,44,11,420.3,Why Dewly
+2025-10,welcome,W3,1071,432,59,7,262.8,Skin quiz
+2025-10,welcome,W4,1052,394,35,9,338.4,Proof
+2025-10,welcome,W5,1036,420,68,13,557.1,Last call
+2025-10,winback,X1,167,60,12,3,132.0,We saved your routine
+2025-10,winback,X2,147,41,3,2,76.0,What changed?
+2025-10,winback,X3,127,57,7,2,73.1,15% to come back
+2025-11,browse,B1,970,458,76,8,279.0,Still thinking about it?
+2025-11,browse,B2,946,391,46,3,196.0,How it works on skin like yours
+2025-11,cart,C1,231,124,36,15,627.6,Your cart is saved
+2025-11,cart,C2,221,119,17,3,112.0,Questions before you buy?
+2025-11,cart,C3,222,93,17,2,70.0,Still here for 24 more hours
+2025-11,checkout,K1,192,105,30,5,179.4,Finish your order
+2025-11,checkout,K2,183,97,25,2,62.2,"Shipping and returns, answered"
+2025-11,checkout,K3,181,89,23,3,136.0,Last reminder
+2025-11,post_purchase,P1,325,211,49,0,0.0,How to use it
+2025-11,post_purchase,P2,206,108,20,0,0.0,Your AM and PM routine
+2025-11,post_purchase,P3,329,156,28,0,0.0,How is your skin?
+2025-11,post_purchase,P4,186,76,9,2,126.0,Pairs well with
+2025-11,post_purchase,P5,189,73,7,0,0.0,"Give $10, get $10"
+2025-11,replenish,R1,236,127,43,21,1158.0,Running low?
+2025-11,replenish,R2,223,109,15,6,388.0,"Your refill, one tap away"
+2025-11,vip,V1,20,13,5,0,0.0,You're a Dewly VIP
+2025-11,vip,V2,17,11,5,0,0.0,"Early access, before everyone"
+2025-11,welcome,W1,1064,590,131,25,1078.2,Your code
+2025-11,welcome,W2,1040,465,41,8,381.6,Why Dewly
+2025-11,welcome,W3,1015,406,43,5,313.2,Skin quiz
+2025-11,welcome,W4,1008,405,32,3,205.2,Proof
+2025-11,welcome,W5,1008,426,61,19,797.4,Last call
+2025-11,winback,X1,173,62,12,6,326.0,We saved your routine
+2025-11,winback,X2,161,67,6,0,0.0,What changed?
+2025-11,winback,X3,160,50,13,1,22.1,15% to come back
+2025-12,browse,B1,1019,460,60,7,214.0,Still thinking about it?
+2025-12,browse,B2,1031,411,37,4,167.0,How it works on skin like yours
+2025-12,cart,C1,259,155,48,14,578.3,Your cart is saved
+2025-12,cart,C2,242,113,28,7,265.1,Questions before you buy?
+2025-12,cart,C3,222,107,14,2,44.0,Still here for 24 more hours
+2025-12,checkout,K1,194,111,44,11,360.4,Finish your order
+2025-12,checkout,K2,185,85,18,5,202.2,"Shipping and returns, answered"
+2025-12,checkout,K3,182,84,20,3,97.4,Last reminder
+2025-12,post_purchase,P1,358,212,36,0,0.0,How to use it
+2025-12,post_purchase,P2,217,120,18,0,0.0,Your AM and PM routine
+2025-12,post_purchase,P3,337,164,28,0,0.0,How is your skin?
+2025-12,post_purchase,P4,202,88,5,0,0.0,Pairs well with
+2025-12,post_purchase,P5,191,81,12,0,0.0,"Give $10, get $10"
+2025-12,replenish,R1,280,151,52,19,1059.0,Running low?
+2025-12,replenish,R2,234,105,20,5,304.0,"Your refill, one tap away"
+2025-12,vip,V1,11,10,4,0,0.0,You're a Dewly VIP
+2025-12,vip,V2,13,8,2,0,0.0,"Early access, before everyone"
+2025-12,welcome,W1,1200,696,143,33,1542.6,Your code
+2025-12,welcome,W2,1163,535,50,14,547.2,Why Dewly
+2025-12,welcome,W3,1144,471,53,9,415.8,Skin quiz
+2025-12,welcome,W4,1131,433,38,6,326.7,Proof
+2025-12,welcome,W5,1119,492,79,18,556.2,Last call
+2025-12,winback,X1,170,72,14,6,402.0,We saved your routine
+2025-12,winback,X2,170,61,11,4,180.0,What changed?
+2025-12,winback,X3,171,67,6,2,64.6,15% to come back
+2026-01,browse,B1,1061,495,77,12,441.0,Still thinking about it?
+2026-01,browse,B2,1028,435,44,4,136.0,How it works on skin like yours
+2026-01,cart,C1,265,139,42,7,261.4,Your cart is saved
+2026-01,cart,C2,265,131,26,9,439.7,Questions before you buy?
+2026-01,cart,C3,263,108,14,4,150.0,Still here for 24 more hours
+2026-01,checkout,K1,202,117,37,11,486.9,Finish your order
+2026-01,checkout,K2,188,89,10,2,134.1,"Shipping and returns, answered"
+2026-01,checkout,K3,178,78,19,2,100.8,Last reminder
+2026-01,post_purchase,P1,351,211,39,0,0.0,How to use it
+2026-01,post_purchase,P2,210,115,21,0,0.0,Your AM and PM routine
+2026-01,post_purchase,P3,336,152,31,0,0.0,How is your skin?
+2026-01,post_purchase,P4,211,88,14,1,42.0,Pairs well with
+2026-01,post_purchase,P5,204,75,7,0,0.0,"Give $10, get $10"
+2026-01,replenish,R1,297,153,38,11,498.0,Running low?
+2026-01,replenish,R2,254,114,29,11,669.0,"Your refill, one tap away"
+2026-01,vip,V1,9,6,5,0,0.0,You're a Dewly VIP
+2026-01,vip,V2,12,9,1,0,0.0,"Early access, before everyone"
+2026-01,welcome,W1,1188,698,146,42,2095.2,Your code
+2026-01,welcome,W2,1127,509,44,5,242.1,Why Dewly
+2026-01,welcome,W3,1128,447,41,6,339.3,Skin quiz
+2026-01,welcome,W4,1127,429,29,6,163.8,Proof
+2026-01,welcome,W5,1120,481,66,13,537.3,Last call
+2026-01,winback,X1,181,72,15,4,212.0,We saved your routine
+2026-01,winback,X2,170,60,6,1,48.0,What changed?
+2026-01,winback,X3,158,63,19,5,313.65,15% to come back
+2026-02,browse,B1,995,458,69,8,230.0,Still thinking about it?
+2026-02,browse,B2,989,382,34,3,104.0,How it works on skin like yours
+2026-02,cart,C1,246,136,38,16,573.8,Your cart is saved
+2026-02,cart,C2,223,97,14,2,44.0,Questions before you buy?
+2026-02,cart,C3,218,96,17,4,129.8,Still here for 24 more hours
+2026-02,checkout,K1,226,127,35,9,372.4,Finish your order
+2026-02,checkout,K2,215,98,29,5,208.2,"Shipping and returns, answered"
+2026-02,checkout,K3,217,98,16,4,168.9,Last reminder
+2026-02,post_purchase,P1,352,219,57,0,0.0,How to use it
+2026-02,post_purchase,P2,229,114,21,0,0.0,Your AM and PM routine
+2026-02,post_purchase,P3,356,175,39,0,0.0,How is your skin?
+2026-02,post_purchase,P4,214,96,17,1,28.0,Pairs well with
+2026-02,post_purchase,P5,181,69,9,0,0.0,"Give $10, get $10"
+2026-02,replenish,R1,248,130,37,12,620.0,Running low?
+2026-02,replenish,R2,224,102,23,4,225.0,"Your refill, one tap away"
+2026-02,vip,V1,14,8,2,0,0.0,You're a Dewly VIP
+2026-02,vip,V2,10,6,1,0,0.0,"Early access, before everyone"
+2026-02,welcome,W1,1214,708,145,34,1804.5,Your code
+2026-02,welcome,W2,1166,522,47,4,169.2,Why Dewly
+2026-02,welcome,W3,1168,487,60,14,644.4,Skin quiz
+2026-02,welcome,W4,1144,450,50,10,501.3,Proof
+2026-02,welcome,W5,1117,479,65,19,973.8,Last call
+2026-02,winback,X1,183,70,10,2,161.0,We saved your routine
+2026-02,winback,X2,178,62,9,2,80.0,What changed?
+2026-02,winback,X3,166,67,12,3,128.35,15% to come back
+2026-03,browse,B1,1180,559,94,14,534.0,Still thinking about it?
+2026-03,browse,B2,1153,471,52,4,120.0,How it works on skin like yours
+2026-03,cart,C1,297,147,43,13,573.9,Your cart is saved
+2026-03,cart,C2,288,138,23,5,156.0,Questions before you buy?
+2026-03,cart,C3,281,121,15,3,123.4,Still here for 24 more hours
+2026-03,checkout,K1,253,138,48,7,278.4,Finish your order
+2026-03,checkout,K2,243,135,28,5,183.3,"Shipping and returns, answered"
+2026-03,checkout,K3,242,96,17,4,106.8,Last reminder
+2026-03,post_purchase,P1,417,252,51,0,0.0,How to use it
+2026-03,post_purchase,P2,250,108,14,0,0.0,Your AM and PM routine
+2026-03,post_purchase,P3,394,187,32,0,0.0,How is your skin?
+2026-03,post_purchase,P4,233,86,12,2,136.0,Pairs well with
+2026-03,post_purchase,P5,240,81,11,0,0.0,"Give $10, get $10"
+2026-03,replenish,R1,311,168,56,17,741.0,Running low?
+2026-03,replenish,R2,268,127,29,12,570.0,"Your refill, one tap away"
+2026-03,vip,V1,22,17,2,0,0.0,You're a Dewly VIP
+2026-03,vip,V2,23,19,5,0,0.0,"Early access, before everyone"
+2026-03,welcome,W1,1331,768,176,48,2085.3,Your code
+2026-03,welcome,W2,1286,550,38,6,324.9,Why Dewly
+2026-03,welcome,W3,1269,554,76,15,724.5,Skin quiz
+2026-03,welcome,W4,1248,504,50,11,509.4,Proof
+2026-03,welcome,W5,1253,535,78,19,721.8,Last call
+2026-03,winback,X1,211,82,14,6,289.0,We saved your routine
+2026-03,winback,X2,211,81,11,1,26.0,What changed?
+2026-03,winback,X3,185,69,15,6,200.6,15% to come back
+2026-04,browse,B1,1260,567,90,13,398.0,Still thinking about it?
+2026-04,browse,B2,1237,483,57,4,140.0,How it works on skin like yours
+2026-04,cart,C1,279,152,53,16,753.4,Your cart is saved
+2026-04,cart,C2,261,128,16,6,175.4,Questions before you buy?
+2026-04,cart,C3,258,96,15,3,108.0,Still here for 24 more hours
+2026-04,checkout,K1,248,139,41,6,232.3,Finish your order
+2026-04,checkout,K2,245,124,31,4,125.2,"Shipping and returns, answered"
+2026-04,checkout,K3,234,96,21,4,158.8,Last reminder
+2026-04,post_purchase,P1,417,263,54,0,0.0,How to use it
+2026-04,post_purchase,P2,256,128,21,0,0.0,Your AM and PM routine
+2026-04,post_purchase,P3,411,208,41,0,0.0,How is your skin?
+2026-04,post_purchase,P4,240,101,11,1,60.0,Pairs well with
+2026-04,post_purchase,P5,214,84,11,0,0.0,"Give $10, get $10"
+2026-04,replenish,R1,312,172,53,20,1196.0,Running low?
+2026-04,replenish,R2,270,115,28,9,460.0,"Your refill, one tap away"
+2026-04,vip,V1,16,8,2,0,0.0,You're a Dewly VIP
+2026-04,vip,V2,15,10,4,0,0.0,"Early access, before everyone"
+2026-04,welcome,W1,1320,788,154,43,1560.6,Your code
+2026-04,welcome,W2,1267,572,46,13,757.8,Why Dewly
+2026-04,welcome,W3,1247,493,82,10,484.2,Skin quiz
+2026-04,welcome,W4,1228,452,44,9,280.8,Proof
+2026-04,welcome,W5,1211,510,70,24,1205.1,Last call
+2026-04,winback,X1,207,86,14,6,198.0,We saved your routine
+2026-04,winback,X2,173,46,2,0,0.0,What changed?
+2026-04,winback,X3,170,45,10,2,113.9,15% to come back
+2026-05,browse,B1,1328,607,89,8,336.0,Still thinking about it?
+2026-05,browse,B2,1321,545,62,8,282.0,How it works on skin like yours
+2026-05,cart,C1,309,160,53,19,793.2,Your cart is saved
+2026-05,cart,C2,283,136,32,3,92.0,Questions before you buy?
+2026-05,cart,C3,278,132,17,3,155.0,Still here for 24 more hours
+2026-05,checkout,K1,249,145,40,12,443.8,Finish your order
+2026-05,checkout,K2,239,117,21,2,70.0,"Shipping and returns, answered"
+2026-05,checkout,K3,236,102,15,1,28.8,Last reminder
+2026-05,post_purchase,P1,397,246,53,0,0.0,How to use it
+2026-05,post_purchase,P2,253,140,28,0,0.0,Your AM and PM routine
+2026-05,post_purchase,P3,395,199,32,0,0.0,How is your skin?
+2026-05,post_purchase,P4,250,108,14,1,38.0,Pairs well with
+2026-05,post_purchase,P5,240,90,7,0,0.0,"Give $10, get $10"
+2026-05,replenish,R1,360,185,70,16,809.0,Running low?
+2026-05,replenish,R2,314,135,26,6,422.0,"Your refill, one tap away"
+2026-05,vip,V1,10,5,3,0,0.0,You're a Dewly VIP
+2026-05,vip,V2,14,10,4,0,0.0,"Early access, before everyone"
+2026-05,welcome,W1,1340,753,159,32,1365.3,Your code
+2026-05,welcome,W2,1308,566,46,6,217.8,Why Dewly
+2026-05,welcome,W3,1289,547,74,10,558.0,Skin quiz
+2026-05,welcome,W4,1281,479,47,9,336.6,Proof
+2026-05,welcome,W5,1245,525,90,25,1104.3,Last call
+2026-05,winback,X1,228,86,17,3,236.0,We saved your routine
+2026-05,winback,X2,228,77,3,1,58.0,What changed?
+2026-05,winback,X3,227,70,12,3,137.7,15% to come back
+2026-06,browse,B1,1283,602,91,9,332.0,Still thinking about it?
+2026-06,browse,B2,1281,520,52,3,92.0,How it works on skin like yours
+2026-06,cart,C1,303,154,42,17,672.8,Your cart is saved
+2026-06,cart,C2,285,136,26,8,328.8,Questions before you buy?
+2026-06,cart,C3,275,111,11,5,194.0,Still here for 24 more hours
+2026-06,checkout,K1,260,132,45,14,553.2,Finish your order
+2026-06,checkout,K2,246,108,16,3,119.4,"Shipping and returns, answered"
+2026-06,checkout,K3,241,110,26,5,201.2,Last reminder
+2026-06,post_purchase,P1,422,263,65,0,0.0,How to use it
+2026-06,post_purchase,P2,250,123,21,0,0.0,Your AM and PM routine
+2026-06,post_purchase,P3,388,199,49,0,0.0,How is your skin?
+2026-06,post_purchase,P4,244,98,9,0,0.0,Pairs well with
+2026-06,post_purchase,P5,222,80,3,0,0.0,"Give $10, get $10"
+2026-06,replenish,R1,308,161,46,19,958.0,Running low?
+2026-06,replenish,R2,294,130,42,8,487.0,"Your refill, one tap away"
+2026-06,vip,V1,24,15,6,0,0.0,You're a Dewly VIP
+2026-06,vip,V2,14,9,3,0,0.0,"Early access, before everyone"
+2026-06,welcome,W1,1441,846,169,52,2441.7,Your code
+2026-06,welcome,W2,1373,550,47,13,682.2,Why Dewly
+2026-06,welcome,W3,1360,549,71,8,481.5,Skin quiz
+2026-06,welcome,W4,1324,512,49,9,307.8,Proof
+2026-06,welcome,W5,1318,562,83,20,884.7,Last call
+2026-06,winback,X1,248,92,14,4,198.0,We saved your routine
+2026-06,winback,X2,234,89,9,1,70.0,What changed?
+2026-06,winback,X3,212,75,12,3,164.9,15% to come back
+2026-07,browse,B1,1444,695,93,11,344.0,Still thinking about it?
+2026-07,browse,B2,1416,580,57,4,124.0,How it works on skin like yours
+2026-07,cart,C1,337,189,50,18,697.1,Your cart is saved
+2026-07,cart,C2,321,154,31,8,362.8,Questions before you buy?
+2026-07,cart,C3,313,128,14,3,113.4,Still here for 24 more hours
+2026-07,checkout,K1,280,151,48,10,385.2,Finish your order
+2026-07,checkout,K2,269,132,17,2,116.1,"Shipping and returns, answered"
+2026-07,checkout,K3,266,112,25,2,104.6,Last reminder
+2026-07,post_purchase,P1,478,305,65,0,0.0,How to use it
+2026-07,post_purchase,P2,312,168,35,0,0.0,Your AM and PM routine
+2026-07,post_purchase,P3,459,205,50,0,0.0,How is your skin?
+2026-07,post_purchase,P4,276,117,8,1,42.0,Pairs well with
+2026-07,post_purchase,P5,265,93,10,0,0.0,"Give $10, get $10"
+2026-07,replenish,R1,368,189,45,18,993.0,Running low?
+2026-07,replenish,R2,287,122,27,6,226.0,"Your refill, one tap away"
+2026-07,vip,V1,20,17,4,0,0.0,You're a Dewly VIP
+2026-07,vip,V2,28,18,5,0,0.0,"Early access, before everyone"
+2026-07,welcome,W1,1426,807,162,48,1944.0,Your code
+2026-07,welcome,W2,1372,600,58,12,561.6,Why Dewly
+2026-07,welcome,W3,1344,574,85,14,494.1,Skin quiz
+2026-07,welcome,W4,1316,503,55,10,603.9,Proof
+2026-07,welcome,W5,1305,558,74,18,770.4,Last call
+2026-07,winback,X1,274,102,16,6,282.0,We saved your routine
+2026-07,winback,X2,267,87,10,3,108.0,What changed?
+2026-07,winback,X3,246,88,19,6,244.8,15% to come back
+2026-08,browse,B1,1379,633,83,15,577.0,Still thinking about it?
+2026-08,browse,B2,1367,562,67,5,140.0,How it works on skin like yours
+2026-08,cart,C1,346,187,53,20,707.3,Your cart is saved
+2026-08,cart,C2,331,157,28,6,236.2,Questions before you buy?
+2026-08,cart,C3,320,137,20,5,165.6,Still here for 24 more hours
+2026-08,checkout,K1,310,177,52,11,411.6,Finish your order
+2026-08,checkout,K2,293,145,18,2,60.2,"Shipping and returns, answered"
+2026-08,checkout,K3,293,139,19,1,19.8,Last reminder
+2026-08,post_purchase,P1,478,298,72,0,0.0,How to use it
+2026-08,post_purchase,P2,318,160,24,0,0.0,Your AM and PM routine
+2026-08,post_purchase,P3,476,227,42,0,0.0,How is your skin?
+2026-08,post_purchase,P4,289,114,11,1,38.0,Pairs well with
+2026-08,post_purchase,P5,281,118,10,0,0.0,"Give $10, get $10"
+2026-08,replenish,R1,380,213,67,21,1346.0,Running low?
+2026-08,replenish,R2,347,141,34,8,290.0,"Your refill, one tap away"
+2026-08,vip,V1,20,16,2,0,0.0,You're a Dewly VIP
+2026-08,vip,V2,13,6,1,0,0.0,"Early access, before everyone"
+2026-08,welcome,W1,1568,913,194,50,2378.7,Your code
+2026-08,welcome,W2,1507,648,63,15,616.5,Why Dewly
+2026-08,welcome,W3,1482,630,74,10,505.8,Skin quiz
+2026-08,welcome,W4,1485,555,44,9,295.2,Proof
+2026-08,welcome,W5,1453,593,85,26,1468.8,Last call
+2026-08,winback,X1,231,93,12,1,22.0,We saved your routine
+2026-08,winback,X2,225,71,7,2,155.0,What changed?
+2026-08,winback,X3,232,80,19,7,283.05,15% to come back
+2026-09,browse,B1,1432,679,99,21,697.0,Still thinking about it?
+2026-09,browse,B2,1395,581,59,4,181.0,How it works on skin like yours
+2026-09,cart,C1,365,203,64,11,444.0,Your cart is saved
+2026-09,cart,C2,353,169,36,8,331.3,Questions before you buy?
+2026-09,cart,C3,344,144,26,7,314.2,Still here for 24 more hours
+2026-09,checkout,K1,277,157,43,12,436.2,Finish your order
+2026-09,checkout,K2,273,120,24,5,168.0,"Shipping and returns, answered"
+2026-09,checkout,K3,264,112,23,3,147.1,Last reminder
+2026-09,post_purchase,P1,503,321,77,0,0.0,How to use it
+2026-09,post_purchase,P2,302,157,16,0,0.0,Your AM and PM routine
+2026-09,post_purchase,P3,457,230,47,0,0.0,How is your skin?
+2026-09,post_purchase,P4,294,119,18,3,133.0,Pairs well with
+2026-09,post_purchase,P5,274,117,16,0,0.0,"Give $10, get $10"
+2026-09,replenish,R1,363,181,48,21,1187.0,Running low?
+2026-09,replenish,R2,325,141,28,7,376.0,"Your refill, one tap away"
+2026-09,vip,V1,24,20,3,0,0.0,You're a Dewly VIP
+2026-09,vip,V2,28,20,3,0,0.0,"Early access, before everyone"
+2026-09,welcome,W1,1503,862,193,50,2194.2,Your code
+2026-09,welcome,W2,1463,626,62,10,525.6,Why Dewly
+2026-09,welcome,W3,1435,591,81,13,680.4,Skin quiz
+2026-09,welcome,W4,1429,553,58,12,554.4,Proof
+2026-09,welcome,W5,1429,637,96,31,1280.7,Last call
+2026-09,winback,X1,276,104,22,8,387.0,We saved your routine
+2026-09,winback,X2,250,88,6,1,38.0,What changed?
+2026-09,winback,X3,217,78,16,7,412.25,15% to come back
+2026-10,browse,B1,1549,715,98,9,376.0,Still thinking about it?
+2026-10,browse,B2,1530,652,68,4,120.0,How it works on skin like yours
+2026-10,cart,C1,387,224,66,21,770.9,Your cart is saved
+2026-10,cart,C2,361,168,30,8,270.0,Questions before you buy?
+2026-10,cart,C3,351,149,16,4,114.0,Still here for 24 more hours
+2026-10,checkout,K1,268,158,57,12,605.8,Finish your order
+2026-10,checkout,K2,253,125,31,6,298.1,"Shipping and returns, answered"
+2026-10,checkout,K3,249,117,23,2,54.0,Last reminder
+2026-10,post_purchase,P1,523,335,72,0,0.0,How to use it
+2026-10,post_purchase,P2,323,148,25,0,0.0,Your AM and PM routine
+2026-10,post_purchase,P3,535,247,51,0,0.0,How is your skin?
+2026-10,post_purchase,P4,333,149,26,3,150.0,Pairs well with
+2026-10,post_purchase,P5,287,132,11,0,0.0,"Give $10, get $10"
+2026-10,replenish,R1,438,220,58,23,1334.0,Running low?
+2026-10,replenish,R2,365,171,34,14,752.0,"Your refill, one tap away"
+2026-10,vip,V1,19,12,7,0,0.0,You're a Dewly VIP
+2026-10,vip,V2,20,9,1,0,0.0,"Early access, before everyone"
+2026-10,welcome,W1,1706,973,187,49,2181.6,Your code
+2026-10,welcome,W2,1636,738,71,21,879.3,Why Dewly
+2026-10,welcome,W3,1612,612,76,7,259.2,Skin quiz
+2026-10,welcome,W4,1565,586,47,9,383.4,Proof
+2026-10,welcome,W5,1549,632,92,23,1278.9,Last call
+2026-10,winback,X1,269,93,13,6,347.0,We saved your routine
+2026-10,winback,X2,280,99,11,4,205.0,What changed?
+2026-10,winback,X3,268,105,17,4,181.05,15% to come back
