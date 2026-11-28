@@ -36,21 +36,22 @@ All waits for emails 2 onward in welcome, post-purchase and replenishment use "W
 ## Welcome flow build, step by step
 
 1. Trigger: Added to List. Trigger filters as above.
-2. Email W1, no delay. Dynamic block: if `skin_concern` is set (quiz), show the discovery block for that concern; otherwise show "shop by concern" tiles and bestsellers.
-3. Time delay: 1 day, at 10:00 in the recipient's timezone.
-4. Conditional split: Viewed Product at least once since starting this flow.
-   - Yes → WP1 (dynamic product block from the last Viewed Product event) → delay 2 days → WP2 → delay 2 days → WP3.
-   - No → WB1 → delay 2 days → conditional split: Viewed Product at least once since starting this flow.
-     - Yes → WP2 → delay 2 days → WP3.
-     - No → WB2 → delay 2 days → WB3.
-5. All branches → delay to day 7 → W5 (dynamic block: last viewed product if any, else picks for `skin_concern`).
-6. Delay to day 9, then conditional split on Active on Site count since starting this flow:
-   - 3 or more → add to the "Hidden buyers" list (for the hidden-buyer flow; until it exists, continue to step 7).
-   - Clicked Email or Viewed Product at least once → step 7.
-   - Neither → update profile property `engagement = low` and end. Campaigns use that property to send to them at most once a week.
-7. Education track N1–N4, weekly from day 14, same flow filter.
+2. W1, no delay. Dynamic block: if `skin_concern` is set (quiz), show discovery for that concern; otherwise "shop by concern" tiles and bestsellers.
+3. Time delay: 1 hour.
+4. Conditional split: Viewed Product at least once in the last 1 hour.
+   - Yes → time delay until 1 hour after the last Viewed Product → WPE (dynamic block from the last Viewed Product event) → delay until 10:00 next day (recipient's timezone) → conditional split: Added to Cart at least once since starting this flow.
+     - Yes → nothing more here: the cart and checkout flows take over (they have higher priority, and the welcome flow filter removes anyone who orders).
+     - No → WPO (objections, reviews of that product, cross-sell block).
+   - No → delay until 5 hours after joining (smart send time inside 08:00–21:00) → WBE → delay until 10:00 next day → conditional split: Clicked WBE.
+     - Yes → WOH. Each answer button links with `?reason=` and updates the profile property `hesitation`.
+     - No → WNA. Each concern button updates `skin_concern`.
+5. All branches → S2 (day 2), S3 (day 4), S4 (day 5), S5 (day 7), S6 (day 9). Delays use "until 10:00 in the recipient's timezone".
+6. Day 10 conditional split on Active on Site count since starting the flow:
+   - 3 or more → add to the "Hidden buyers" list.
+   - Clicked Email or Viewed Product at least once → `engagement = engaged`.
+   - Neither → `engagement = low`; campaigns send to them at most once a week.
 
-WB1's concern buttons are links with `?concern=breakouts` (and so on). A small site script or a Klaviyo form updates `skin_concern` on click.
+Pausing welcome while a recovery flow runs: add to the welcome flow filter "Started Checkout zero times in the last 2 days" and "Added to Cart zero times in the last 3 days". Klaviyo skips an email when a flow filter fails, so add a short wait before each series email for anyone who was skipped. Browse recovery is a separate flow with Smart Sending on, so it never lands on the same day as a welcome email.
 
 ## Coupons
 

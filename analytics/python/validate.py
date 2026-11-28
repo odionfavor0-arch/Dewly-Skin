@@ -115,13 +115,20 @@ def main():
     check("revenue credited to emails matches the orders table",
           (src_rev.reindex(perf_rev.index, fill_value=0) - perf_rev).abs().max() < 1)
     # welcome flow structure
-    w_ids = perf[perf.flow == "welcome"].email_id.unique()
-    check("welcome uses the branching emails (W1, WP1-3, WB1-3, W5)", set(w_ids) == {"W1", "WP1", "WP2", "WP3", "WB1", "WB2", "WB3", "W5"})
-    check("every profile that reached the split took exactly one path",
+    w_ids = set(perf[perf.flow == "welcome"].email_id.unique())
+    check("welcome uses the behavior emails (W1, WPE, WPO, WBE, WOH, WNA, S2-S6)",
+          w_ids == {"W1", "WPE", "WPO", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6"})
+    check("every profile past email 1 took exactly one branch",
           set(prof.welcome_path.fillna("").unique()) <= {"", "product", "brand"})
-    rec = orders[(orders.source == "browse")]
-    rs = rec.customer_id.map(p.signed_up_at)
-    check("no browse-recovery order inside the 9-day welcome window", ((rec.ordered_at - rs).dt.days >= 9).all())
+    wsend = pd.read_csv(DATA / "flow_email_performance.csv")
+    first_order = orders[orders.status != "cancelled"].groupby("customer_id").ordered_at.min()
+    snd = pd.read_csv(DATA / "welcome_sends.csv", parse_dates=["sent_at"])
+    after = snd.customer_id.map(first_order)
+    check("no welcome email goes out after the person's first order", ~(snd.sent_at > after).any(),
+          f"{int((snd.sent_at > after).sum())} late")
+    ts = snd.sent_at.dt.tz_convert(None) if snd.sent_at.dt.tz is not None else snd.sent_at
+    loc = pd.Series([t.tz_convert(z).hour for t, z in zip(snd.sent_at, snd.customer_id.map(p.timezone))])
+    check("no welcome email after W1 sends in quiet hours (9pm to 8am local)", ((loc[snd.email_id.ne("W1").values] >= 8) & (loc[snd.email_id.ne("W1").values] < 21)).all())
     unsub = prof.dropna(subset=["unsubscribed_at"])
     check("unsubscribed profiles have email_consent = False", (~unsub.email_consent).all())
 

@@ -19,20 +19,20 @@ th, td { text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2;
 <p>Dewly Skin is a fictional US skincare brand selling seven products at $22 to $79. I designed its email lifecycle (eight flows and 32 emails, each email with one job) and built a 24-month simulated dataset to test the system end to end.</p>
 <div class="kpis">
 <div><b>5,000</b><span>customers from 26,525 sign-ups</span></div>
-<div><b>$373,354</b><span>delivered revenue, 70% gross margin</span></div>
-<div><b>46%</b><span>of revenue from flows</span></div>
-<div><b>30%</b><span>of customers ordered again</span></div>
+<div><b>$374,994</b><span>delivered revenue, 69% gross margin</span></div>
+<div><b>52%</b><span>of revenue from flows</span></div>
+<div><b>31%</b><span>of customers ordered again</span></div>
 </div></div>
 
 <h2>The problem</h2>
-<p>About 4.0% of site visitors join the list, mostly through a 10%-off pop-up, and more join from quizzes, lead ads, giveaways and live classes. Most visitors come from TikTok, Instagram and Meta ads and arrive curious, not ready to buy. The average first order is $43.83, so the business depends on a second order. That depends on the first product working, and on the customer reordering before it runs out.</p>
+<p>About 4.0% of site visitors join the list, mostly through a 10%-off pop-up, and more join from quizzes, lead ads, giveaways and live classes. Most visitors come from TikTok, Instagram and Meta ads and arrive curious, not ready to buy. The average first order is $44.58, so the business depends on a second order. That depends on the first product working, and on the customer reordering before it runs out.</p>
 
 <h2>What I built</h2>
-<table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody><tr><td>Welcome + education</td><td>Joins from 5 sources</td><td class=n>12</td><td class=n>175,714</td><td class=n>2,415</td><td class=n>$101,452</td><td class=n>$0.58</td></tr><tr><td>Browse recovery</td><td>Viewed, no cart, 60 min</td><td class=n>2</td><td class=n>39,599</td><td class=n>175</td><td class=n>$6,283</td><td class=n>$0.16</td></tr><tr><td>Cart recovery</td><td>Cart, no checkout, 60 min</td><td class=n>3</td><td class=n>15,184</td><td class=n>424</td><td class=n>$15,838</td><td class=n>$1.04</td></tr><tr><td>Checkout recovery</td><td>Checkout, no order, 60 min</td><td class=n>3</td><td class=n>13,119</td><td class=n>366</td><td class=n>$14,176</td><td class=n>$1.08</td></tr><tr><td>Post-purchase</td><td>Order delivered</td><td class=n>5</td><td class=n>27,627</td><td class=n>29</td><td class=n>$1,725</td><td class=n>$0.06</td></tr><tr><td>Replenishment</td><td>Days of supply</td><td class=n>2</td><td class=n>10,139</td><td class=n>413</td><td class=n>$22,354</td><td class=n>$2.20</td></tr><tr><td>Win-back</td><td>90 days, no order</td><td class=n>3</td><td class=n>10,083</td><td class=n>181</td><td class=n>$9,812</td><td class=n>$0.97</td></tr><tr><td>VIP</td><td>$200 in 12 months</td><td class=n>2</td><td class=n>513</td><td class=n>0</td><td class=n>$0</td><td class=n>$0.00</td></tr></tbody></table>
+<table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody><tr><td>Welcome</td><td>Joins from 5 sources</td><td class=n>11</td><td class=n>194,279</td><td class=n>2,492</td><td class=n>$111,233</td><td class=n>$0.57</td></tr><tr><td>Browse recovery</td><td>Viewed, no cart, 60 min</td><td class=n>2</td><td class=n>47,273</td><td class=n>240</td><td class=n>$8,527</td><td class=n>$0.18</td></tr><tr><td>Cart recovery</td><td>Cart, no checkout, 60 min</td><td class=n>3</td><td class=n>19,047</td><td class=n>497</td><td class=n>$19,076</td><td class=n>$1.00</td></tr><tr><td>Checkout recovery</td><td>Checkout, no order, 60 min</td><td class=n>3</td><td class=n>16,967</td><td class=n>546</td><td class=n>$21,772</td><td class=n>$1.28</td></tr><tr><td>Post-purchase</td><td>Order delivered</td><td class=n>5</td><td class=n>27,981</td><td class=n>22</td><td class=n>$1,121</td><td class=n>$0.04</td></tr><tr><td>Replenishment</td><td>Days of supply</td><td class=n>2</td><td class=n>10,449</td><td class=n>426</td><td class=n>$22,563</td><td class=n>$2.16</td></tr><tr><td>Win-back</td><td>90 days, no order</td><td class=n>3</td><td class=n>10,385</td><td class=n>224</td><td class=n>$11,610</td><td class=n>$1.12</td></tr><tr><td>VIP</td><td>$200 in 12 months</td><td class=n>2</td><td class=n>488</td><td class=n>0</td><td class=n>$0</td><td class=n>$0.00</td></tr></tbody></table>
 <ul>
-<li><b>Paths, not sequences.</b> After email 1, welcome splits on whether the person viewed a product. Product viewers get education and objection handling for that product; everyone else gets help finding their skin concern, then myths and proof. Day 9 splits again by engagement.</li>
+<li><b>Behavior, not a calendar.</b> The offer goes out at once. An hour later, browsers get education about the product they are looking at; everyone else gets brand education the same day. Carts hand off to recovery. Only people taking no action get the rest of the series: problem to solution, positioning, brand story, proof, offer reminder, all inside 10 days.</li>
 <li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block layout and one number to watch.</li>
-<li><b>Timed from behavior.</b> Post-purchase counts from delivery, replenishment from each product's days of supply, and welcome emails 2 to 5 send at 10am in the subscriber's own timezone.</li>
+
 <li><b>Higher intent wins.</b> Checkout recovery outranks cart, cart outranks welcome, and welcome outranks browse. Browse recovery is skipped if any email went out in the last 16 hours.</li>
 <li><b>Two discounts only.</b> WELCOME10 for the first order, BACK15 in the last win-back email. Recovery emails answer questions instead.</li>
 </ul>
@@ -40,21 +40,21 @@ th, td { text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2;
 
 <h2>Results in the simulation</h2>
 <div class="cols"><div>
-<table><thead><tr><th>Source</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Share</th></tr></thead><tbody><tr><td>Campaigns</td><td class=n>2,206</td><td class=n>$115,537</td><td class=n>30.9%</td></tr><tr><td>Welcome flow</td><td class=n>2,241</td><td class=n>$92,535</td><td class=n>24.8%</td></tr><tr><td>Direct and organic</td><td class=n>1,638</td><td class=n>$86,176</td><td class=n>23.1%</td></tr><tr><td>Replenishment</td><td class=n>413</td><td class=n>$22,354</td><td class=n>6.0%</td></tr><tr><td>Cart recovery</td><td class=n>424</td><td class=n>$15,838</td><td class=n>4.2%</td></tr><tr><td>Checkout recovery</td><td class=n>366</td><td class=n>$14,176</td><td class=n>3.8%</td></tr><tr><td>Win-back</td><td class=n>181</td><td class=n>$9,812</td><td class=n>2.6%</td></tr><tr><td>Welcome nurture</td><td class=n>174</td><td class=n>$8,917</td><td class=n>2.4%</td></tr><tr><td>Browse recovery</td><td class=n>175</td><td class=n>$6,283</td><td class=n>1.7%</td></tr><tr><td>Post-purchase</td><td class=n>29</td><td class=n>$1,725</td><td class=n>0.5%</td></tr></tbody></table>
+<table><thead><tr><th>Source</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Share</th></tr></thead><tbody><tr><td>Welcome flow</td><td class=n>2,492</td><td class=n>$111,233</td><td class=n>29.7%</td></tr><tr><td>Campaigns</td><td class=n>1,971</td><td class=n>$104,059</td><td class=n>27.7%</td></tr><tr><td>Direct and organic</td><td class=n>1,459</td><td class=n>$75,032</td><td class=n>20.0%</td></tr><tr><td>Replenishment</td><td class=n>426</td><td class=n>$22,563</td><td class=n>6.0%</td></tr><tr><td>Checkout recovery</td><td class=n>546</td><td class=n>$21,772</td><td class=n>5.8%</td></tr><tr><td>Cart recovery</td><td class=n>497</td><td class=n>$19,076</td><td class=n>5.1%</td></tr><tr><td>Win-back</td><td class=n>224</td><td class=n>$11,610</td><td class=n>3.1%</td></tr><tr><td>Browse recovery</td><td class=n>240</td><td class=n>$8,527</td><td class=n>2.3%</td></tr><tr><td>Post-purchase</td><td class=n>22</td><td class=n>$1,121</td><td class=n>0.3%</td></tr></tbody></table>
 <p class="muted">An order is credited to the last flow email clicked before it. Campaigns are not simulated email by email.</p>
 </div><div>
 <ul>
-<li>Welcome email 1 reaches everyone and earns $38,265, 3.14% orders per send.</li>
-<li>Welcome branches on behavior. 10.3% of people on the product path ordered, against 4.6% on the brand path. 2,759 brand-path people started browsing and switched to the objections email.</li>
-<li>4,865 subscribers have a saved skin concern, from the quiz or a one-tap answer in welcome.</li>
-<li>Replenishment email 1 earns $2.92 per send, the highest of any email.</li>
-<li>73% of customers have gone more than 90 days without an order.</li>
+<li>Welcome email 1 reaches everyone and earns $36,584, 3.00% orders per send.</li>
+<li>Welcome reacts to behavior. 25% of subscribers were browsing an hour after the offer; 12.5% of them ordered within 10 days, against 8.0% of those who were not. 1,313 browsers added to cart and were handed to cart recovery.</li>
+<li>4,904 subscribers have a saved skin concern, from the quiz or a one-tap answer in welcome.</li>
+<li>Replenishment email 1 earns $2.77 per send, the highest of any email.</li>
+<li>74% of customers have gone more than 90 days without an order.</li>
 </ul></div></div>
 
 <h2>What I would do next</h2>
 <ul>
 <li>Move effort to retention: replenishment by skin type, and a second win-back path for customers with two or more orders.</li>
-<li>Ask for the skin concern in welcome email 1, so more people reach the product path sooner.</li>
+<li>Test asking for the skin concern in the offer email itself, so the brand-branch emails can be personal from the first touch.</li>
 <li>Build the hidden-buyer flow for the subscribers who visited 3 or more times in 9 days without ordering.</li>
 <li>Test a 4-hour cart reminder against 60 minutes before adding more cart emails.</li>
 <li>Keep a 10% holdout on welcome and win-back to measure what the flows add, not just what they are credited with.</li>

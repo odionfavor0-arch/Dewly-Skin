@@ -21,7 +21,7 @@ A complete email lifecycle system for **Dewly Skin**, a fictional US direct-to-c
 
 | Flow | Trigger | Emails | Job |
 |---|---|---|---|
-| Welcome | Joins the list from any of 5 sources | 8 emails on two paths (product or brand), then a 4-email education track | First order within 9 days; keep teaching the ones not ready yet |
+| Welcome | Joins the list from any of 5 sources | Offer at once; browsing → product education, objections and proof; not browsing → brand education, then objection handling or a new angle; no action → 5-email series inside 10 days | First order within 10 days |
 | Browse recovery | Product view, no cart for 60 min | 2 | Bring back browsers, with no discount |
 | Cart recovery | Cart, no checkout for 60 min | 3 | Recover the cart |
 | Checkout recovery | Checkout, no order for 60 min | 3 | Remove the last doubt about shipping or returns |
@@ -34,9 +34,9 @@ A complete email lifecycle system for **Dewly Skin**, a fictional US direct-to-c
 
 - 5,000 customers from 26,525 pop-up sign-ups over 24 months
 - 4.0% sign-up rate, 41,946 visitors in October 2026
-- $373,354 delivered revenue at a 70% gross margin after product cost
-- Flows bring in 46% of revenue; the welcome flow and its education track bring in $101,452
-- 30% of customers ordered more than once
+- $374,994 delivered revenue at a 70% gross margin after product cost
+- Flows bring in 52% of revenue; the welcome flow brings in $111,233
+- 31% of customers ordered more than once
 
 ## Run it
 

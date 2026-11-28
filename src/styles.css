@@ -155,3 +155,5 @@ footer { font-size: 14px; color: var(--mut); }
 @media (max-width: 900px) { .wf-grid { grid-template-columns: 1fr; } .wf-side { position: static; } }
 .wf-swipe { display: none; }
 @media (max-width: 600px) { .wf-svgwrap { overflow-x: auto; margin: 0 -12px; padding: 0 12px; } .wf-svg { min-width: 540px; } .wf-swipe { display: block; } }
+.wfn .t.sm { font-size: 11px; }
+.wfn-head rect { fill: var(--ink); stroke: var(--ink); } .wfn-head .t { fill: var(--bg); font-size: 12px; }

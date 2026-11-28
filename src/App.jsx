@@ -214,21 +214,20 @@ function Block({ b: [k, t, s] }) {
 
 /* ---------------------------------------------------------------- welcome, branching */
 const PATH_GROUPS = [
-  ['all1', 'Everyone', 'The first email goes to every new subscriber, two minutes after they join.', ['W1']],
-  ['product', 'Product path', 'For people who viewed a product by day 1. They already have something in mind, so these emails teach and answer doubts about that product.', ['WP1', 'WP2', 'WP3']],
-  ['brand', 'Brand path', 'For people who have not browsed yet. These emails find their skin concern and build trust before selling. If they start browsing after day 1, they jump to the objections email.', ['WB1', 'WB2', 'WB3']],
-  ['all2', 'Both paths meet', 'Everyone still without an order gets the deadline reminder.', ['W5']],
-  ['nurture', 'Education track, after day 9', 'For people who clicked or browsed but did not buy. One email a week, then they move to regular campaigns.', ['N1', 'N2', 'N3', 'N4']],
+  ['all', 'Straight away, for everyone', 'They signed up for an offer, so the first email gives it to them with the code at the top.', ['W1']],
+  ['product', 'Browsing branch', 'For people browsing an hour after email 1. The next email is about the product they are looking at, sent while they still have it open.', ['WPE', 'WPO']],
+  ['brand', 'Brand branch', 'For people who are not browsing. They get brand education the same day. Whether they click it decides the next email.', ['WBE', 'WOH', 'WNA']],
+  ['series', 'The series, for anyone still without an order', 'People taking no action get the rest of the series inside 10 days. Email 1, the offer, was step one.', ['S2', 'S3', 'S4', 'S5', 'S6']],
 ]
 function WelcomeView({ flow }) {
   const [picked, setPicked] = useState('W1')
-  const { M, ORDERED, pSwitch } = WELCOME_NUMBERS
+  const { M, ORDERED } = WELCOME_NUMBERS
   const byId = Object.fromEntries(flow.emails.map(e => [e.id, e]))
   const pick = id => { setPicked(id); document.getElementById('email-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'center' }) }
   return (
     <>
-      <h2>Welcome: two paths, decided by what each subscriber does</h2>
-      <p>Nobody gets "email 2" just because a day passed. After the first email, the flow checks behavior. People who looked at a product get emails about that product and its objections. People who didn't get help finding their skin concern, then myths and proof. On day 9 the flow splits again by engagement. {fmt(ORDERED)} of {fmt(M.entered)} subscribers ({pct(ORDERED / M.entered)}) ordered within the flow and its education track.</p>
+      <h2>Welcome reacts to what each subscriber does</h2>
+      <p>The offer goes out straight away. An hour later the flow checks what the person is doing. Browsers get an email about the product they're looking at. Everyone else gets brand education the same day. Anyone who adds to cart is handed to cart recovery. Anyone who still hasn't acted gets the rest of the series inside 10 days. {fmt(ORDERED)} of {fmt(M.entered)} subscribers ({pct(ORDERED / M.entered)}) ordered during those 10 days.</p>
       <div className="facts">
         <div className="card"><h3>Entry and trigger</h3><p style={{ margin: 0 }}>{flow.trigger}</p><div style={{ marginTop: 10 }}><WelcomeSources /></div></div>
         <div className="card"><h3>Filters</h3><p>{flow.entry}</p><p style={{ margin: 0 }}>{flow.filter}</p><h3 style={{ marginTop: 12 }}>Exits</h3><ul>{flow.exits.map(x => <li key={x}>{x}</li>)}</ul></div>

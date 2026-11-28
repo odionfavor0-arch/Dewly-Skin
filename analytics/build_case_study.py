@@ -15,7 +15,7 @@ seg = {s["stage"]: s["count"] for s in S["segments"]}
 flow_rev = sum(r["revenue"] for r in S["revenue_by_source"] if r["source"] not in ("Campaigns", "Direct and organic"))
 lapsed = (seg.get("Lapsed", 0) + seg.get("Inactive", 0)) / T["customers"]
 
-flows = [("Welcome + education", "Joins from 5 sources", ["W1", "WP1", "WP2", "WP3", "WB1", "WB2", "WB3", "W5", "N1", "N2", "N3", "N4"]),
+flows = [("Welcome", "Joins from 5 sources", ["W1", "WPE", "WPO", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6"]),
          ("Browse recovery", "Viewed, no cart, 60 min", ["B1", "B2"]), ("Cart recovery", "Cart, no checkout, 60 min", ["C1", "C2", "C3"]),
          ("Checkout recovery", "Checkout, no order, 60 min", ["K1", "K2", "K3"]), ("Post-purchase", "Order delivered", ["P1", "P2", "P3", "P4", "P5"]),
          ("Replenishment", "Days of supply", ["R1", "R2"]), ("Win-back", "90 days, no order", ["X1", "X2", "X3"]), ("VIP", "$200 in 12 months", ["V1", "V2"])]
@@ -60,9 +60,9 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <h2>What I built</h2>
 <table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody>{rows}</tbody></table>
 <ul>
-<li><b>Paths, not sequences.</b> After email 1, welcome splits on whether the person viewed a product. Product viewers get education and objection handling for that product; everyone else gets help finding their skin concern, then myths and proof. Day 9 splits again by engagement.</li>
+<li><b>Behavior, not a calendar.</b> The offer goes out at once. An hour later, browsers get education about the product they are looking at; everyone else gets brand education the same day. Carts hand off to recovery. Only people taking no action get the rest of the series: problem to solution, positioning, brand story, proof, offer reminder, all inside 10 days.</li>
 <li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block layout and one number to watch.</li>
-<li><b>Timed from behavior.</b> Post-purchase counts from delivery, replenishment from each product's days of supply, and welcome emails 2 to 5 send at 10am in the subscriber's own timezone.</li>
+
 <li><b>Higher intent wins.</b> Checkout recovery outranks cart, cart outranks welcome, and welcome outranks browse. Browse recovery is skipped if any email went out in the last 16 hours.</li>
 <li><b>Two discounts only.</b> WELCOME10 for the first order, BACK15 in the last win-back email. Recovery emails answer questions instead.</li>
 </ul>
@@ -75,7 +75,7 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 </div><div>
 <ul>
 <li>Welcome email 1 reaches everyone and earns {usd(w1['revenue'])}, {pct(w1['orders']/w1['sent'],2)} orders per send.</li>
-<li>Welcome branches on behavior. {pct(WM['by_path']['product']['bought']/WM['product_path'])} of people on the product path ordered, against {pct(WM['by_path']['brand']['bought']/WM['brand_path'])} on the brand path. {fmt(WM['switched'])} brand-path people started browsing and switched to the objections email.</li>
+<li>Welcome reacts to behavior. {pct(WM['product']/WM['after_w1'],0)} of subscribers were browsing an hour after the offer; {pct(WM['product_bought']/WM['product'])} of them ordered within 10 days, against {pct(WM['brand_bought']/WM['brand'])} of those who were not. {fmt(WM['product_to_cart'])} browsers added to cart and were handed to cart recovery.</li>
 <li>{fmt(sum(S['quiz_answers'].values()))} subscribers have a saved skin concern, from the quiz or a one-tap answer in welcome.</li>
 <li>Replenishment email 1 earns ${r1['revenue']/r1['sent']:.2f} per send, the highest of any email.</li>
 <li>{pct(lapsed,0)} of customers have gone more than 90 days without an order.</li>
@@ -84,7 +84,7 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <h2>What I would do next</h2>
 <ul>
 <li>Move effort to retention: replenishment by skin type, and a second win-back path for customers with two or more orders.</li>
-<li>Ask for the skin concern in welcome email 1, so more people reach the product path sooner.</li>
+<li>Test asking for the skin concern in the offer email itself, so the brand-branch emails can be personal from the first touch.</li>
 <li>Build the hidden-buyer flow for the subscribers who visited 3 or more times in 9 days without ordering.</li>
 <li>Test a 4-hour cart reminder against 60 minutes before adding more cart emails.</li>
 <li>Keep a 10% holdout on welcome and win-back to measure what the flows add, not just what they are credited with.</li>

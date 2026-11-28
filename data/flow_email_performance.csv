@@ -1,751 +1,728 @@
 month,flow,email_id,sent,opened,clicked,orders,revenue_usd,email_name
-2024-11,browse,B1,11,5,1,0,0.0,Still thinking about it?
-2024-11,browse,B2,9,3,0,0,0.0,How it works on skin like yours
-2024-11,cart,C1,17,10,3,2,66.6,Your cart is saved
-2024-11,cart,C2,13,8,2,1,37.8,Questions before you buy?
-2024-11,cart,C3,9,4,0,0,0.0,Still here for 24 more hours
-2024-11,checkout,K1,32,23,6,5,167.4,Finish your order
-2024-11,checkout,K2,26,12,1,1,25.2,"Shipping and returns, answered"
-2024-11,checkout,K3,24,15,0,0,0.0,Last reminder
-2024-11,nurture,N1,166,60,5,0,0.0,Routine basics: the order matters
-2024-11,nurture,N2,88,37,5,1,117.0,Ingredients 101
-2024-11,nurture,N3,17,8,1,0,0.0,"SPF, every day, even indoors?"
-2024-11,post_purchase,P1,51,31,11,0,0.0,How to use it
-2024-11,post_purchase,P2,43,20,5,0,0.0,Your AM and PM routine
-2024-11,post_purchase,P3,19,6,1,0,0.0,How is your skin?
-2024-11,post_purchase,P4,7,2,0,0,0.0,Pairs well with
-2024-11,welcome,W1,603,342,82,20,868.5,Your code and where to start
-2024-11,welcome,W5,423,183,30,9,289.8,Last call
-2024-11,welcome,WB1,403,180,20,8,328.5,Your routine starts here
-2024-11,welcome,WB2,311,120,13,1,72.0,Five skincare myths
-2024-11,welcome,WB3,294,119,14,0,0.0,"Real results, real timelines"
-2024-11,welcome,WP1,165,85,16,5,198.9,Meet the product you looked at
-2024-11,welcome,WP2,191,92,12,2,94.5,Will it work on my skin?
-2024-11,welcome,WP3,172,67,13,5,122.4,Reviews from skin like yours
-2024-12,browse,B1,77,35,7,0,0.0,Still thinking about it?
-2024-12,browse,B2,76,36,6,0,0.0,How it works on skin like yours
-2024-12,cart,C1,39,19,4,2,100.8,Your cart is saved
-2024-12,cart,C2,39,18,2,0,0.0,Questions before you buy?
-2024-12,cart,C3,41,14,2,0,0.0,Still here for 24 more hours
-2024-12,checkout,K1,35,19,8,4,149.4,Finish your order
-2024-12,checkout,K2,31,15,1,1,90.9,"Shipping and returns, answered"
-2024-12,checkout,K3,30,12,2,1,32.0,Last reminder
-2024-12,nurture,N1,304,100,13,2,70.0,Routine basics: the order matters
-2024-12,nurture,N2,304,92,9,1,22.0,Ingredients 101
-2024-12,nurture,N3,298,86,8,0,0.0,"SPF, every day, even indoors?"
-2024-12,nurture,N4,248,74,8,0,0.0,"Your questions, answered"
-2024-12,post_purchase,P1,77,52,10,0,0.0,How to use it
-2024-12,post_purchase,P2,62,32,4,0,0.0,Your AM and PM routine
-2024-12,post_purchase,P3,67,35,10,0,0.0,How is your skin?
-2024-12,post_purchase,P4,63,31,7,2,80.0,Pairs well with
-2024-12,post_purchase,P5,47,27,1,0,0.0,"Give $10, get $10"
-2024-12,replenish,R1,19,11,1,0,0.0,Running low?
-2024-12,replenish,R2,5,4,0,0,0.0,"Your refill, one tap away"
-2024-12,welcome,W1,634,344,77,22,1143.9,Your code and where to start
-2024-12,welcome,W5,578,237,31,12,596.7,Last call
-2024-12,welcome,WB1,434,201,20,1,34.2,Your routine starts here
-2024-12,welcome,WB2,379,153,10,0,0.0,Five skincare myths
-2024-12,welcome,WB3,371,146,12,4,306.0,"Real results, real timelines"
-2024-12,welcome,WP1,172,79,19,5,151.2,Meet the product you looked at
-2024-12,welcome,WP2,227,123,14,3,79.2,Will it work on my skin?
-2024-12,welcome,WP3,227,111,14,5,239.4,Reviews from skin like yours
-2025-01,browse,B1,148,76,9,1,26.0,Still thinking about it?
-2025-01,browse,B2,136,54,6,2,66.0,How it works on skin like yours
-2025-01,cart,C1,69,41,13,4,108.6,Your cart is saved
-2025-01,cart,C2,62,23,6,3,170.0,Questions before you buy?
-2025-01,cart,C3,53,20,4,1,70.0,Still here for 24 more hours
-2025-01,checkout,K1,65,34,14,4,187.3,Finish your order
-2025-01,checkout,K2,59,23,2,0,0.0,"Shipping and returns, answered"
-2025-01,checkout,K3,57,28,7,4,193.1,Last reminder
-2025-01,nurture,N1,330,138,9,0,0.0,Routine basics: the order matters
-2025-01,nurture,N2,318,94,4,0,0.0,Ingredients 101
-2025-01,nurture,N3,322,110,6,0,0.0,"SPF, every day, even indoors?"
-2025-01,nurture,N4,308,83,8,2,70.0,"Your questions, answered"
-2025-01,post_purchase,P1,94,60,13,0,0.0,How to use it
-2025-01,post_purchase,P2,80,45,7,0,0.0,Your AM and PM routine
-2025-01,post_purchase,P3,88,34,6,0,0.0,How is your skin?
-2025-01,post_purchase,P4,65,21,3,0,0.0,Pairs well with
-2025-01,post_purchase,P5,59,27,3,0,0.0,"Give $10, get $10"
-2025-01,replenish,R1,54,22,7,0,0.0,Running low?
-2025-01,replenish,R2,36,19,5,2,126.0,"Your refill, one tap away"
-2025-01,welcome,W1,664,360,77,20,959.4,Your code and where to start
-2025-01,welcome,W5,609,261,40,17,729.9,Last call
-2025-01,welcome,WB1,442,200,19,1,25.2,Your routine starts here
-2025-01,welcome,WB2,372,157,20,3,167.4,Five skincare myths
-2025-01,welcome,WB3,372,128,15,2,63.0,"Real results, real timelines"
-2025-01,welcome,WP1,188,107,23,4,126.0,Meet the product you looked at
-2025-01,welcome,WP2,251,118,19,3,68.4,Will it work on my skin?
-2025-01,welcome,WP3,242,131,18,8,214.2,Reviews from skin like yours
-2025-01,winback,X1,3,2,0,0,0.0,We saved your routine
-2025-02,browse,B1,208,103,17,5,152.0,Still thinking about it?
-2025-02,browse,B2,202,89,14,1,42.0,How it works on skin like yours
-2025-02,cart,C1,75,45,14,2,117.0,Your cart is saved
-2025-02,cart,C2,68,27,7,2,60.0,Questions before you buy?
-2025-02,cart,C3,67,36,7,1,34.2,Still here for 24 more hours
-2025-02,checkout,K1,80,49,15,10,326.2,Finish your order
-2025-02,checkout,K2,68,32,7,2,59.4,"Shipping and returns, answered"
-2025-02,checkout,K3,66,28,5,2,92.0,Last reminder
-2025-02,nurture,N1,348,118,11,1,38.0,Routine basics: the order matters
-2025-02,nurture,N2,344,121,13,2,134.0,Ingredients 101
-2025-02,nurture,N3,310,105,9,2,86.0,"SPF, every day, even indoors?"
-2025-02,nurture,N4,301,103,8,1,60.0,"Your questions, answered"
-2025-02,post_purchase,P1,123,77,19,0,0.0,How to use it
-2025-02,post_purchase,P2,101,42,7,0,0.0,Your AM and PM routine
-2025-02,post_purchase,P3,99,49,6,0,0.0,How is your skin?
-2025-02,post_purchase,P4,76,33,3,1,38.0,Pairs well with
-2025-02,post_purchase,P5,66,25,5,0,0.0,"Give $10, get $10"
-2025-02,replenish,R1,72,41,11,6,343.0,Running low?
-2025-02,replenish,R2,66,31,5,0,0.0,"Your refill, one tap away"
-2025-02,vip,V1,1,0,0,0,0.0,You're a Dewly VIP
+2024-11,browse,B1,88,43,9,2,57.6,Still thinking about it?
+2024-11,browse,B2,71,33,6,1,32.0,How it works on skin like yours
+2024-11,cart,C1,63,34,8,5,289.6,Your cart is saved
+2024-11,cart,C2,56,30,5,1,34.2,Questions before you buy?
+2024-11,cart,C3,51,20,1,1,26.0,Still here for 24 more hours
+2024-11,checkout,K1,61,31,5,2,134.1,Finish your order
+2024-11,checkout,K2,57,27,2,1,19.8,"Shipping and returns, answered"
+2024-11,checkout,K3,51,27,5,3,98.6,Last reminder
+2024-11,post_purchase,P1,67,48,13,0,0.0,How to use it
+2024-11,post_purchase,P2,59,29,1,0,0.0,Your AM and PM routine
+2024-11,post_purchase,P3,28,7,2,0,0.0,How is your skin?
+2024-11,post_purchase,P4,9,6,2,0,0.0,Pairs well with
+2024-11,welcome,S2,499,219,25,5,208.8,Problem to solution
+2024-11,welcome,S3,468,197,18,5,254.7,Positioning: why Dewly over the rest
+2024-11,welcome,S4,443,176,16,0,0.0,Relationship: the brand story
+2024-11,welcome,S5,400,143,11,2,93.6,Proof: one review that says it all
+2024-11,welcome,S6,350,143,22,7,470.7,Offer reminder: code ends tomorrow
+2024-11,welcome,W1,603,347,68,19,798.3,Offer: your code
+2024-11,welcome,WBE,422,180,27,8,349.2,Brand education: the myth we hear most
+2024-11,welcome,WNA,384,163,14,4,207.9,A different angle: shop by skin concern
+2024-11,welcome,WOH,18,9,3,0,0.0,Objection handling: what's stopping you?
+2024-11,welcome,WPE,143,80,17,8,245.7,Product education: the product you're looking at
+2024-11,welcome,WPO,105,51,10,2,50.4,"Objections, reviews and a cross-sell"
+2024-12,browse,B1,168,73,16,4,120.6,Still thinking about it?
+2024-12,browse,B2,166,67,5,3,105.2,How it works on skin like yours
+2024-12,cart,C1,78,30,9,3,139.5,Your cart is saved
+2024-12,cart,C2,74,30,4,2,80.2,Questions before you buy?
+2024-12,cart,C3,72,33,4,2,139.5,Still here for 24 more hours
+2024-12,checkout,K1,67,36,15,7,312.0,Finish your order
+2024-12,checkout,K2,59,26,4,1,22.0,"Shipping and returns, answered"
+2024-12,checkout,K3,61,28,4,2,106.0,Last reminder
+2024-12,post_purchase,P1,91,55,15,0,0.0,How to use it
+2024-12,post_purchase,P2,87,42,8,0,0.0,Your AM and PM routine
+2024-12,post_purchase,P3,81,42,12,0,0.0,How is your skin?
+2024-12,post_purchase,P4,76,35,7,1,22.0,Pairs well with
+2024-12,post_purchase,P5,66,23,1,0,0.0,"Give $10, get $10"
+2024-12,replenish,R1,31,18,6,2,64.0,Running low?
+2024-12,replenish,R2,9,5,1,0,0.0,"Your refill, one tap away"
+2024-12,welcome,S2,597,239,28,6,208.8,Problem to solution
+2024-12,welcome,S3,594,221,21,1,34.2,Positioning: why Dewly over the rest
+2024-12,welcome,S4,588,217,22,2,63.0,Relationship: the brand story
+2024-12,welcome,S5,574,241,24,4,349.2,Proof: one review that says it all
+2024-12,welcome,S6,561,250,49,15,650.5,Offer reminder: code ends tomorrow
+2024-12,welcome,W1,634,380,81,24,1217.7,Offer: your code
+2024-12,welcome,WBE,459,212,20,1,71.1,Brand education: the myth we hear most
+2024-12,welcome,WNA,435,162,22,1,23.4,A different angle: shop by skin concern
+2024-12,welcome,WOH,18,7,1,1,25.2,Objection handling: what's stopping you?
+2024-12,welcome,WPE,154,86,12,4,166.5,Product education: the product you're looking at
+2024-12,welcome,WPO,117,71,12,1,23.4,"Objections, reviews and a cross-sell"
+2025-01,browse,B1,258,114,13,2,117.0,Still thinking about it?
+2025-01,browse,B2,250,103,10,0,0.0,How it works on skin like yours
+2025-01,cart,C1,88,45,9,0,0.0,Your cart is saved
+2025-01,cart,C2,87,47,8,1,28.8,Questions before you buy?
+2025-01,cart,C3,87,33,6,0,0.0,Still here for 24 more hours
+2025-01,checkout,K1,91,57,16,8,295.2,Finish your order
+2025-01,checkout,K2,81,44,9,3,94.0,"Shipping and returns, answered"
+2025-01,checkout,K3,78,36,5,1,34.2,Last reminder
+2025-01,post_purchase,P1,115,69,16,0,0.0,How to use it
+2025-01,post_purchase,P2,93,48,8,0,0.0,Your AM and PM routine
+2025-01,post_purchase,P3,116,52,12,0,0.0,How is your skin?
+2025-01,post_purchase,P4,97,40,8,1,111.0,Pairs well with
+2025-01,post_purchase,P5,82,25,1,0,0.0,"Give $10, get $10"
+2025-01,replenish,R1,72,37,14,5,320.0,Running low?
+2025-01,replenish,R2,50,25,6,2,132.0,"Your refill, one tap away"
+2025-01,vip,V1,1,0,0,0,0.0,You're a Dewly VIP
+2025-01,welcome,S2,624,254,26,4,149.4,Problem to solution
+2025-01,welcome,S3,600,248,19,5,234.9,Positioning: why Dewly over the rest
+2025-01,welcome,S4,599,222,18,5,320.4,Relationship: the brand story
+2025-01,welcome,S5,598,214,24,5,270.9,Proof: one review that says it all
+2025-01,welcome,S6,568,246,36,7,335.0,Offer reminder: code ends tomorrow
+2025-01,welcome,W1,664,375,65,17,775.8,Offer: your code
+2025-01,welcome,WBE,491,213,28,4,151.2,Brand education: the myth we hear most
+2025-01,welcome,WNA,462,179,27,4,190.8,A different angle: shop by skin concern
+2025-01,welcome,WOH,23,11,3,1,57.6,Objection handling: what's stopping you?
+2025-01,welcome,WPE,150,90,17,3,86.4,Product education: the product you're looking at
+2025-01,welcome,WPO,107,59,10,4,177.3,"Objections, reviews and a cross-sell"
+2025-01,winback,X1,1,0,0,0,0.0,We saved your routine
+2025-02,browse,B1,312,139,18,4,216.1,Still thinking about it?
+2025-02,browse,B2,309,123,11,3,86.0,How it works on skin like yours
+2025-02,cart,C1,137,76,19,8,353.3,Your cart is saved
+2025-02,cart,C2,131,67,10,2,88.2,Questions before you buy?
+2025-02,cart,C3,119,50,6,2,63.0,Still here for 24 more hours
+2025-02,checkout,K1,104,54,22,13,521.7,Finish your order
+2025-02,checkout,K2,90,41,6,3,117.0,"Shipping and returns, answered"
+2025-02,checkout,K3,82,42,7,1,38.0,Last reminder
+2025-02,post_purchase,P1,156,101,36,0,0.0,How to use it
+2025-02,post_purchase,P2,121,70,15,0,0.0,Your AM and PM routine
+2025-02,post_purchase,P3,132,68,12,0,0.0,How is your skin?
+2025-02,post_purchase,P4,85,34,4,1,22.0,Pairs well with
+2025-02,post_purchase,P5,80,33,4,0,0.0,"Give $10, get $10"
+2025-02,replenish,R1,86,44,14,4,191.0,Running low?
+2025-02,replenish,R2,72,36,9,4,176.0,"Your refill, one tap away"
 2025-02,vip,V2,1,1,0,0,0.0,"Early access, before everyone"
-2025-02,welcome,W1,741,411,80,17,666.0,Your code and where to start
-2025-02,welcome,W5,661,263,36,10,396.9,Last call
-2025-02,welcome,WB1,538,239,35,2,94.5,Your routine starts here
-2025-02,welcome,WB2,433,176,21,6,246.6,Five skincare myths
-2025-02,welcome,WB3,408,146,13,4,126.0,"Real results, real timelines"
-2025-02,welcome,WP1,189,102,15,5,276.3,Meet the product you looked at
-2025-02,welcome,WP2,284,137,21,6,154.8,Will it work on my skin?
-2025-02,welcome,WP3,278,140,22,7,225.9,Reviews from skin like yours
-2025-02,winback,X1,30,7,0,0,0.0,We saved your routine
-2025-02,winback,X2,25,11,4,1,28.0,What changed?
-2025-02,winback,X3,9,3,1,0,0.0,15% to come back
-2025-03,browse,B1,263,129,27,2,48.0,Still thinking about it?
-2025-03,browse,B2,259,110,10,0,0.0,How it works on skin like yours
-2025-03,cart,C1,106,59,18,7,239.0,Your cart is saved
-2025-03,cart,C2,100,43,12,3,118.6,Questions before you buy?
-2025-03,cart,C3,99,44,8,2,102.4,Still here for 24 more hours
-2025-03,checkout,K1,84,46,18,9,301.4,Finish your order
-2025-03,checkout,K2,77,40,11,1,28.8,"Shipping and returns, answered"
-2025-03,checkout,K3,75,30,4,1,28.8,Last reminder
-2025-03,nurture,N1,409,146,12,1,32.0,Routine basics: the order matters
-2025-03,nurture,N2,399,152,9,2,76.0,Ingredients 101
-2025-03,nurture,N3,396,132,10,0,0.0,"SPF, every day, even indoors?"
-2025-03,nurture,N4,394,129,14,2,88.0,"Your questions, answered"
-2025-03,post_purchase,P1,166,92,17,0,0.0,How to use it
-2025-03,post_purchase,P2,129,58,10,0,0.0,Your AM and PM routine
-2025-03,post_purchase,P3,164,78,16,0,0.0,How is your skin?
-2025-03,post_purchase,P4,126,51,5,0,0.0,Pairs well with
-2025-03,post_purchase,P5,118,39,5,0,0.0,"Give $10, get $10"
-2025-03,replenish,R1,98,53,13,4,156.0,Running low?
-2025-03,replenish,R2,73,29,7,1,28.0,"Your refill, one tap away"
-2025-03,vip,V1,1,0,0,0,0.0,You're a Dewly VIP
-2025-03,vip,V2,1,0,0,0,0.0,"Early access, before everyone"
-2025-03,welcome,W1,772,427,85,19,798.3,Your code and where to start
-2025-03,welcome,W5,716,334,48,17,575.1,Last call
-2025-03,welcome,WB1,517,236,40,9,373.5,Your routine starts here
-2025-03,welcome,WB2,428,177,16,2,99.0,Five skincare myths
-2025-03,welcome,WB3,439,166,11,1,71.1,"Real results, real timelines"
-2025-03,welcome,WP1,231,137,24,9,389.7,Meet the product you looked at
-2025-03,welcome,WP2,294,152,19,5,151.2,Will it work on my skin?
-2025-03,welcome,WP3,288,131,24,6,147.6,Reviews from skin like yours
-2025-03,winback,X1,59,24,7,0,0.0,We saved your routine
-2025-03,winback,X2,49,16,2,0,0.0,What changed?
-2025-03,winback,X3,33,15,1,0,0.0,15% to come back
-2025-04,browse,B1,342,160,18,3,118.0,Still thinking about it?
-2025-04,browse,B2,329,129,19,0,0.0,How it works on skin like yours
-2025-04,cart,C1,112,59,19,7,213.4,Your cart is saved
-2025-04,cart,C2,106,57,4,1,22.0,Questions before you buy?
-2025-04,cart,C3,102,48,2,2,82.0,Still here for 24 more hours
-2025-04,checkout,K1,101,57,18,5,163.8,Finish your order
-2025-04,checkout,K2,97,43,11,1,42.0,"Shipping and returns, answered"
-2025-04,checkout,K3,95,43,8,3,190.7,Last reminder
-2025-04,nurture,N1,379,130,15,1,32.0,Routine basics: the order matters
-2025-04,nurture,N2,386,120,15,0,0.0,Ingredients 101
-2025-04,nurture,N3,375,113,7,0,0.0,"SPF, every day, even indoors?"
-2025-04,nurture,N4,374,117,15,0,0.0,"Your questions, answered"
-2025-04,post_purchase,P1,179,104,32,0,0.0,How to use it
-2025-04,post_purchase,P2,130,73,12,0,0.0,Your AM and PM routine
-2025-04,post_purchase,P3,162,72,15,0,0.0,How is your skin?
-2025-04,post_purchase,P4,122,45,3,0,0.0,Pairs well with
-2025-04,post_purchase,P5,114,55,5,0,0.0,"Give $10, get $10"
-2025-04,replenish,R1,132,58,16,4,178.0,Running low?
-2025-04,replenish,R2,112,48,11,2,110.0,"Your refill, one tap away"
-2025-04,vip,V1,3,1,0,0,0.0,You're a Dewly VIP
-2025-04,vip,V2,2,0,0,0,0.0,"Early access, before everyone"
-2025-04,welcome,W1,824,504,108,21,949.5,Your code and where to start
-2025-04,welcome,W5,709,313,43,13,580.5,Last call
-2025-04,welcome,WB1,535,255,30,4,149.4,Your routine starts here
-2025-04,welcome,WB2,452,193,14,3,88.2,Five skincare myths
-2025-04,welcome,WB3,431,164,17,5,180.0,"Real results, real timelines"
-2025-04,welcome,WP1,257,134,18,5,202.5,Meet the product you looked at
-2025-04,welcome,WP2,321,164,31,12,405.9,Will it work on my skin?
-2025-04,welcome,WP3,296,146,24,8,232.2,Reviews from skin like yours
-2025-04,winback,X1,63,19,5,3,118.0,We saved your routine
-2025-04,winback,X2,54,18,3,1,22.0,What changed?
-2025-04,winback,X3,58,19,3,0,0.0,15% to come back
-2025-05,browse,B1,438,187,28,4,146.0,Still thinking about it?
-2025-05,browse,B2,433,188,15,1,79.0,How it works on skin like yours
-2025-05,cart,C1,136,76,25,6,218.2,Your cart is saved
-2025-05,cart,C2,130,61,10,3,167.0,Questions before you buy?
-2025-05,cart,C3,125,59,6,2,66.8,Still here for 24 more hours
-2025-05,checkout,K1,128,77,28,9,369.1,Finish your order
-2025-05,checkout,K2,117,51,15,3,133.2,"Shipping and returns, answered"
-2025-05,checkout,K3,112,40,7,2,47.2,Last reminder
-2025-05,nurture,N1,456,160,13,2,60.0,Routine basics: the order matters
-2025-05,nurture,N2,413,156,13,3,158.0,Ingredients 101
-2025-05,nurture,N3,409,137,18,3,138.0,"SPF, every day, even indoors?"
-2025-05,nurture,N4,374,132,14,2,88.0,"Your questions, answered"
-2025-05,post_purchase,P1,194,114,27,0,0.0,How to use it
-2025-05,post_purchase,P2,143,75,16,0,0.0,Your AM and PM routine
-2025-05,post_purchase,P3,189,93,24,0,0.0,How is your skin?
-2025-05,post_purchase,P4,141,64,6,0,0.0,Pairs well with
-2025-05,post_purchase,P5,137,57,3,0,0.0,"Give $10, get $10"
-2025-05,replenish,R1,157,92,27,8,403.0,Running low?
-2025-05,replenish,R2,130,62,11,8,490.0,"Your refill, one tap away"
-2025-05,vip,V1,7,6,0,0,0.0,You're a Dewly VIP
-2025-05,vip,V2,7,7,1,0,0.0,"Early access, before everyone"
-2025-05,welcome,W1,902,481,92,24,1079.1,Your code and where to start
-2025-05,welcome,W5,836,330,48,15,657.9,Last call
-2025-05,welcome,WB1,603,272,36,3,179.1,Your routine starts here
-2025-05,welcome,WB2,485,204,22,0,0.0,Five skincare myths
-2025-05,welcome,WB3,484,163,11,2,57.6,"Real results, real timelines"
-2025-05,welcome,WP1,266,143,22,1,25.2,Meet the product you looked at
-2025-05,welcome,WP2,366,180,24,5,179.1,Will it work on my skin?
-2025-05,welcome,WP3,366,165,33,10,298.8,Reviews from skin like yours
-2025-05,winback,X1,88,38,4,1,70.0,We saved your routine
-2025-05,winback,X2,80,38,1,0,0.0,What changed?
-2025-05,winback,X3,60,18,2,0,0.0,15% to come back
-2025-06,browse,B1,509,237,46,7,210.0,Still thinking about it?
-2025-06,browse,B2,499,204,13,1,28.0,How it works on skin like yours
-2025-06,cart,C1,160,87,28,6,296.6,Your cart is saved
-2025-06,cart,C2,151,67,13,3,79.8,Questions before you buy?
-2025-06,cart,C3,145,53,9,3,94.2,Still here for 24 more hours
-2025-06,checkout,K1,152,90,29,5,112.8,Finish your order
-2025-06,checkout,K2,148,69,12,3,82.2,"Shipping and returns, answered"
-2025-06,checkout,K3,148,61,13,2,76.0,Last reminder
-2025-06,nurture,N1,483,201,24,2,70.0,Routine basics: the order matters
-2025-06,nurture,N2,495,177,13,1,38.0,Ingredients 101
-2025-06,nurture,N3,480,179,19,2,144.0,"SPF, every day, even indoors?"
-2025-06,nurture,N4,460,157,12,1,22.0,"Your questions, answered"
-2025-06,post_purchase,P1,226,145,23,0,0.0,How to use it
-2025-06,post_purchase,P2,145,74,13,0,0.0,Your AM and PM routine
-2025-06,post_purchase,P3,213,102,16,0,0.0,How is your skin?
-2025-06,post_purchase,P4,124,45,2,1,58.0,Pairs well with
-2025-06,post_purchase,P5,106,50,8,0,0.0,"Give $10, get $10"
-2025-06,replenish,R1,158,89,33,10,477.0,Running low?
-2025-06,replenish,R2,141,60,15,2,102.0,"Your refill, one tap away"
-2025-06,vip,V1,4,3,0,0,0.0,You're a Dewly VIP
-2025-06,vip,V2,4,1,0,0,0.0,"Early access, before everyone"
-2025-06,welcome,W1,905,539,118,29,1296.9,Your code and where to start
-2025-06,welcome,W5,822,375,49,17,661.5,Last call
-2025-06,welcome,WB1,609,264,31,6,378.9,Your routine starts here
-2025-06,welcome,WB2,523,224,18,2,72.0,Five skincare myths
-2025-06,welcome,WB3,518,206,21,4,140.4,"Real results, real timelines"
-2025-06,welcome,WP1,267,134,31,6,174.6,Meet the product you looked at
-2025-06,welcome,WP2,339,172,22,4,153.9,Will it work on my skin?
-2025-06,welcome,WP3,328,141,21,8,230.4,Reviews from skin like yours
-2025-06,winback,X1,110,41,1,1,28.0,We saved your routine
-2025-06,winback,X2,105,39,5,1,60.0,What changed?
-2025-06,winback,X3,104,29,3,0,0.0,15% to come back
-2025-07,browse,B1,602,267,39,4,177.0,Still thinking about it?
-2025-07,browse,B2,581,222,16,0,0.0,How it works on skin like yours
-2025-07,cart,C1,171,88,23,11,508.5,Your cart is saved
-2025-07,cart,C2,162,71,10,5,133.2,Questions before you buy?
-2025-07,cart,C3,156,68,9,0,0.0,Still here for 24 more hours
-2025-07,checkout,K1,152,95,32,9,307.6,Finish your order
-2025-07,checkout,K2,144,74,18,4,146.4,"Shipping and returns, answered"
-2025-07,checkout,K3,140,64,10,4,119.4,Last reminder
-2025-07,nurture,N1,478,178,22,3,183.0,Routine basics: the order matters
-2025-07,nurture,N2,462,159,23,5,305.0,Ingredients 101
-2025-07,nurture,N3,462,152,19,1,70.0,"SPF, every day, even indoors?"
-2025-07,nurture,N4,471,148,9,0,0.0,"Your questions, answered"
-2025-07,post_purchase,P1,280,179,47,0,0.0,How to use it
-2025-07,post_purchase,P2,200,96,17,0,0.0,Your AM and PM routine
-2025-07,post_purchase,P3,245,100,17,0,0.0,How is your skin?
-2025-07,post_purchase,P4,168,73,15,2,90.0,Pairs well with
-2025-07,post_purchase,P5,145,58,6,0,0.0,"Give $10, get $10"
-2025-07,replenish,R1,172,92,26,12,616.0,Running low?
-2025-07,replenish,R2,133,65,16,4,202.0,"Your refill, one tap away"
-2025-07,vip,V1,4,3,1,0,0.0,You're a Dewly VIP
-2025-07,vip,V2,3,3,2,0,0.0,"Early access, before everyone"
-2025-07,welcome,W1,909,550,117,26,1152.9,Your code and where to start
-2025-07,welcome,W5,868,359,55,18,831.6,Last call
-2025-07,welcome,WB1,619,290,41,9,309.6,Your routine starts here
-2025-07,welcome,WB2,527,222,25,2,54.0,Five skincare myths
-2025-07,welcome,WB3,530,203,19,2,50.4,"Real results, real timelines"
-2025-07,welcome,WP1,255,143,26,9,288.9,Meet the product you looked at
-2025-07,welcome,WP2,339,167,28,8,324.0,Will it work on my skin?
-2025-07,welcome,WP3,339,165,21,7,238.5,Reviews from skin like yours
-2025-07,winback,X1,118,45,6,3,205.0,We saved your routine
-2025-07,winback,X2,119,34,6,2,140.0,What changed?
-2025-07,winback,X3,94,36,5,3,141.1,15% to come back
-2025-08,browse,B1,694,323,50,6,267.0,Still thinking about it?
-2025-08,browse,B2,688,277,27,2,64.0,How it works on skin like yours
-2025-08,cart,C1,196,100,29,12,463.0,Your cart is saved
-2025-08,cart,C2,179,82,11,2,82.0,Questions before you buy?
-2025-08,cart,C3,175,80,10,5,167.8,Still here for 24 more hours
-2025-08,checkout,K1,171,95,31,9,308.0,Finish your order
-2025-08,checkout,K2,158,69,13,3,71.2,"Shipping and returns, answered"
-2025-08,checkout,K3,154,74,13,3,123.0,Last reminder
-2025-08,nurture,N1,520,202,19,4,124.0,Routine basics: the order matters
-2025-08,nurture,N2,476,159,11,0,0.0,Ingredients 101
-2025-08,nurture,N3,476,161,10,1,60.0,"SPF, every day, even indoors?"
-2025-08,nurture,N4,454,135,10,0,0.0,"Your questions, answered"
-2025-08,post_purchase,P1,296,189,37,0,0.0,How to use it
-2025-08,post_purchase,P2,182,98,15,0,0.0,Your AM and PM routine
-2025-08,post_purchase,P3,295,133,27,0,0.0,How is your skin?
-2025-08,post_purchase,P4,179,81,9,1,88.0,Pairs well with
-2025-08,post_purchase,P5,176,70,7,0,0.0,"Give $10, get $10"
-2025-08,replenish,R1,210,116,36,12,566.0,Running low?
-2025-08,replenish,R2,187,82,15,2,139.0,"Your refill, one tap away"
-2025-08,vip,V1,9,6,2,0,0.0,You're a Dewly VIP
-2025-08,vip,V2,10,6,2,0,0.0,"Early access, before everyone"
-2025-08,welcome,W1,1087,636,133,34,1493.1,Your code and where to start
-2025-08,welcome,W5,948,436,77,24,905.4,Last call
-2025-08,welcome,WB1,772,358,45,5,217.8,Your routine starts here
-2025-08,welcome,WB2,631,252,19,1,19.8,Five skincare myths
-2025-08,welcome,WB3,613,239,24,2,57.6,"Real results, real timelines"
-2025-08,welcome,WP1,284,153,28,8,237.6,Meet the product you looked at
-2025-08,welcome,WP2,380,186,27,6,156.6,Will it work on my skin?
-2025-08,welcome,WP3,367,180,25,12,307.8,Reviews from skin like yours
-2025-08,winback,X1,112,45,10,3,178.0,We saved your routine
-2025-08,winback,X2,105,34,6,1,79.0,What changed?
-2025-08,winback,X3,116,43,11,2,105.4,15% to come back
-2025-09,browse,B1,757,338,46,6,168.0,Still thinking about it?
-2025-09,browse,B2,739,293,27,0,0.0,How it works on skin like yours
-2025-09,cart,C1,189,107,23,7,284.0,Your cart is saved
-2025-09,cart,C2,181,79,15,3,110.2,Questions before you buy?
-2025-09,cart,C3,178,70,5,1,28.0,Still here for 24 more hours
-2025-09,checkout,K1,158,88,25,4,172.3,Finish your order
-2025-09,checkout,K2,151,69,11,1,42.0,"Shipping and returns, answered"
-2025-09,checkout,K3,149,63,5,0,0.0,Last reminder
-2025-09,nurture,N1,515,191,18,2,80.0,Routine basics: the order matters
-2025-09,nurture,N2,532,187,17,2,165.0,Ingredients 101
-2025-09,nurture,N3,518,167,12,3,178.0,"SPF, every day, even indoors?"
-2025-09,nurture,N4,513,151,17,1,32.0,"Your questions, answered"
-2025-09,post_purchase,P1,279,173,34,0,0.0,How to use it
-2025-09,post_purchase,P2,172,88,16,0,0.0,Your AM and PM routine
-2025-09,post_purchase,P3,262,146,24,0,0.0,How is your skin?
-2025-09,post_purchase,P4,169,76,12,3,174.0,Pairs well with
-2025-09,post_purchase,P5,169,67,4,0,0.0,"Give $10, get $10"
-2025-09,replenish,R1,236,115,35,14,886.0,Running low?
-2025-09,replenish,R2,193,90,18,7,340.0,"Your refill, one tap away"
-2025-09,vip,V1,8,6,1,0,0.0,You're a Dewly VIP
-2025-09,vip,V2,8,6,3,0,0.0,"Early access, before everyone"
-2025-09,welcome,W1,1040,590,123,36,1477.8,Your code and where to start
-2025-09,welcome,W5,974,416,70,24,1057.5,Last call
-2025-09,welcome,WB1,731,318,38,7,338.4,Your routine starts here
-2025-09,welcome,WB2,619,221,12,3,234.0,Five skincare myths
-2025-09,welcome,WB3,613,246,21,2,135.0,"Real results, real timelines"
-2025-09,welcome,WP1,259,142,22,5,158.4,Meet the product you looked at
-2025-09,welcome,WP2,379,201,28,5,151.2,Will it work on my skin?
-2025-09,welcome,WP3,369,170,25,12,465.3,Reviews from skin like yours
-2025-09,winback,X1,142,54,5,3,136.0,We saved your routine
-2025-09,winback,X2,125,47,4,0,0.0,What changed?
-2025-09,winback,X3,110,42,13,5,146.2,15% to come back
-2025-10,browse,B1,882,404,68,5,152.0,Still thinking about it?
-2025-10,browse,B2,872,374,36,3,94.0,How it works on skin like yours
-2025-10,cart,C1,214,117,38,10,363.2,Your cart is saved
-2025-10,cart,C2,206,107,15,5,171.2,Questions before you buy?
-2025-10,cart,C3,200,90,18,4,159.0,Still here for 24 more hours
-2025-10,checkout,K1,182,109,37,12,447.9,Finish your order
-2025-10,checkout,K2,169,87,15,4,115.6,"Shipping and returns, answered"
-2025-10,checkout,K3,161,77,14,2,50.4,Last reminder
-2025-10,nurture,N1,569,197,19,2,237.0,Routine basics: the order matters
-2025-10,nurture,N2,559,191,15,2,86.0,Ingredients 101
-2025-10,nurture,N3,526,166,22,2,121.0,"SPF, every day, even indoors?"
-2025-10,nurture,N4,518,151,14,1,79.0,"Your questions, answered"
-2025-10,post_purchase,P1,332,215,49,0,0.0,How to use it
-2025-10,post_purchase,P2,199,104,17,0,0.0,Your AM and PM routine
-2025-10,post_purchase,P3,324,147,26,0,0.0,How is your skin?
-2025-10,post_purchase,P4,178,87,16,3,88.0,Pairs well with
-2025-10,post_purchase,P5,152,62,3,0,0.0,"Give $10, get $10"
-2025-10,replenish,R1,215,123,36,14,858.0,Running low?
-2025-10,replenish,R2,196,81,14,7,373.0,"Your refill, one tap away"
-2025-10,vip,V1,21,13,4,0,0.0,You're a Dewly VIP
-2025-10,vip,V2,19,10,1,0,0.0,"Early access, before everyone"
-2025-10,welcome,W1,1145,685,124,43,2154.6,Your code and where to start
-2025-10,welcome,W5,1049,471,82,33,1378.8,Last call
-2025-10,welcome,WB1,810,381,41,4,238.5,Your routine starts here
-2025-10,welcome,WB2,675,277,22,3,170.1,Five skincare myths
-2025-10,welcome,WB3,673,244,22,3,129.6,"Real results, real timelines"
-2025-10,welcome,WP1,291,141,22,5,186.3,Meet the product you looked at
-2025-10,welcome,WP2,408,208,28,9,282.6,Will it work on my skin?
-2025-10,welcome,WP3,405,207,38,5,237.6,Reviews from skin like yours
-2025-10,winback,X1,153,52,8,3,283.0,We saved your routine
-2025-10,winback,X2,138,51,7,2,160.0,What changed?
-2025-10,winback,X3,133,46,9,3,139.4,15% to come back
-2025-11,browse,B1,953,418,64,8,292.0,Still thinking about it?
-2025-11,browse,B2,936,387,40,4,191.0,How it works on skin like yours
-2025-11,cart,C1,235,131,33,8,363.3,Your cart is saved
-2025-11,cart,C2,229,113,27,8,311.6,Questions before you buy?
-2025-11,cart,C3,210,88,12,3,98.6,Still here for 24 more hours
-2025-11,checkout,K1,188,103,28,11,426.4,Finish your order
-2025-11,checkout,K2,175,78,17,4,206.7,"Shipping and returns, answered"
-2025-11,checkout,K3,172,72,10,1,28.8,Last reminder
-2025-11,nurture,N1,536,188,10,1,50.0,Routine basics: the order matters
-2025-11,nurture,N2,548,184,16,4,320.0,Ingredients 101
-2025-11,nurture,N3,558,182,15,0,0.0,"SPF, every day, even indoors?"
-2025-11,nurture,N4,550,177,12,1,121.0,"Your questions, answered"
-2025-11,post_purchase,P1,322,208,43,0,0.0,How to use it
-2025-11,post_purchase,P2,212,106,12,0,0.0,Your AM and PM routine
-2025-11,post_purchase,P3,309,135,27,0,0.0,How is your skin?
-2025-11,post_purchase,P4,201,86,12,1,38.0,Pairs well with
-2025-11,post_purchase,P5,192,86,11,0,0.0,"Give $10, get $10"
-2025-11,replenish,R1,253,131,36,16,839.0,Running low?
-2025-11,replenish,R2,214,103,18,3,171.0,"Your refill, one tap away"
-2025-11,vip,V1,20,13,7,0,0.0,You're a Dewly VIP
-2025-11,vip,V2,17,10,2,0,0.0,"Early access, before everyone"
-2025-11,welcome,W1,1064,607,141,34,1418.4,Your code and where to start
-2025-11,welcome,W5,968,402,59,21,822.6,Last call
-2025-11,welcome,WB1,722,316,44,11,528.3,Your routine starts here
-2025-11,welcome,WB2,598,240,17,2,54.0,Five skincare myths
-2025-11,welcome,WB3,600,223,16,1,19.8,"Real results, real timelines"
-2025-11,welcome,WP1,304,156,24,5,180.0,Meet the product you looked at
-2025-11,welcome,WP2,408,209,46,17,479.7,Will it work on my skin?
-2025-11,welcome,WP3,373,174,29,9,283.5,Reviews from skin like yours
-2025-11,winback,X1,172,65,12,4,221.0,We saved your routine
-2025-11,winback,X2,170,55,10,4,275.0,What changed?
-2025-11,winback,X3,147,54,14,4,234.6,15% to come back
-2025-12,browse,B1,1010,446,60,6,233.0,Still thinking about it?
-2025-12,browse,B2,1008,387,36,0,0.0,How it works on skin like yours
-2025-12,cart,C1,282,158,55,16,618.8,Your cart is saved
-2025-12,cart,C2,261,122,21,3,108.0,Questions before you buy?
-2025-12,cart,C3,259,107,18,3,96.0,Still here for 24 more hours
-2025-12,checkout,K1,204,108,39,15,637.3,Finish your order
-2025-12,checkout,K2,191,87,17,3,93.6,"Shipping and returns, answered"
-2025-12,checkout,K3,190,81,16,5,308.7,Last reminder
-2025-12,nurture,N1,588,209,21,1,60.0,Routine basics: the order matters
-2025-12,nurture,N2,554,195,16,1,79.0,Ingredients 101
-2025-12,nurture,N3,535,181,17,3,108.0,"SPF, every day, even indoors?"
-2025-12,nurture,N4,531,152,11,1,64.0,"Your questions, answered"
-2025-12,post_purchase,P1,343,212,53,0,0.0,How to use it
-2025-12,post_purchase,P2,231,128,25,0,0.0,Your AM and PM routine
-2025-12,post_purchase,P3,352,177,37,0,0.0,How is your skin?
-2025-12,post_purchase,P4,223,94,15,0,0.0,Pairs well with
-2025-12,post_purchase,P5,209,82,8,0,0.0,"Give $10, get $10"
-2025-12,replenish,R1,288,139,32,6,445.0,Running low?
-2025-12,replenish,R2,253,116,25,7,369.0,"Your refill, one tap away"
-2025-12,vip,V1,13,10,3,0,0.0,You're a Dewly VIP
-2025-12,vip,V2,16,10,3,0,0.0,"Early access, before everyone"
-2025-12,welcome,W1,1201,707,156,43,1947.6,Your code and where to start
-2025-12,welcome,W5,1069,459,71,19,883.8,Last call
-2025-12,welcome,WB1,828,369,46,12,546.3,Your routine starts here
-2025-12,welcome,WB2,666,276,32,5,257.4,Five skincare myths
-2025-12,welcome,WB3,655,253,16,4,160.2,"Real results, real timelines"
-2025-12,welcome,WP1,319,176,26,5,281.7,Meet the product you looked at
-2025-12,welcome,WP2,438,218,32,11,408.6,Will it work on my skin?
-2025-12,welcome,WP3,433,202,31,9,301.5,Reviews from skin like yours
-2025-12,winback,X1,181,74,11,3,166.0,We saved your routine
-2025-12,winback,X2,163,49,4,1,26.0,What changed?
-2025-12,winback,X3,146,49,9,4,141.1,15% to come back
-2026-01,browse,B1,1112,497,67,7,256.0,Still thinking about it?
-2026-01,browse,B2,1082,425,45,3,90.0,How it works on skin like yours
-2026-01,cart,C1,299,146,48,19,653.0,Your cart is saved
-2026-01,cart,C2,281,126,19,7,248.8,Questions before you buy?
-2026-01,cart,C3,278,111,9,0,0.0,Still here for 24 more hours
-2026-01,checkout,K1,271,131,39,5,164.0,Finish your order
-2026-01,checkout,K2,267,139,25,5,171.6,"Shipping and returns, answered"
-2026-01,checkout,K3,261,115,19,2,66.2,Last reminder
-2026-01,nurture,N1,637,225,23,3,181.0,Routine basics: the order matters
-2026-01,nurture,N2,622,202,11,1,32.0,Ingredients 101
-2026-01,nurture,N3,632,224,20,1,38.0,"SPF, every day, even indoors?"
-2026-01,nurture,N4,615,193,22,5,178.0,"Your questions, answered"
-2026-01,post_purchase,P1,387,236,56,0,0.0,How to use it
-2026-01,post_purchase,P2,243,119,22,0,0.0,Your AM and PM routine
-2026-01,post_purchase,P3,347,165,36,0,0.0,How is your skin?
-2026-01,post_purchase,P4,221,85,8,0,0.0,Pairs well with
-2026-01,post_purchase,P5,215,86,10,0,0.0,"Give $10, get $10"
-2026-01,replenish,R1,277,159,48,14,806.0,Running low?
-2026-01,replenish,R2,255,124,28,6,362.0,"Your refill, one tap away"
-2026-01,vip,V1,18,15,5,0,0.0,You're a Dewly VIP
-2026-01,vip,V2,15,9,0,0,0.0,"Early access, before everyone"
-2026-01,welcome,W1,1170,708,162,43,2060.1,Your code and where to start
-2026-01,welcome,W5,1097,450,63,15,685.8,Last call
-2026-01,welcome,WB1,775,354,37,4,169.2,Your routine starts here
-2026-01,welcome,WB2,662,275,29,8,282.6,Five skincare myths
-2026-01,welcome,WB3,660,273,16,4,129.6,"Real results, real timelines"
-2026-01,welcome,WP1,347,194,49,15,458.1,Meet the product you looked at
-2026-01,welcome,WP2,456,226,37,4,115.2,Will it work on my skin?
-2026-01,welcome,WP3,451,204,29,7,229.5,Reviews from skin like yours
-2026-01,winback,X1,199,75,13,5,270.0,We saved your routine
-2026-01,winback,X2,194,62,5,0,0.0,What changed?
-2026-01,winback,X3,176,64,10,5,267.75,15% to come back
-2026-02,browse,B1,1060,481,80,10,318.0,Still thinking about it?
-2026-02,browse,B2,1055,388,43,0,0.0,How it works on skin like yours
-2026-02,cart,C1,216,126,25,10,304.0,Your cart is saved
-2026-02,cart,C2,209,95,20,4,117.4,Questions before you buy?
-2026-02,cart,C3,212,90,12,3,155.0,Still here for 24 more hours
-2026-02,checkout,K1,217,122,43,7,372.9,Finish your order
-2026-02,checkout,K2,211,89,19,3,83.2,"Shipping and returns, answered"
-2026-02,checkout,K3,205,89,8,1,34.2,Last reminder
-2026-02,nurture,N1,587,208,14,3,96.0,Routine basics: the order matters
-2026-02,nurture,N2,571,186,16,4,186.0,Ingredients 101
-2026-02,nurture,N3,534,181,20,3,148.0,"SPF, every day, even indoors?"
-2026-02,nurture,N4,544,165,17,3,187.0,"Your questions, answered"
-2026-02,post_purchase,P1,343,204,48,0,0.0,How to use it
-2026-02,post_purchase,P2,212,106,16,0,0.0,Your AM and PM routine
-2026-02,post_purchase,P3,334,147,29,0,0.0,How is your skin?
-2026-02,post_purchase,P4,217,96,9,3,185.0,Pairs well with
-2026-02,post_purchase,P5,197,78,2,0,0.0,"Give $10, get $10"
-2026-02,replenish,R1,279,145,53,19,814.0,Running low?
-2026-02,replenish,R2,233,84,18,4,284.0,"Your refill, one tap away"
-2026-02,vip,V1,13,8,3,0,0.0,You're a Dewly VIP
-2026-02,vip,V2,17,11,2,0,0.0,"Early access, before everyone"
-2026-02,welcome,W1,1241,701,129,30,1510.2,Your code and where to start
-2026-02,welcome,W5,1128,488,72,21,859.5,Last call
-2026-02,welcome,WB1,882,397,48,8,399.6,Your routine starts here
-2026-02,welcome,WB2,726,310,21,3,158.4,Five skincare myths
-2026-02,welcome,WB3,711,260,23,5,224.1,"Real results, real timelines"
-2026-02,welcome,WP1,333,174,32,10,459.0,Meet the product you looked at
-2026-02,welcome,WP2,463,250,43,11,297.0,Will it work on my skin?
-2026-02,welcome,WP3,442,210,23,6,185.4,Reviews from skin like yours
-2026-02,winback,X1,206,77,8,2,130.0,We saved your routine
-2026-02,winback,X2,182,58,3,1,28.0,What changed?
-2026-02,winback,X3,178,61,16,3,147.9,15% to come back
-2026-03,browse,B1,1164,522,70,4,130.0,Still thinking about it?
-2026-03,browse,B2,1149,472,59,0,0.0,How it works on skin like yours
-2026-03,cart,C1,327,175,60,19,690.7,Your cart is saved
-2026-03,cart,C2,302,151,21,2,60.8,Questions before you buy?
-2026-03,cart,C3,290,130,20,4,128.0,Still here for 24 more hours
-2026-03,checkout,K1,258,146,42,12,466.8,Finish your order
-2026-03,checkout,K2,247,137,34,9,266.2,"Shipping and returns, answered"
-2026-03,checkout,K3,237,110,18,4,146.0,Last reminder
-2026-03,nurture,N1,682,247,25,2,139.0,Routine basics: the order matters
-2026-03,nurture,N2,691,241,22,3,152.0,Ingredients 101
-2026-03,nurture,N3,681,225,28,5,258.0,"SPF, every day, even indoors?"
-2026-03,nurture,N4,653,196,20,4,138.0,"Your questions, answered"
-2026-03,post_purchase,P1,397,248,44,0,0.0,How to use it
-2026-03,post_purchase,P2,254,135,14,0,0.0,Your AM and PM routine
-2026-03,post_purchase,P3,379,193,36,0,0.0,How is your skin?
-2026-03,post_purchase,P4,229,93,9,0,0.0,Pairs well with
-2026-03,post_purchase,P5,220,88,10,0,0.0,"Give $10, get $10"
-2026-03,replenish,R1,294,143,38,11,694.0,Running low?
-2026-03,replenish,R2,264,117,33,12,565.0,"Your refill, one tap away"
-2026-03,vip,V1,15,13,7,0,0.0,You're a Dewly VIP
-2026-03,vip,V2,12,8,1,0,0.0,"Early access, before everyone"
-2026-03,welcome,W1,1317,737,127,41,1990.8,Your code and where to start
-2026-03,welcome,W5,1228,495,76,28,1165.5,Last call
-2026-03,welcome,WB1,913,434,53,7,259.2,Your routine starts here
-2026-03,welcome,WB2,754,313,31,1,57.6,Five skincare myths
-2026-03,welcome,WB3,756,307,24,9,355.5,"Real results, real timelines"
-2026-03,welcome,WP1,352,180,24,6,213.3,Meet the product you looked at
-2026-03,welcome,WP2,484,220,42,9,293.4,Will it work on my skin?
-2026-03,welcome,WP3,479,230,35,9,250.2,Reviews from skin like yours
-2026-03,winback,X1,221,83,17,6,407.0,We saved your routine
-2026-03,winback,X2,212,75,10,2,143.0,What changed?
-2026-03,winback,X3,210,87,22,6,276.25,15% to come back
-2026-04,browse,B1,1239,547,74,7,258.0,Still thinking about it?
-2026-04,browse,B2,1216,505,50,5,186.0,How it works on skin like yours
-2026-04,cart,C1,303,162,49,13,498.7,Your cart is saved
-2026-04,cart,C2,286,129,20,7,254.8,Questions before you buy?
-2026-04,cart,C3,282,122,14,2,60.8,Still here for 24 more hours
-2026-04,checkout,K1,273,169,58,9,302.2,Finish your order
-2026-04,checkout,K2,257,126,24,1,38.0,"Shipping and returns, answered"
-2026-04,checkout,K3,252,106,19,5,279.0,Last reminder
-2026-04,nurture,N1,642,223,24,0,0.0,Routine basics: the order matters
-2026-04,nurture,N2,612,214,15,1,22.0,Ingredients 101
-2026-04,nurture,N3,627,219,18,0,0.0,"SPF, every day, even indoors?"
-2026-04,nurture,N4,623,197,17,5,212.0,"Your questions, answered"
-2026-04,post_purchase,P1,414,257,48,0,0.0,How to use it
-2026-04,post_purchase,P2,258,128,16,0,0.0,Your AM and PM routine
-2026-04,post_purchase,P3,404,199,45,0,0.0,How is your skin?
-2026-04,post_purchase,P4,251,107,12,2,130.0,Pairs well with
-2026-04,post_purchase,P5,229,93,10,0,0.0,"Give $10, get $10"
-2026-04,replenish,R1,315,160,45,16,983.0,Running low?
-2026-04,replenish,R2,275,122,24,7,517.0,"Your refill, one tap away"
-2026-04,vip,V1,17,13,4,0,0.0,You're a Dewly VIP
-2026-04,vip,V2,19,12,2,0,0.0,"Early access, before everyone"
-2026-04,welcome,W1,1320,771,177,47,2067.3,Your code and where to start
-2026-04,welcome,W5,1156,481,65,18,549.0,Last call
-2026-04,welcome,WB1,905,388,45,7,305.1,Your routine starts here
-2026-04,welcome,WB2,774,316,30,3,88.2,Five skincare myths
-2026-04,welcome,WB3,750,258,20,3,102.6,"Real results, real timelines"
-2026-04,welcome,WP1,354,204,36,11,315.0,Meet the product you looked at
-2026-04,welcome,WP2,469,240,46,24,814.5,Will it work on my skin?
-2026-04,welcome,WP3,440,202,32,9,230.4,Reviews from skin like yours
-2026-04,winback,X1,198,70,11,3,175.0,We saved your routine
-2026-04,winback,X2,200,68,7,3,177.0,What changed?
-2026-04,winback,X3,194,78,20,4,204.0,15% to come back
-2026-05,browse,B1,1332,636,90,10,532.0,Still thinking about it?
-2026-05,browse,B2,1331,566,66,2,60.0,How it works on skin like yours
-2026-05,cart,C1,335,213,66,17,640.0,Your cart is saved
-2026-05,cart,C2,322,139,19,2,60.8,Questions before you buy?
-2026-05,cart,C3,320,145,24,5,173.4,Still here for 24 more hours
-2026-05,checkout,K1,291,147,48,13,672.3,Finish your order
-2026-05,checkout,K2,285,133,27,7,272.5,"Shipping and returns, answered"
-2026-05,checkout,K3,284,122,15,3,82.8,Last reminder
-2026-05,nurture,N1,661,231,25,7,357.0,Routine basics: the order matters
-2026-05,nurture,N2,672,235,20,1,74.0,Ingredients 101
-2026-05,nurture,N3,655,201,20,3,102.0,"SPF, every day, even indoors?"
-2026-05,nurture,N4,654,205,19,4,136.0,"Your questions, answered"
-2026-05,post_purchase,P1,417,241,53,0,0.0,How to use it
-2026-05,post_purchase,P2,263,131,17,0,0.0,Your AM and PM routine
-2026-05,post_purchase,P3,402,197,37,0,0.0,How is your skin?
-2026-05,post_purchase,P4,248,100,13,2,140.0,Pairs well with
-2026-05,post_purchase,P5,248,92,14,0,0.0,"Give $10, get $10"
-2026-05,replenish,R1,339,190,56,17,939.0,Running low?
-2026-05,replenish,R2,284,130,31,8,306.0,"Your refill, one tap away"
-2026-05,vip,V1,13,10,5,0,0.0,You're a Dewly VIP
-2026-05,vip,V2,11,8,2,0,0.0,"Early access, before everyone"
-2026-05,welcome,W1,1336,740,151,49,2534.4,Your code and where to start
-2026-05,welcome,W5,1233,528,86,22,951.3,Last call
-2026-05,welcome,WB1,959,459,62,9,450.0,Your routine starts here
-2026-05,welcome,WB2,808,332,37,8,315.0,Five skincare myths
-2026-05,welcome,WB3,799,283,27,4,154.8,"Real results, real timelines"
-2026-05,welcome,WP1,324,167,22,5,160.2,Meet the product you looked at
-2026-05,welcome,WP2,456,226,30,6,213.3,Will it work on my skin?
-2026-05,welcome,WP3,445,190,38,8,244.8,Reviews from skin like yours
-2026-05,winback,X1,239,87,19,3,152.0,We saved your routine
-2026-05,winback,X2,227,60,2,0,0.0,What changed?
-2026-05,winback,X3,192,58,16,5,159.8,15% to come back
-2026-06,browse,B1,1322,616,90,9,333.0,Still thinking about it?
-2026-06,browse,B2,1321,515,56,1,38.0,How it works on skin like yours
-2026-06,cart,C1,329,169,45,12,463.0,Your cart is saved
-2026-06,cart,C2,322,153,27,5,217.0,Questions before you buy?
-2026-06,cart,C3,308,130,19,2,107.8,Still here for 24 more hours
-2026-06,checkout,K1,257,146,55,12,448.5,Finish your order
-2026-06,checkout,K2,245,114,28,4,130.8,"Shipping and returns, answered"
-2026-06,checkout,K3,239,110,18,4,139.0,Last reminder
-2026-06,nurture,N1,684,251,30,3,167.0,Routine basics: the order matters
-2026-06,nurture,N2,667,228,21,0,0.0,Ingredients 101
-2026-06,nurture,N3,635,219,19,2,86.0,"SPF, every day, even indoors?"
-2026-06,nurture,N4,603,190,19,2,72.0,"Your questions, answered"
-2026-06,post_purchase,P1,439,284,63,0,0.0,How to use it
-2026-06,post_purchase,P2,268,135,11,0,0.0,Your AM and PM routine
-2026-06,post_purchase,P3,418,186,39,0,0.0,How is your skin?
-2026-06,post_purchase,P4,264,105,13,1,111.0,Pairs well with
-2026-06,post_purchase,P5,231,92,11,0,0.0,"Give $10, get $10"
-2026-06,replenish,R1,323,153,49,13,576.0,Running low?
-2026-06,replenish,R2,301,139,24,4,192.0,"Your refill, one tap away"
-2026-06,vip,V1,14,11,4,0,0.0,You're a Dewly VIP
-2026-06,vip,V2,17,10,0,0,0.0,"Early access, before everyone"
-2026-06,welcome,W1,1447,808,175,47,2199.6,Your code and where to start
-2026-06,welcome,W5,1332,583,87,26,939.6,Last call
-2026-06,welcome,WB1,1003,439,60,4,115.2,Your routine starts here
-2026-06,welcome,WB2,828,328,32,2,54.0,Five skincare myths
-2026-06,welcome,WB3,839,318,21,4,158.4,"Real results, real timelines"
-2026-06,welcome,WP1,386,198,32,7,201.6,Meet the product you looked at
-2026-06,welcome,WP2,533,255,39,11,346.5,Will it work on my skin?
-2026-06,welcome,WP3,515,262,40,16,569.7,Reviews from skin like yours
-2026-06,winback,X1,253,102,14,7,587.0,We saved your routine
-2026-06,winback,X2,223,71,9,2,136.0,What changed?
-2026-06,winback,X3,213,86,14,3,160.65,15% to come back
-2026-07,browse,B1,1378,628,81,13,380.0,Still thinking about it?
-2026-07,browse,B2,1339,567,40,2,70.0,How it works on skin like yours
-2026-07,cart,C1,333,181,56,20,654.4,Your cart is saved
-2026-07,cart,C2,310,127,25,5,200.6,Questions before you buy?
-2026-07,cart,C3,310,135,17,2,135.1,Still here for 24 more hours
-2026-07,checkout,K1,307,167,42,12,432.8,Finish your order
-2026-07,checkout,K2,295,140,30,4,157.5,"Shipping and returns, answered"
-2026-07,checkout,K3,293,132,25,4,111.8,Last reminder
-2026-07,nurture,N1,758,267,20,0,0.0,Routine basics: the order matters
-2026-07,nurture,N2,721,234,18,2,137.0,Ingredients 101
-2026-07,nurture,N3,730,244,13,1,145.0,"SPF, every day, even indoors?"
-2026-07,nurture,N4,711,208,23,3,181.0,"Your questions, answered"
-2026-07,post_purchase,P1,485,287,79,0,0.0,How to use it
-2026-07,post_purchase,P2,304,155,23,0,0.0,Your AM and PM routine
-2026-07,post_purchase,P3,498,245,57,0,0.0,How is your skin?
-2026-07,post_purchase,P4,272,119,15,3,263.0,Pairs well with
-2026-07,post_purchase,P5,270,106,8,0,0.0,"Give $10, get $10"
-2026-07,replenish,R1,343,188,67,25,1527.0,Running low?
-2026-07,replenish,R2,298,130,28,8,372.0,"Your refill, one tap away"
-2026-07,vip,V1,21,18,3,0,0.0,You're a Dewly VIP
-2026-07,vip,V2,17,9,3,0,0.0,"Early access, before everyone"
-2026-07,welcome,W1,1425,854,173,45,1865.7,Your code and where to start
-2026-07,welcome,W5,1286,572,90,31,1299.6,Last call
-2026-07,welcome,WB1,976,436,44,11,504.9,Your routine starts here
-2026-07,welcome,WB2,814,305,25,3,102.6,Five skincare myths
-2026-07,welcome,WB3,799,300,23,4,254.7,"Real results, real timelines"
-2026-07,welcome,WP1,402,212,41,8,252.0,Meet the product you looked at
-2026-07,welcome,WP2,535,234,41,15,426.6,Will it work on my skin?
-2026-07,welcome,WP3,510,244,41,13,466.2,Reviews from skin like yours
-2026-07,winback,X1,244,97,21,5,293.0,We saved your routine
-2026-07,winback,X2,241,79,12,7,431.0,What changed?
-2026-07,winback,X3,237,100,16,6,283.05,15% to come back
-2026-08,browse,B1,1396,636,95,8,220.0,Still thinking about it?
-2026-08,browse,B2,1385,580,57,1,38.0,How it works on skin like yours
-2026-08,cart,C1,394,219,62,20,660.2,Your cart is saved
-2026-08,cart,C2,369,181,37,10,359.1,Questions before you buy?
-2026-08,cart,C3,361,147,27,6,232.6,Still here for 24 more hours
-2026-08,checkout,K1,312,189,66,21,1024.8,Finish your order
-2026-08,checkout,K2,285,131,20,2,61.8,"Shipping and returns, answered"
-2026-08,checkout,K3,278,135,16,2,50.4,Last reminder
-2026-08,nurture,N1,724,250,23,4,200.0,Routine basics: the order matters
-2026-08,nurture,N2,726,238,19,1,28.0,Ingredients 101
-2026-08,nurture,N3,714,233,25,1,32.0,"SPF, every day, even indoors?"
-2026-08,nurture,N4,712,221,24,3,112.0,"Your questions, answered"
-2026-08,post_purchase,P1,497,318,75,0,0.0,How to use it
-2026-08,post_purchase,P2,304,155,26,0,0.0,Your AM and PM routine
-2026-08,post_purchase,P3,482,234,49,0,0.0,How is your skin?
-2026-08,post_purchase,P4,301,119,18,1,92.0,Pairs well with
-2026-08,post_purchase,P5,269,102,12,0,0.0,"Give $10, get $10"
-2026-08,replenish,R1,420,229,65,25,1301.0,Running low?
-2026-08,replenish,R2,343,149,35,12,658.0,"Your refill, one tap away"
-2026-08,vip,V1,15,12,5,0,0.0,You're a Dewly VIP
-2026-08,vip,V2,18,8,0,0,0.0,"Early access, before everyone"
-2026-08,welcome,W1,1576,881,161,43,2029.5,Your code and where to start
-2026-08,welcome,W5,1444,654,86,22,1043.1,Last call
-2026-08,welcome,WB1,1129,506,54,8,585.0,Your routine starts here
-2026-08,welcome,WB2,926,363,37,3,88.2,Five skincare myths
-2026-08,welcome,WB3,925,352,27,7,235.8,"Real results, real timelines"
-2026-08,welcome,WP1,394,190,39,13,496.8,Meet the product you looked at
-2026-08,welcome,WP2,547,274,33,7,185.4,Will it work on my skin?
-2026-08,welcome,WP3,544,247,38,12,405.9,Reviews from skin like yours
-2026-08,winback,X1,248,91,22,7,321.0,We saved your routine
-2026-08,winback,X2,235,76,10,2,116.0,What changed?
-2026-08,winback,X3,212,85,10,1,45.9,15% to come back
-2026-09,browse,B1,1499,663,91,9,327.0,Still thinking about it?
-2026-09,browse,B2,1498,571,74,2,54.0,How it works on skin like yours
-2026-09,cart,C1,354,191,43,7,275.2,Your cart is saved
-2026-09,cart,C2,350,179,33,8,285.8,Questions before you buy?
-2026-09,cart,C3,345,144,19,5,158.0,Still here for 24 more hours
-2026-09,checkout,K1,321,177,54,10,359.1,Finish your order
-2026-09,checkout,K2,313,141,39,6,310.1,"Shipping and returns, answered"
-2026-09,checkout,K3,310,129,27,6,184.8,Last reminder
-2026-09,nurture,N1,761,288,31,1,70.0,Routine basics: the order matters
-2026-09,nurture,N2,752,263,21,4,188.0,Ingredients 101
-2026-09,nurture,N3,735,240,25,2,150.0,"SPF, every day, even indoors?"
-2026-09,nurture,N4,724,232,27,3,149.0,"Your questions, answered"
-2026-09,post_purchase,P1,467,289,79,0,0.0,How to use it
-2026-09,post_purchase,P2,286,142,26,0,0.0,Your AM and PM routine
-2026-09,post_purchase,P3,439,200,52,0,0.0,How is your skin?
-2026-09,post_purchase,P4,271,103,12,1,42.0,Pairs well with
-2026-09,post_purchase,P5,267,101,9,0,0.0,"Give $10, get $10"
-2026-09,replenish,R1,398,207,60,23,1482.0,Running low?
-2026-09,replenish,R2,365,155,36,10,423.0,"Your refill, one tap away"
-2026-09,vip,V1,26,14,3,0,0.0,You're a Dewly VIP
-2026-09,vip,V2,22,17,6,0,0.0,"Early access, before everyone"
-2026-09,welcome,W1,1505,838,184,44,1899.9,Your code and where to start
-2026-09,welcome,W5,1338,600,88,25,1052.1,Last call
-2026-09,welcome,WB1,1020,445,67,14,626.4,Your routine starts here
-2026-09,welcome,WB2,872,340,22,3,113.4,Five skincare myths
-2026-09,welcome,WB3,843,297,21,6,239.4,"Real results, real timelines"
-2026-09,welcome,WP1,427,225,41,12,389.7,Meet the product you looked at
-2026-09,welcome,WP2,566,259,46,9,347.4,Will it work on my skin?
-2026-09,welcome,WP3,549,253,53,18,676.8,Reviews from skin like yours
-2026-09,winback,X1,250,89,12,6,436.0,We saved your routine
-2026-09,winback,X2,241,83,7,1,38.0,What changed?
-2026-09,winback,X3,219,80,14,4,202.3,15% to come back
-2026-10,browse,B1,1551,747,93,8,332.0,Still thinking about it?
-2026-10,browse,B2,1509,609,72,3,108.0,How it works on skin like yours
-2026-10,cart,C1,406,237,75,27,969.6,Your cart is saved
-2026-10,cart,C2,368,170,25,4,126.2,Questions before you buy?
-2026-10,cart,C3,356,153,27,8,415.8,Still here for 24 more hours
-2026-10,checkout,K1,321,178,57,12,465.0,Finish your order
-2026-10,checkout,K2,309,164,35,8,352.6,"Shipping and returns, answered"
-2026-10,checkout,K3,302,132,18,1,25.2,Last reminder
-2026-10,nurture,N1,814,295,27,3,154.0,Routine basics: the order matters
-2026-10,nurture,N2,789,270,21,1,22.0,Ingredients 101
-2026-10,nurture,N3,767,252,23,4,212.0,"SPF, every day, even indoors?"
-2026-10,nurture,N4,756,258,26,1,111.0,"Your questions, answered"
-2026-10,post_purchase,P1,532,323,83,0,0.0,How to use it
-2026-10,post_purchase,P2,334,162,27,0,0.0,Your AM and PM routine
-2026-10,post_purchase,P3,497,242,57,0,0.0,How is your skin?
-2026-10,post_purchase,P4,305,129,14,2,108.0,Pairs well with
-2026-10,post_purchase,P5,287,111,6,0,0.0,"Give $10, get $10"
-2026-10,replenish,R1,404,215,66,22,1037.0,Running low?
-2026-10,replenish,R2,326,145,25,6,299.0,"Your refill, one tap away"
-2026-10,vip,V1,15,12,4,0,0.0,You're a Dewly VIP
-2026-10,vip,V2,19,9,2,0,0.0,"Early access, before everyone"
-2026-10,welcome,W1,1697,994,196,55,2701.8,Your code and where to start
-2026-10,welcome,W5,1532,661,110,34,1242.0,Last call
-2026-10,welcome,WB1,1178,522,65,13,730.8,Your routine starts here
-2026-10,welcome,WB2,964,412,33,4,265.5,Five skincare myths
-2026-10,welcome,WB3,963,366,31,2,82.8,"Real results, real timelines"
-2026-10,welcome,WP1,457,253,47,9,226.8,Meet the product you looked at
-2026-10,welcome,WP2,598,303,44,15,504.0,Will it work on my skin?
-2026-10,welcome,WP3,581,270,36,7,245.7,Reviews from skin like yours
-2026-10,winback,X1,308,121,28,14,734.0,We saved your routine
-2026-10,winback,X2,274,94,14,4,184.0,What changed?
-2026-10,winback,X3,283,99,20,6,204.0,15% to come back
+2025-02,welcome,S2,676,296,36,8,255.6,Problem to solution
+2025-02,welcome,S3,663,264,23,6,372.6,Positioning: why Dewly over the rest
+2025-02,welcome,S4,640,241,18,1,34.2,Relationship: the brand story
+2025-02,welcome,S5,631,243,23,7,264.6,Proof: one review that says it all
+2025-02,welcome,S6,612,238,34,9,454.1,Offer reminder: code ends tomorrow
+2025-02,welcome,W1,741,449,86,20,760.5,Offer: your code
+2025-02,welcome,WBE,529,248,36,5,246.6,Brand education: the myth we hear most
+2025-02,welcome,WNA,493,223,36,8,430.2,A different angle: shop by skin concern
+2025-02,welcome,WOH,31,11,5,1,34.2,Objection handling: what's stopping you?
+2025-02,welcome,WPE,179,103,24,6,169.2,Product education: the product you're looking at
+2025-02,welcome,WPO,136,66,12,2,96.3,"Objections, reviews and a cross-sell"
+2025-02,winback,X1,50,20,2,2,182.0,We saved your routine
+2025-02,winback,X2,38,13,3,0,0.0,What changed?
+2025-02,winback,X3,10,3,0,0,0.0,15% to come back
+2025-03,browse,B1,385,163,22,4,152.2,Still thinking about it?
+2025-03,browse,B2,368,153,17,4,106.6,How it works on skin like yours
+2025-03,cart,C1,146,78,22,9,323.2,Your cart is saved
+2025-03,cart,C2,136,60,8,5,187.0,Questions before you buy?
+2025-03,cart,C3,128,55,7,1,28.0,Still here for 24 more hours
+2025-03,checkout,K1,138,81,29,14,556.7,Finish your order
+2025-03,checkout,K2,125,56,9,4,150.8,"Shipping and returns, answered"
+2025-03,checkout,K3,123,54,13,7,220.2,Last reminder
+2025-03,post_purchase,P1,174,117,26,0,0.0,How to use it
+2025-03,post_purchase,P2,125,69,16,0,0.0,Your AM and PM routine
+2025-03,post_purchase,P3,166,69,25,0,0.0,How is your skin?
+2025-03,post_purchase,P4,137,54,10,0,0.0,Pairs well with
+2025-03,post_purchase,P5,124,42,6,0,0.0,"Give $10, get $10"
+2025-03,replenish,R1,130,76,24,9,476.0,Running low?
+2025-03,replenish,R2,98,40,9,2,168.0,"Your refill, one tap away"
+2025-03,vip,V1,4,4,2,0,0.0,You're a Dewly VIP
+2025-03,vip,V2,4,1,0,0,0.0,"Early access, before everyone"
+2025-03,welcome,S2,727,316,29,6,245.7,Problem to solution
+2025-03,welcome,S3,723,287,35,6,250.2,Positioning: why Dewly over the rest
+2025-03,welcome,S4,718,288,40,2,153.9,Relationship: the brand story
+2025-03,welcome,S5,711,293,28,9,345.6,Proof: one review that says it all
+2025-03,welcome,S6,690,313,43,10,481.6,Offer reminder: code ends tomorrow
+2025-03,welcome,W1,772,446,86,20,750.6,Offer: your code
+2025-03,welcome,WBE,569,274,34,5,171.0,Brand education: the myth we hear most
+2025-03,welcome,WNA,531,192,24,3,171.9,A different angle: shop by skin concern
+2025-03,welcome,WOH,29,14,3,1,19.8,Objection handling: what's stopping you?
+2025-03,welcome,WPE,178,95,11,4,108.0,Product education: the product you're looking at
+2025-03,welcome,WPO,125,70,9,3,86.4,"Objections, reviews and a cross-sell"
+2025-03,winback,X1,62,27,7,2,149.0,We saved your routine
+2025-03,winback,X2,57,23,1,1,22.0,What changed?
+2025-03,winback,X3,47,23,3,1,135.15,15% to come back
+2025-04,browse,B1,525,250,44,4,124.8,Still thinking about it?
+2025-04,browse,B2,519,202,26,7,287.0,How it works on skin like yours
+2025-04,cart,C1,157,85,26,12,614.2,Your cart is saved
+2025-04,cart,C2,145,63,12,4,175.2,Questions before you buy?
+2025-04,cart,C3,154,63,6,3,98.0,Still here for 24 more hours
+2025-04,checkout,K1,144,73,29,14,432.2,Finish your order
+2025-04,checkout,K2,130,65,14,7,300.7,"Shipping and returns, answered"
+2025-04,checkout,K3,121,59,11,5,216.9,Last reminder
+2025-04,post_purchase,P1,219,122,24,0,0.0,How to use it
+2025-04,post_purchase,P2,151,67,12,0,0.0,Your AM and PM routine
+2025-04,post_purchase,P3,183,79,12,0,0.0,How is your skin?
+2025-04,post_purchase,P4,131,54,9,1,48.0,Pairs well with
+2025-04,post_purchase,P5,112,50,3,0,0.0,"Give $10, get $10"
+2025-04,replenish,R1,140,74,23,5,269.0,Running low?
+2025-04,replenish,R2,124,53,10,1,28.0,"Your refill, one tap away"
+2025-04,vip,V1,5,4,1,0,0.0,You're a Dewly VIP
+2025-04,vip,V2,4,2,0,0,0.0,"Early access, before everyone"
+2025-04,welcome,S2,747,311,46,7,235.8,Problem to solution
+2025-04,welcome,S3,719,292,29,5,265.5,Positioning: why Dewly over the rest
+2025-04,welcome,S4,700,269,24,2,52.2,Relationship: the brand story
+2025-04,welcome,S5,690,273,30,6,240.3,Proof: one review that says it all
+2025-04,welcome,S6,663,285,48,12,562.4,Offer reminder: code ends tomorrow
+2025-04,welcome,W1,824,479,99,26,1143.0,Offer: your code
+2025-04,welcome,WBE,591,285,39,4,149.4,Brand education: the myth we hear most
+2025-04,welcome,WNA,550,235,32,4,174.6,A different angle: shop by skin concern
+2025-04,welcome,WOH,30,18,5,2,63.0,Objection handling: what's stopping you?
+2025-04,welcome,WPE,206,111,31,9,301.5,Product education: the product you're looking at
+2025-04,welcome,WPO,158,83,13,2,90.9,"Objections, reviews and a cross-sell"
+2025-04,winback,X1,74,29,6,3,108.0,We saved your routine
+2025-04,winback,X2,64,16,1,0,0.0,What changed?
+2025-04,winback,X3,70,25,5,2,40.8,15% to come back
+2025-05,browse,B1,568,270,47,7,186.8,Still thinking about it?
+2025-05,browse,B2,552,232,22,2,51.8,How it works on skin like yours
+2025-05,cart,C1,202,105,27,10,362.9,Your cart is saved
+2025-05,cart,C2,189,93,16,4,162.4,Questions before you buy?
+2025-05,cart,C3,171,72,8,1,38.0,Still here for 24 more hours
+2025-05,checkout,K1,159,106,34,10,350.1,Finish your order
+2025-05,checkout,K2,149,75,16,4,129.2,"Shipping and returns, answered"
+2025-05,checkout,K3,149,79,14,3,117.0,Last reminder
+2025-05,post_purchase,P1,232,143,22,0,0.0,How to use it
+2025-05,post_purchase,P2,171,88,15,0,0.0,Your AM and PM routine
+2025-05,post_purchase,P3,236,118,24,0,0.0,How is your skin?
+2025-05,post_purchase,P4,157,55,7,1,26.0,Pairs well with
+2025-05,post_purchase,P5,144,63,5,0,0.0,"Give $10, get $10"
+2025-05,replenish,R1,164,89,30,9,603.0,Running low?
+2025-05,replenish,R2,130,54,10,3,162.0,"Your refill, one tap away"
+2025-05,vip,V1,5,3,0,0,0.0,You're a Dewly VIP
+2025-05,vip,V2,3,1,0,0,0.0,"Early access, before everyone"
+2025-05,welcome,S2,823,335,42,3,97.2,Problem to solution
+2025-05,welcome,S3,817,350,32,4,251.1,Positioning: why Dewly over the rest
+2025-05,welcome,S4,812,327,22,1,34.2,Relationship: the brand story
+2025-05,welcome,S5,808,332,41,15,656.1,Proof: one review that says it all
+2025-05,welcome,S6,740,309,39,10,391.5,Offer reminder: code ends tomorrow
+2025-05,welcome,W1,902,533,99,23,1010.7,Offer: your code
+2025-05,welcome,WBE,654,314,48,5,253.8,Brand education: the myth we hear most
+2025-05,welcome,WNA,602,244,29,6,297.9,A different angle: shop by skin concern
+2025-05,welcome,WOH,40,22,9,1,119.7,Objection handling: what's stopping you?
+2025-05,welcome,WPE,207,118,32,10,328.5,Product education: the product you're looking at
+2025-05,welcome,WPO,142,77,17,5,147.6,"Objections, reviews and a cross-sell"
+2025-05,winback,X1,116,43,8,3,161.0,We saved your routine
+2025-05,winback,X2,103,41,5,1,32.0,What changed?
+2025-05,winback,X3,87,37,6,1,32.3,15% to come back
+2025-06,browse,B1,605,262,31,5,154.2,Still thinking about it?
+2025-06,browse,B2,584,250,25,6,177.8,How it works on skin like yours
+2025-06,cart,C1,198,121,29,13,428.8,Your cart is saved
+2025-06,cart,C2,186,79,20,4,93.6,Questions before you buy?
+2025-06,cart,C3,184,81,10,2,80.0,Still here for 24 more hours
+2025-06,checkout,K1,181,103,32,13,474.6,Finish your order
+2025-06,checkout,K2,165,88,14,4,149.6,"Shipping and returns, answered"
+2025-06,checkout,K3,161,68,12,4,126.8,Last reminder
+2025-06,post_purchase,P1,247,137,39,0,0.0,How to use it
+2025-06,post_purchase,P2,162,86,11,0,0.0,Your AM and PM routine
+2025-06,post_purchase,P3,218,100,17,0,0.0,How is your skin?
+2025-06,post_purchase,P4,147,65,6,0,0.0,Pairs well with
+2025-06,post_purchase,P5,145,53,5,0,0.0,"Give $10, get $10"
+2025-06,replenish,R1,176,90,32,9,415.0,Running low?
+2025-06,replenish,R2,168,71,21,3,180.0,"Your refill, one tap away"
+2025-06,vip,V1,5,2,0,0,0.0,You're a Dewly VIP
+2025-06,vip,V2,6,3,0,0,0.0,"Early access, before everyone"
+2025-06,welcome,S2,839,344,27,3,179.1,Problem to solution
+2025-06,welcome,S3,830,332,32,4,229.5,Positioning: why Dewly over the rest
+2025-06,welcome,S4,819,326,26,5,214.2,Relationship: the brand story
+2025-06,welcome,S5,796,321,30,7,264.6,Proof: one review that says it all
+2025-06,welcome,S6,784,329,52,9,344.4,Offer reminder: code ends tomorrow
+2025-06,welcome,W1,905,528,114,37,1481.4,Offer: your code
+2025-06,welcome,WBE,648,318,43,3,230.4,Brand education: the myth we hear most
+2025-06,welcome,WNA,601,242,27,2,108.9,A different angle: shop by skin concern
+2025-06,welcome,WOH,41,22,5,2,90.9,Objection handling: what's stopping you?
+2025-06,welcome,WPE,220,119,20,3,68.4,Product education: the product you're looking at
+2025-06,welcome,WPO,181,99,20,5,182.7,"Objections, reviews and a cross-sell"
+2025-06,winback,X1,107,49,6,1,79.0,We saved your routine
+2025-06,winback,X2,102,35,2,0,0.0,What changed?
+2025-06,winback,X3,97,38,10,1,99.45,15% to come back
+2025-07,browse,B1,759,325,46,4,132.4,Still thinking about it?
+2025-07,browse,B2,755,303,34,5,201.1,How it works on skin like yours
+2025-07,cart,C1,222,124,36,15,670.8,Your cart is saved
+2025-07,cart,C2,204,93,12,3,127.3,Questions before you buy?
+2025-07,cart,C3,199,79,9,4,167.0,Still here for 24 more hours
+2025-07,checkout,K1,193,109,42,16,704.4,Finish your order
+2025-07,checkout,K2,180,90,16,5,142.2,"Shipping and returns, answered"
+2025-07,checkout,K3,172,83,19,1,70.0,Last reminder
+2025-07,post_purchase,P1,267,178,35,0,0.0,How to use it
+2025-07,post_purchase,P2,173,99,15,0,0.0,Your AM and PM routine
+2025-07,post_purchase,P3,264,132,30,0,0.0,How is your skin?
+2025-07,post_purchase,P4,167,74,10,1,50.0,Pairs well with
+2025-07,post_purchase,P5,155,63,6,0,0.0,"Give $10, get $10"
+2025-07,replenish,R1,220,128,44,17,1116.0,Running low?
+2025-07,replenish,R2,178,86,18,7,353.0,"Your refill, one tap away"
+2025-07,vip,V1,7,7,2,0,0.0,You're a Dewly VIP
+2025-07,vip,V2,8,6,2,0,0.0,"Early access, before everyone"
+2025-07,welcome,S2,843,328,33,7,360.0,Problem to solution
+2025-07,welcome,S3,842,342,35,5,285.3,Positioning: why Dewly over the rest
+2025-07,welcome,S4,842,318,27,7,431.1,Relationship: the brand story
+2025-07,welcome,S5,841,337,47,10,481.5,Proof: one review that says it all
+2025-07,welcome,S6,805,350,51,9,534.7,Offer reminder: code ends tomorrow
+2025-07,welcome,W1,909,521,108,34,1560.6,Offer: your code
+2025-07,welcome,WBE,658,301,31,2,120.6,Brand education: the myth we hear most
+2025-07,welcome,WNA,625,239,26,3,82.8,A different angle: shop by skin concern
+2025-07,welcome,WOH,28,15,6,1,57.6,Objection handling: what's stopping you?
+2025-07,welcome,WPE,209,118,19,6,187.2,Product education: the product you're looking at
+2025-07,welcome,WPO,162,84,19,9,375.3,"Objections, reviews and a cross-sell"
+2025-07,winback,X1,144,51,10,4,194.0,We saved your routine
+2025-07,winback,X2,121,44,6,2,70.0,What changed?
+2025-07,winback,X3,109,53,5,2,175.1,15% to come back
+2025-08,browse,B1,821,391,49,6,211.2,Still thinking about it?
+2025-08,browse,B2,817,310,44,1,79.0,How it works on skin like yours
+2025-08,cart,C1,257,120,34,15,555.1,Your cart is saved
+2025-08,cart,C2,246,109,15,7,253.8,Questions before you buy?
+2025-08,cart,C3,234,100,10,2,72.2,Still here for 24 more hours
+2025-08,checkout,K1,227,125,32,12,528.2,Finish your order
+2025-08,checkout,K2,205,93,14,2,111.6,"Shipping and returns, answered"
+2025-08,checkout,K3,202,83,14,4,209.4,Last reminder
+2025-08,post_purchase,P1,302,202,65,0,0.0,How to use it
+2025-08,post_purchase,P2,199,97,20,0,0.0,Your AM and PM routine
+2025-08,post_purchase,P3,279,135,29,0,0.0,How is your skin?
+2025-08,post_purchase,P4,187,75,11,0,0.0,Pairs well with
+2025-08,post_purchase,P5,175,68,6,0,0.0,"Give $10, get $10"
+2025-08,replenish,R1,202,110,28,5,275.0,Running low?
+2025-08,replenish,R2,183,84,22,9,460.0,"Your refill, one tap away"
+2025-08,vip,V1,6,5,2,0,0.0,You're a Dewly VIP
+2025-08,vip,V2,6,4,1,0,0.0,"Early access, before everyone"
+2025-08,welcome,S2,1004,443,44,8,284.4,Problem to solution
+2025-08,welcome,S3,975,392,40,8,465.3,Positioning: why Dewly over the rest
+2025-08,welcome,S4,954,362,38,8,375.3,Relationship: the brand story
+2025-08,welcome,S5,915,342,41,8,305.1,Proof: one review that says it all
+2025-08,welcome,S6,880,402,55,15,742.5,Offer reminder: code ends tomorrow
+2025-08,welcome,W1,1087,632,124,27,1333.8,Offer: your code
+2025-08,welcome,WBE,778,346,54,12,598.5,Brand education: the myth we hear most
+2025-08,welcome,WNA,724,300,32,3,110.7,A different angle: shop by skin concern
+2025-08,welcome,WOH,37,12,3,1,28.8,Objection handling: what's stopping you?
+2025-08,welcome,WPE,271,146,27,4,162.9,Product education: the product you're looking at
+2025-08,welcome,WPO,208,114,24,8,226.8,"Objections, reviews and a cross-sell"
+2025-08,winback,X1,130,60,12,8,457.0,We saved your routine
+2025-08,winback,X2,134,53,4,1,42.0,What changed?
+2025-08,winback,X3,131,51,12,3,141.95,15% to come back
+2025-09,browse,B1,958,410,66,8,247.2,Still thinking about it?
+2025-09,browse,B2,927,383,48,7,266.8,How it works on skin like yours
+2025-09,cart,C1,250,114,26,6,279.3,Your cart is saved
+2025-09,cart,C2,239,108,21,8,238.5,Questions before you buy?
+2025-09,cart,C3,228,85,11,2,80.2,Still here for 24 more hours
+2025-09,checkout,K1,236,125,47,14,526.2,Finish your order
+2025-09,checkout,K2,218,110,22,7,266.6,"Shipping and returns, answered"
+2025-09,checkout,K3,211,88,14,3,82.8,Last reminder
+2025-09,post_purchase,P1,313,191,55,0,0.0,How to use it
+2025-09,post_purchase,P2,195,94,13,0,0.0,Your AM and PM routine
+2025-09,post_purchase,P3,296,144,35,0,0.0,How is your skin?
+2025-09,post_purchase,P4,190,73,13,1,42.0,Pairs well with
+2025-09,post_purchase,P5,171,73,3,0,0.0,"Give $10, get $10"
+2025-09,replenish,R1,252,133,37,14,739.0,Running low?
+2025-09,replenish,R2,190,82,15,3,187.0,"Your refill, one tap away"
+2025-09,vip,V1,5,3,2,0,0.0,You're a Dewly VIP
+2025-09,vip,V2,5,5,1,0,0.0,"Early access, before everyone"
+2025-09,welcome,S2,958,409,49,8,342.9,Problem to solution
+2025-09,welcome,S3,957,411,32,2,77.4,Positioning: why Dewly over the rest
+2025-09,welcome,S4,952,346,42,7,231.3,Relationship: the brand story
+2025-09,welcome,S5,952,394,47,11,495.9,Proof: one review that says it all
+2025-09,welcome,S6,932,390,50,18,885.0,Offer reminder: code ends tomorrow
+2025-09,welcome,W1,1040,596,127,32,1595.7,Offer: your code
+2025-09,welcome,WBE,736,338,43,8,446.4,Brand education: the myth we hear most
+2025-09,welcome,WNA,681,263,32,2,97.2,A different angle: shop by skin concern
+2025-09,welcome,WOH,36,17,1,0,0.0,Objection handling: what's stopping you?
+2025-09,welcome,WPE,254,143,28,10,378.0,Product education: the product you're looking at
+2025-09,welcome,WPO,188,95,12,4,106.2,"Objections, reviews and a cross-sell"
+2025-09,winback,X1,143,52,9,3,159.0,We saved your routine
+2025-09,winback,X2,143,43,6,2,60.0,What changed?
+2025-09,winback,X3,111,51,14,6,178.5,15% to come back
+2025-10,browse,B1,998,450,62,3,130.4,Still thinking about it?
+2025-10,browse,B2,983,385,36,3,106.0,How it works on skin like yours
+2025-10,cart,C1,325,174,53,22,792.8,Your cart is saved
+2025-10,cart,C2,307,131,23,6,271.7,Questions before you buy?
+2025-10,cart,C3,299,125,14,5,200.3,Still here for 24 more hours
+2025-10,checkout,K1,273,163,57,14,531.2,Finish your order
+2025-10,checkout,K2,265,119,25,6,207.2,"Shipping and returns, answered"
+2025-10,checkout,K3,258,124,27,6,193.4,Last reminder
+2025-10,post_purchase,P1,315,191,39,0,0.0,How to use it
+2025-10,post_purchase,P2,215,118,14,0,0.0,Your AM and PM routine
+2025-10,post_purchase,P3,318,153,30,0,0.0,How is your skin?
+2025-10,post_purchase,P4,207,89,15,0,0.0,Pairs well with
+2025-10,post_purchase,P5,203,81,7,0,0.0,"Give $10, get $10"
+2025-10,replenish,R1,255,135,42,8,444.0,Running low?
+2025-10,replenish,R2,228,103,27,5,289.0,"Your refill, one tap away"
+2025-10,vip,V1,11,6,0,0,0.0,You're a Dewly VIP
+2025-10,vip,V2,10,6,1,0,0.0,"Early access, before everyone"
+2025-10,welcome,S2,1067,431,38,4,231.3,Problem to solution
+2025-10,welcome,S3,1054,425,47,12,577.8,Positioning: why Dewly over the rest
+2025-10,welcome,S4,1051,397,39,6,333.0,Relationship: the brand story
+2025-10,welcome,S5,1028,385,52,13,689.4,Proof: one review that says it all
+2025-10,welcome,S6,979,404,56,19,948.0,Offer reminder: code ends tomorrow
+2025-10,welcome,W1,1145,665,139,34,1669.5,Offer: your code
+2025-10,welcome,WBE,851,386,43,7,296.1,Brand education: the myth we hear most
+2025-10,welcome,WNA,811,294,41,6,223.2,A different angle: shop by skin concern
+2025-10,welcome,WOH,32,13,6,1,48.6,Objection handling: what's stopping you?
+2025-10,welcome,WPE,250,125,21,4,171.9,Product education: the product you're looking at
+2025-10,welcome,WPO,192,103,11,3,162.0,"Objections, reviews and a cross-sell"
+2025-10,winback,X1,180,71,11,5,178.0,We saved your routine
+2025-10,winback,X2,157,46,3,1,28.0,What changed?
+2025-10,winback,X3,155,49,14,4,232.05,15% to come back
+2025-11,browse,B1,1105,498,75,10,318.2,Still thinking about it?
+2025-11,browse,B2,1099,434,38,3,78.8,How it works on skin like yours
+2025-11,cart,C1,257,132,39,15,628.1,Your cart is saved
+2025-11,cart,C2,241,106,20,4,245.5,Questions before you buy?
+2025-11,cart,C3,239,88,10,2,44.0,Still here for 24 more hours
+2025-11,checkout,K1,249,131,46,14,628.9,Finish your order
+2025-11,checkout,K2,239,113,25,6,289.6,"Shipping and returns, answered"
+2025-11,checkout,K3,228,100,18,3,120.6,Last reminder
+2025-11,post_purchase,P1,343,231,43,0,0.0,How to use it
+2025-11,post_purchase,P2,222,106,16,0,0.0,Your AM and PM routine
+2025-11,post_purchase,P3,316,133,24,0,0.0,How is your skin?
+2025-11,post_purchase,P4,207,100,9,1,101.0,Pairs well with
+2025-11,post_purchase,P5,194,77,3,0,0.0,"Give $10, get $10"
+2025-11,replenish,R1,253,134,43,15,711.0,Running low?
+2025-11,replenish,R2,238,112,27,9,568.0,"Your refill, one tap away"
+2025-11,vip,V1,11,7,2,0,0.0,You're a Dewly VIP
+2025-11,vip,V2,11,7,0,0,0.0,"Early access, before everyone"
+2025-11,welcome,S2,989,388,33,5,266.4,Problem to solution
+2025-11,welcome,S3,965,396,41,5,259.2,Positioning: why Dewly over the rest
+2025-11,welcome,S4,939,374,40,2,99.9,Relationship: the brand story
+2025-11,welcome,S5,944,373,36,9,475.8,Proof: one review that says it all
+2025-11,welcome,S6,927,415,64,20,824.0,Offer reminder: code ends tomorrow
+2025-11,welcome,W1,1064,638,144,34,1337.4,Offer: your code
+2025-11,welcome,WBE,769,329,46,10,556.2,Brand education: the myth we hear most
+2025-11,welcome,WNA,721,300,38,4,175.5,A different angle: shop by skin concern
+2025-11,welcome,WOH,35,18,10,3,145.8,Objection handling: what's stopping you?
+2025-11,welcome,WPE,259,154,20,4,95.4,Product education: the product you're looking at
+2025-11,welcome,WPO,187,91,12,2,57.6,"Objections, reviews and a cross-sell"
+2025-11,winback,X1,198,79,12,2,171.0,We saved your routine
+2025-11,winback,X2,188,69,5,3,160.0,What changed?
+2025-11,winback,X3,158,70,17,8,272.85,15% to come back
+2025-12,browse,B1,1182,547,67,5,206.6,Still thinking about it?
+2025-12,browse,B2,1158,471,52,4,177.0,How it works on skin like yours
+2025-12,cart,C1,341,182,49,14,561.4,Your cart is saved
+2025-12,cart,C2,325,160,24,10,447.8,Questions before you buy?
+2025-12,cart,C3,318,136,16,2,68.4,Still here for 24 more hours
+2025-12,checkout,K1,286,155,53,19,681.9,Finish your order
+2025-12,checkout,K2,262,121,26,6,172.6,"Shipping and returns, answered"
+2025-12,checkout,K3,255,117,17,0,0.0,Last reminder
+2025-12,post_purchase,P1,318,222,49,0,0.0,How to use it
+2025-12,post_purchase,P2,206,106,16,0,0.0,Your AM and PM routine
+2025-12,post_purchase,P3,343,161,34,0,0.0,How is your skin?
+2025-12,post_purchase,P4,192,81,8,0,0.0,Pairs well with
+2025-12,post_purchase,P5,212,91,8,0,0.0,"Give $10, get $10"
+2025-12,replenish,R1,279,150,38,18,846.0,Running low?
+2025-12,replenish,R2,236,106,27,10,475.0,"Your refill, one tap away"
+2025-12,vip,V1,15,12,0,0,0.0,You're a Dewly VIP
+2025-12,vip,V2,14,11,3,0,0.0,"Early access, before everyone"
+2025-12,welcome,S2,1106,483,45,6,280.8,Problem to solution
+2025-12,welcome,S3,1099,463,49,7,405.0,Positioning: why Dewly over the rest
+2025-12,welcome,S4,1082,406,30,1,25.2,Relationship: the brand story
+2025-12,welcome,S5,1063,416,41,9,604.8,Proof: one review that says it all
+2025-12,welcome,S6,1014,445,58,17,730.9,Offer reminder: code ends tomorrow
+2025-12,welcome,W1,1201,698,146,39,1906.2,Offer: your code
+2025-12,welcome,WBE,858,388,48,4,283.5,Brand education: the myth we hear most
+2025-12,welcome,WNA,802,324,35,6,245.7,A different angle: shop by skin concern
+2025-12,welcome,WOH,41,20,3,1,28.8,Objection handling: what's stopping you?
+2025-12,welcome,WPE,294,183,40,11,373.5,Product education: the product you're looking at
+2025-12,welcome,WPO,215,114,18,6,198.0,"Objections, reviews and a cross-sell"
+2025-12,winback,X1,197,75,14,8,512.0,We saved your routine
+2025-12,winback,X2,197,61,6,1,54.0,What changed?
+2025-12,winback,X3,185,59,7,1,27.2,15% to come back
+2026-01,browse,B1,1232,549,82,5,235.9,Still thinking about it?
+2026-01,browse,B2,1228,493,52,3,97.2,How it works on skin like yours
+2026-01,cart,C1,312,176,46,12,372.6,Your cart is saved
+2026-01,cart,C2,302,144,33,8,268.4,Questions before you buy?
+2026-01,cart,C3,292,125,20,3,132.8,Still here for 24 more hours
+2026-01,checkout,K1,273,141,51,10,322.6,Finish your order
+2026-01,checkout,K2,264,126,20,4,173.8,"Shipping and returns, answered"
+2026-01,checkout,K3,263,117,17,4,196.5,Last reminder
+2026-01,post_purchase,P1,358,222,49,0,0.0,How to use it
+2026-01,post_purchase,P2,219,103,17,0,0.0,Your AM and PM routine
+2026-01,post_purchase,P3,359,187,35,0,0.0,How is your skin?
+2026-01,post_purchase,P4,233,91,14,1,26.0,Pairs well with
+2026-01,post_purchase,P5,191,70,11,0,0.0,"Give $10, get $10"
+2026-01,replenish,R1,286,147,42,12,563.0,Running low?
+2026-01,replenish,R2,254,108,23,8,550.0,"Your refill, one tap away"
+2026-01,vip,V1,9,7,3,0,0.0,You're a Dewly VIP
+2026-01,vip,V2,11,7,3,0,0.0,"Early access, before everyone"
+2026-01,welcome,S2,1106,454,46,8,370.8,Problem to solution
+2026-01,welcome,S3,1095,436,54,7,368.1,Positioning: why Dewly over the rest
+2026-01,welcome,S4,1088,422,42,5,306.9,Relationship: the brand story
+2026-01,welcome,S5,1082,432,41,10,408.6,Proof: one review that says it all
+2026-01,welcome,S6,1048,461,62,20,900.9,Offer reminder: code ends tomorrow
+2026-01,welcome,W1,1170,686,113,30,1390.5,Offer: your code
+2026-01,welcome,WBE,870,402,49,7,381.6,Brand education: the myth we hear most
+2026-01,welcome,WNA,826,325,49,11,381.6,A different angle: shop by skin concern
+2026-01,welcome,WOH,41,18,4,1,28.8,Objection handling: what's stopping you?
+2026-01,welcome,WPE,257,127,21,3,77.4,Product education: the product you're looking at
+2026-01,welcome,WPO,216,107,25,7,233.1,"Objections, reviews and a cross-sell"
+2026-01,winback,X1,208,84,16,3,134.0,We saved your routine
+2026-01,winback,X2,194,51,8,2,118.0,What changed?
+2026-01,winback,X3,187,68,14,6,286.45,15% to come back
+2026-02,browse,B1,1249,573,83,7,261.0,Still thinking about it?
+2026-02,browse,B2,1233,505,60,3,85.8,How it works on skin like yours
+2026-02,cart,C1,314,172,44,12,354.0,Your cart is saved
+2026-02,cart,C2,299,142,21,7,255.2,Questions before you buy?
+2026-02,cart,C3,288,123,23,7,367.7,Still here for 24 more hours
+2026-02,checkout,K1,279,150,40,6,232.5,Finish your order
+2026-02,checkout,K2,271,139,20,8,344.0,"Shipping and returns, answered"
+2026-02,checkout,K3,259,114,21,4,118.8,Last reminder
+2026-02,post_purchase,P1,349,210,45,0,0.0,How to use it
+2026-02,post_purchase,P2,227,112,23,0,0.0,Your AM and PM routine
+2026-02,post_purchase,P3,290,138,31,0,0.0,How is your skin?
+2026-02,post_purchase,P4,192,71,7,1,38.0,Pairs well with
+2026-02,post_purchase,P5,184,68,10,0,0.0,"Give $10, get $10"
+2026-02,replenish,R1,283,149,44,12,650.0,Running low?
+2026-02,replenish,R2,236,115,28,11,546.0,"Your refill, one tap away"
+2026-02,vip,V1,13,9,3,0,0.0,You're a Dewly VIP
+2026-02,vip,V2,11,5,2,0,0.0,"Early access, before everyone"
+2026-02,welcome,S2,1152,498,52,16,777.6,Problem to solution
+2026-02,welcome,S3,1128,442,35,5,262.8,Positioning: why Dewly over the rest
+2026-02,welcome,S4,1111,427,34,0,0.0,Relationship: the brand story
+2026-02,welcome,S5,1093,433,50,8,273.6,Proof: one review that says it all
+2026-02,welcome,S6,1052,449,71,22,1176.3,Offer reminder: code ends tomorrow
+2026-02,welcome,W1,1241,744,135,38,2066.4,Offer: your code
+2026-02,welcome,WBE,897,408,58,12,567.9,Brand education: the myth we hear most
+2026-02,welcome,WNA,836,320,33,7,212.4,A different angle: shop by skin concern
+2026-02,welcome,WOH,43,25,8,0,0.0,Objection handling: what's stopping you?
+2026-02,welcome,WPE,308,173,45,15,542.7,Product education: the product you're looking at
+2026-02,welcome,WPO,229,122,24,5,149.4,"Objections, reviews and a cross-sell"
+2026-02,winback,X1,188,65,9,5,274.0,We saved your routine
+2026-02,winback,X2,187,62,4,2,54.0,What changed?
+2026-02,winback,X3,172,64,14,4,212.5,15% to come back
+2026-03,browse,B1,1346,645,79,8,261.2,Still thinking about it?
+2026-03,browse,B2,1334,580,53,4,174.8,How it works on skin like yours
+2026-03,cart,C1,334,189,44,14,417.4,Your cart is saved
+2026-03,cart,C2,324,154,27,2,60.8,Questions before you buy?
+2026-03,cart,C3,320,135,14,4,146.0,Still here for 24 more hours
+2026-03,checkout,K1,352,190,56,22,852.2,Finish your order
+2026-03,checkout,K2,322,152,34,7,262.2,"Shipping and returns, answered"
+2026-03,checkout,K3,316,137,24,7,350.0,Last reminder
+2026-03,post_purchase,P1,409,258,66,0,0.0,How to use it
+2026-03,post_purchase,P2,251,126,19,0,0.0,Your AM and PM routine
+2026-03,post_purchase,P3,415,196,42,0,0.0,How is your skin?
+2026-03,post_purchase,P4,245,94,15,4,183.0,Pairs well with
+2026-03,post_purchase,P5,236,107,8,0,0.0,"Give $10, get $10"
+2026-03,replenish,R1,297,144,46,16,912.0,Running low?
+2026-03,replenish,R2,264,128,23,6,332.0,"Your refill, one tap away"
+2026-03,vip,V1,17,9,5,0,0.0,You're a Dewly VIP
+2026-03,vip,V2,16,10,0,0,0.0,"Early access, before everyone"
+2026-03,welcome,S2,1215,503,48,9,500.4,Problem to solution
+2026-03,welcome,S3,1201,457,48,9,257.4,Positioning: why Dewly over the rest
+2026-03,welcome,S4,1202,482,53,4,235.8,Relationship: the brand story
+2026-03,welcome,S5,1211,453,48,14,675.0,Proof: one review that says it all
+2026-03,welcome,S6,1184,496,78,19,884.3,Offer reminder: code ends tomorrow
+2026-03,welcome,W1,1317,784,158,38,1793.7,Offer: your code
+2026-03,welcome,WBE,942,420,52,7,348.3,Brand education: the myth we hear most
+2026-03,welcome,WNA,888,334,44,4,151.2,A different angle: shop by skin concern
+2026-03,welcome,WOH,43,22,12,1,19.8,Objection handling: what's stopping you?
+2026-03,welcome,WPE,318,159,37,10,335.7,Product education: the product you're looking at
+2026-03,welcome,WPO,245,132,15,7,231.3,"Objections, reviews and a cross-sell"
+2026-03,winback,X1,212,82,16,5,204.0,We saved your routine
+2026-03,winback,X2,191,66,15,6,284.0,What changed?
+2026-03,winback,X3,187,69,14,5,293.25,15% to come back
+2026-04,browse,B1,1396,629,101,9,326.5,Still thinking about it?
+2026-04,browse,B2,1371,560,61,3,89.2,How it works on skin like yours
+2026-04,cart,C1,382,192,61,21,777.8,Your cart is saved
+2026-04,cart,C2,353,179,27,6,250.4,Questions before you buy?
+2026-04,cart,C3,344,142,20,4,175.0,Still here for 24 more hours
+2026-04,checkout,K1,316,171,51,9,519.0,Finish your order
+2026-04,checkout,K2,314,140,31,6,229.1,"Shipping and returns, answered"
+2026-04,checkout,K3,312,144,18,3,160.7,Last reminder
+2026-04,post_purchase,P1,414,253,69,0,0.0,How to use it
+2026-04,post_purchase,P2,250,125,22,0,0.0,Your AM and PM routine
+2026-04,post_purchase,P3,415,182,31,0,0.0,How is your skin?
+2026-04,post_purchase,P4,236,107,11,2,60.0,Pairs well with
+2026-04,post_purchase,P5,214,86,7,0,0.0,"Give $10, get $10"
+2026-04,replenish,R1,306,166,58,20,960.0,Running low?
+2026-04,replenish,R2,275,134,32,7,214.0,"Your refill, one tap away"
+2026-04,vip,V1,22,12,2,0,0.0,You're a Dewly VIP
+2026-04,vip,V2,19,11,3,0,0.0,"Early access, before everyone"
+2026-04,welcome,S2,1228,505,53,11,476.1,Problem to solution
+2026-04,welcome,S3,1204,476,42,12,591.3,Positioning: why Dewly over the rest
+2026-04,welcome,S4,1172,461,31,3,82.8,Relationship: the brand story
+2026-04,welcome,S5,1146,449,53,16,689.4,Proof: one review that says it all
+2026-04,welcome,S6,1104,492,76,20,863.8,Offer reminder: code ends tomorrow
+2026-04,welcome,W1,1320,752,158,41,1916.1,Offer: your code
+2026-04,welcome,WBE,957,418,52,4,222.3,Brand education: the myth we hear most
+2026-04,welcome,WNA,895,371,46,5,215.1,A different angle: shop by skin concern
+2026-04,welcome,WOH,48,28,10,2,68.4,Objection handling: what's stopping you?
+2026-04,welcome,WPE,322,176,26,9,292.5,Product education: the product you're looking at
+2026-04,welcome,WPO,238,131,30,12,423.9,"Objections, reviews and a cross-sell"
+2026-04,winback,X1,197,75,11,3,114.0,We saved your routine
+2026-04,winback,X2,197,66,5,4,231.0,What changed?
+2026-04,winback,X3,197,75,14,4,266.9,15% to come back
+2026-05,browse,B1,1428,649,100,6,186.2,Still thinking about it?
+2026-05,browse,B2,1420,593,68,6,207.3,How it works on skin like yours
+2026-05,cart,C1,387,211,57,15,585.5,Your cart is saved
+2026-05,cart,C2,375,177,21,6,204.0,Questions before you buy?
+2026-05,cart,C3,372,151,21,6,295.3,Still here for 24 more hours
+2026-05,checkout,K1,365,194,63,18,542.0,Finish your order
+2026-05,checkout,K2,348,165,33,5,155.4,"Shipping and returns, answered"
+2026-05,checkout,K3,336,143,21,5,184.0,Last reminder
+2026-05,post_purchase,P1,430,264,70,0,0.0,How to use it
+2026-05,post_purchase,P2,269,134,26,0,0.0,Your AM and PM routine
+2026-05,post_purchase,P3,397,184,25,0,0.0,How is your skin?
+2026-05,post_purchase,P4,273,127,16,1,66.0,Pairs well with
+2026-05,post_purchase,P5,247,110,13,0,0.0,"Give $10, get $10"
+2026-05,replenish,R1,350,174,59,16,857.0,Running low?
+2026-05,replenish,R2,297,128,27,5,309.0,"Your refill, one tap away"
+2026-05,vip,V1,16,14,6,0,0.0,You're a Dewly VIP
+2026-05,vip,V2,19,9,2,0,0.0,"Early access, before everyone"
+2026-05,welcome,S2,1246,526,51,13,507.6,Problem to solution
+2026-05,welcome,S3,1224,476,44,5,188.1,Positioning: why Dewly over the rest
+2026-05,welcome,S4,1221,441,37,6,248.4,Relationship: the brand story
+2026-05,welcome,S5,1200,463,47,8,358.2,Proof: one review that says it all
+2026-05,welcome,S6,1173,509,94,15,701.1,Offer reminder: code ends tomorrow
+2026-05,welcome,W1,1336,757,136,30,1312.2,Offer: your code
+2026-05,welcome,WBE,977,426,58,7,291.6,Brand education: the myth we hear most
+2026-05,welcome,WNA,925,378,49,11,531.9,A different angle: shop by skin concern
+2026-05,welcome,WOH,49,35,10,0,0.0,Objection handling: what's stopping you?
+2026-05,welcome,WPE,314,173,45,11,355.5,Product education: the product you're looking at
+2026-05,welcome,WPO,228,121,28,11,330.3,"Objections, reviews and a cross-sell"
+2026-05,winback,X1,234,98,13,7,347.0,We saved your routine
+2026-05,winback,X2,217,76,7,1,70.0,What changed?
+2026-05,winback,X3,185,65,14,3,198.05,15% to come back
+2026-06,browse,B1,1475,646,87,8,338.0,Still thinking about it?
+2026-06,browse,B2,1462,586,76,3,90.0,How it works on skin like yours
+2026-06,cart,C1,410,214,54,13,419.2,Your cart is saved
+2026-06,cart,C2,394,181,25,6,176.4,Questions before you buy?
+2026-06,cart,C3,369,145,17,4,180.2,Still here for 24 more hours
+2026-06,checkout,K1,352,189,56,13,506.9,Finish your order
+2026-06,checkout,K2,334,166,27,5,193.0,"Shipping and returns, answered"
+2026-06,checkout,K3,331,148,11,4,139.0,Last reminder
+2026-06,post_purchase,P1,408,262,58,0,0.0,How to use it
+2026-06,post_purchase,P2,250,132,15,0,0.0,Your AM and PM routine
+2026-06,post_purchase,P3,417,175,32,0,0.0,How is your skin?
+2026-06,post_purchase,P4,234,85,17,2,140.0,Pairs well with
+2026-06,post_purchase,P5,231,95,7,0,0.0,"Give $10, get $10"
+2026-06,replenish,R1,353,165,38,13,640.0,Running low?
+2026-06,replenish,R2,304,137,23,6,299.0,"Your refill, one tap away"
+2026-06,vip,V1,11,7,0,0,0.0,You're a Dewly VIP
+2026-06,vip,V2,11,7,1,0,0.0,"Early access, before everyone"
+2026-06,welcome,S2,1335,569,58,11,459.9,Problem to solution
+2026-06,welcome,S3,1323,516,54,17,777.6,Positioning: why Dewly over the rest
+2026-06,welcome,S4,1307,489,47,9,334.8,Relationship: the brand story
+2026-06,welcome,S5,1302,487,61,15,624.1,Proof: one review that says it all
+2026-06,welcome,S6,1247,491,71,16,660.5,Offer reminder: code ends tomorrow
+2026-06,welcome,W1,1447,829,185,51,2248.2,Offer: your code
+2026-06,welcome,WBE,1047,474,62,8,405.0,Brand education: the myth we hear most
+2026-06,welcome,WNA,973,386,47,8,520.2,A different angle: shop by skin concern
+2026-06,welcome,WOH,51,29,7,2,113.4,Objection handling: what's stopping you?
+2026-06,welcome,WPE,344,179,22,0,0.0,Product education: the product you're looking at
+2026-06,welcome,WPO,264,149,27,5,182.7,"Objections, reviews and a cross-sell"
+2026-06,winback,X1,235,86,15,8,360.0,We saved your routine
+2026-06,winback,X2,214,74,8,1,60.0,What changed?
+2026-06,winback,X3,212,93,13,3,91.8,15% to come back
+2026-07,browse,B1,1651,733,106,9,340.8,Still thinking about it?
+2026-07,browse,B2,1637,648,66,5,123.0,How it works on skin like yours
+2026-07,cart,C1,424,226,56,18,736.6,Your cart is saved
+2026-07,cart,C2,408,194,32,5,197.4,Questions before you buy?
+2026-07,cart,C3,415,171,23,5,324.1,Still here for 24 more hours
+2026-07,checkout,K1,364,191,63,17,735.5,Finish your order
+2026-07,checkout,K2,350,164,39,9,325.8,"Shipping and returns, answered"
+2026-07,checkout,K3,335,177,33,5,202.8,Last reminder
+2026-07,post_purchase,P1,428,269,74,0,0.0,How to use it
+2026-07,post_purchase,P2,267,152,25,0,0.0,Your AM and PM routine
+2026-07,post_purchase,P3,405,205,33,0,0.0,How is your skin?
+2026-07,post_purchase,P4,254,108,10,0,0.0,Pairs well with
+2026-07,post_purchase,P5,252,85,9,0,0.0,"Give $10, get $10"
+2026-07,replenish,R1,344,188,55,22,1021.0,Running low?
+2026-07,replenish,R2,315,139,17,5,316.0,"Your refill, one tap away"
+2026-07,vip,V1,13,8,2,0,0.0,You're a Dewly VIP
+2026-07,vip,V2,15,8,2,0,0.0,"Early access, before everyone"
+2026-07,welcome,S2,1334,543,62,10,462.6,Problem to solution
+2026-07,welcome,S3,1317,513,55,11,575.1,Positioning: why Dewly over the rest
+2026-07,welcome,S4,1281,484,45,7,275.4,Relationship: the brand story
+2026-07,welcome,S5,1257,484,61,15,648.0,Proof: one review that says it all
+2026-07,welcome,S6,1228,532,102,23,956.1,Offer reminder: code ends tomorrow
+2026-07,welcome,W1,1425,826,159,42,1847.7,Offer: your code
+2026-07,welcome,WBE,1044,506,70,6,237.6,Brand education: the myth we hear most
+2026-07,welcome,WNA,970,378,33,1,19.8,A different angle: shop by skin concern
+2026-07,welcome,WOH,62,25,11,1,71.1,Objection handling: what's stopping you?
+2026-07,welcome,WPE,335,187,43,13,358.2,Product education: the product you're looking at
+2026-07,welcome,WPO,252,123,20,7,212.4,"Objections, reviews and a cross-sell"
+2026-07,winback,X1,272,103,13,4,168.0,We saved your routine
+2026-07,winback,X2,257,87,14,5,146.0,What changed?
+2026-07,winback,X3,233,92,19,6,341.7,15% to come back
+2026-08,browse,B1,1673,759,105,12,465.4,Still thinking about it?
+2026-08,browse,B2,1666,669,57,2,75.8,How it works on skin like yours
+2026-08,cart,C1,423,220,48,13,448.9,Your cart is saved
+2026-08,cart,C2,405,185,26,5,192.4,Questions before you buy?
+2026-08,cart,C3,396,170,30,7,246.8,Still here for 24 more hours
+2026-08,checkout,K1,408,226,78,20,899.2,Finish your order
+2026-08,checkout,K2,386,193,35,9,496.4,"Shipping and returns, answered"
+2026-08,checkout,K3,377,179,35,9,368.1,Last reminder
+2026-08,post_purchase,P1,494,300,58,0,0.0,How to use it
+2026-08,post_purchase,P2,296,163,26,0,0.0,Your AM and PM routine
+2026-08,post_purchase,P3,454,219,45,0,0.0,How is your skin?
+2026-08,post_purchase,P4,269,127,15,2,116.0,Pairs well with
+2026-08,post_purchase,P5,237,104,15,0,0.0,"Give $10, get $10"
+2026-08,replenish,R1,348,176,44,16,713.0,Running low?
+2026-08,replenish,R2,322,142,29,9,447.0,"Your refill, one tap away"
+2026-08,vip,V1,24,17,5,0,0.0,You're a Dewly VIP
+2026-08,vip,V2,15,6,1,0,0.0,"Early access, before everyone"
+2026-08,welcome,S2,1459,624,71,16,873.9,Problem to solution
+2026-08,welcome,S3,1430,580,67,10,384.3,Positioning: why Dewly over the rest
+2026-08,welcome,S4,1420,557,47,7,236.7,Relationship: the brand story
+2026-08,welcome,S5,1402,547,68,9,358.2,Proof: one review that says it all
+2026-08,welcome,S6,1343,593,84,25,1154.6,Offer reminder: code ends tomorrow
+2026-08,welcome,W1,1576,909,186,51,2482.2,Offer: your code
+2026-08,welcome,WBE,1135,528,71,8,259.2,Brand education: the myth we hear most
+2026-08,welcome,WNA,1070,435,52,6,301.5,A different angle: shop by skin concern
+2026-08,welcome,WOH,64,31,7,1,105.3,Objection handling: what's stopping you?
+2026-08,welcome,WPE,373,211,45,14,484.2,Product education: the product you're looking at
+2026-08,welcome,WPO,287,165,33,11,401.4,"Objections, reviews and a cross-sell"
+2026-08,winback,X1,248,90,15,6,387.0,We saved your routine
+2026-08,winback,X2,248,80,12,3,354.0,What changed?
+2026-08,winback,X3,232,80,12,4,209.95,15% to come back
+2026-09,browse,B1,1762,779,102,11,367.6,Still thinking about it?
+2026-09,browse,B2,1738,717,69,4,183.0,How it works on skin like yours
+2026-09,cart,C1,414,220,51,16,615.8,Your cart is saved
+2026-09,cart,C2,395,195,37,2,60.0,Questions before you buy?
+2026-09,cart,C3,391,168,26,6,180.6,Still here for 24 more hours
+2026-09,checkout,K1,376,210,53,14,594.9,Finish your order
+2026-09,checkout,K2,367,185,32,8,324.1,"Shipping and returns, answered"
+2026-09,checkout,K3,357,156,19,3,174.7,Last reminder
+2026-09,post_purchase,P1,449,275,65,0,0.0,How to use it
+2026-09,post_purchase,P2,273,130,22,0,0.0,Your AM and PM routine
+2026-09,post_purchase,P3,477,232,45,0,0.0,How is your skin?
+2026-09,post_purchase,P4,298,135,11,0,0.0,Pairs well with
+2026-09,post_purchase,P5,289,113,13,0,0.0,"Give $10, get $10"
+2026-09,replenish,R1,375,196,58,23,1228.0,Running low?
+2026-09,replenish,R2,313,136,28,10,518.0,"Your refill, one tap away"
+2026-09,vip,V1,19,13,2,0,0.0,You're a Dewly VIP
+2026-09,vip,V2,27,16,1,0,0.0,"Early access, before everyone"
+2026-09,welcome,S2,1402,592,64,8,366.3,Problem to solution
+2026-09,welcome,S3,1382,553,65,10,624.6,Positioning: why Dewly over the rest
+2026-09,welcome,S4,1351,521,53,5,240.3,Relationship: the brand story
+2026-09,welcome,S5,1323,518,48,7,346.5,Proof: one review that says it all
+2026-09,welcome,S6,1272,533,78,20,947.8,Offer reminder: code ends tomorrow
+2026-09,welcome,W1,1505,873,154,40,1803.6,Offer: your code
+2026-09,welcome,WBE,1110,530,70,12,485.1,Brand education: the myth we hear most
+2026-09,welcome,WNA,1034,415,48,6,232.2,A different angle: shop by skin concern
+2026-09,welcome,WOH,51,21,9,1,59.4,Objection handling: what's stopping you?
+2026-09,welcome,WPE,344,192,42,9,340.2,Product education: the product you're looking at
+2026-09,welcome,WPO,254,138,25,7,264.6,"Objections, reviews and a cross-sell"
+2026-09,winback,X1,241,86,18,8,385.0,We saved your routine
+2026-09,winback,X2,234,91,8,4,237.0,What changed?
+2026-09,winback,X3,229,97,22,10,481.1,15% to come back
+2026-10,browse,B1,1853,879,116,8,253.6,Still thinking about it?
+2026-10,browse,B2,1829,757,78,7,234.6,How it works on skin like yours
+2026-10,cart,C1,499,275,67,17,499.2,Your cart is saved
+2026-10,cart,C2,476,202,29,10,356.4,Questions before you buy?
+2026-10,cart,C3,460,184,20,6,241.4,Still here for 24 more hours
+2026-10,checkout,K1,444,253,73,22,956.8,Finish your order
+2026-10,checkout,K2,413,200,34,11,381.4,"Shipping and returns, answered"
+2026-10,checkout,K3,397,187,31,7,346.8,Last reminder
+2026-10,post_purchase,P1,502,304,67,0,0.0,How to use it
+2026-10,post_purchase,P2,309,157,25,0,0.0,Your AM and PM routine
+2026-10,post_purchase,P3,484,238,51,0,0.0,How is your skin?
+2026-10,post_purchase,P4,280,120,21,1,70.0,Pairs well with
+2026-10,post_purchase,P5,255,90,9,0,0.0,"Give $10, get $10"
+2026-10,replenish,R1,405,216,62,27,1514.0,Running low?
+2026-10,replenish,R2,358,149,31,4,327.0,"Your refill, one tap away"
+2026-10,vip,V1,28,18,9,0,0.0,You're a Dewly VIP
+2026-10,vip,V2,25,18,3,0,0.0,"Early access, before everyone"
+2026-10,welcome,S2,1556,652,77,15,713.7,Problem to solution
+2026-10,welcome,S3,1527,611,63,5,187.2,Positioning: why Dewly over the rest
+2026-10,welcome,S4,1522,577,59,11,500.4,Relationship: the brand story
+2026-10,welcome,S5,1497,555,73,9,316.8,Proof: one review that says it all
+2026-10,welcome,S6,1445,634,100,20,1176.1,Offer reminder: code ends tomorrow
+2026-10,welcome,W1,1697,982,196,49,2382.3,Offer: your code
+2026-10,welcome,WBE,1240,571,70,9,403.2,Brand education: the myth we hear most
+2026-10,welcome,WNA,1162,487,71,7,265.5,A different angle: shop by skin concern
+2026-10,welcome,WOH,56,24,9,1,19.8,Objection handling: what's stopping you?
+2026-10,welcome,WPE,397,217,45,13,414.9,Product education: the product you're looking at
+2026-10,welcome,WPO,304,156,24,7,214.2,"Objections, reviews and a cross-sell"
+2026-10,winback,X1,261,96,19,12,833.0,We saved your routine
+2026-10,winback,X2,225,81,9,1,70.0,What changed?
+2026-10,winback,X3,225,83,16,7,244.8,15% to come back

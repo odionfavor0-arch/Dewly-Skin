@@ -31,6 +31,6 @@ After the first order, the risk changes. Skincare takes two to four weeks to sho
 
 ## What the data says to do next
 
-1. **Retention is the gap.** 73% of customers have gone more than 90 days without an order. Replenishment email 1 earns $2.92 per send, about double the best welcome email ($1.44), yet only customers who still have a reason to reorder receive it. The next round of work should go into replenishment and win-back.
-2. **The product path is where welcome works.** 10.3% of people on the product path ordered within the flow, against 4.6% on the brand path. The brand-path myth and proof emails earn about $0.20 per send. Test asking for the skin concern in email 1, so more people get a product to look at sooner.
+1. **Retention is the gap.** 74% of customers have gone more than 90 days without an order. Replenishment email 1 earns $2.77 per send, about double the best welcome email ($1.38), yet only customers who still have a reason to reorder receive it. The next round of work should go into replenishment and win-back.
+2. **Browsing an hour after the offer is the strongest signal in welcome.** 12.5% of browsers ordered within 10 days, against 8.0% of everyone else. The browsing branch should be the first thing tested and improved.
 3. **Cart recovery works on the first email.** Email 1 earns most of the flow's orders. Test 4 hours against 60 minutes before adding more cart emails.
