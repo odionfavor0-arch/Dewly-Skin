@@ -118,8 +118,8 @@ def main():
     w_ids = set(perf[perf.flow == "welcome"].email_id.unique())
     check("welcome uses the behavior emails (W1, WPE, WPO, WBE, WOH, WNA, S2-S6)",
           w_ids == {"W1", "WPE", "WPO", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6"})
-    check("every profile past email 1 took exactly one branch",
-          set(prof.welcome_path.fillna("").unique()) <= {"", "product", "brand"})
+    check("every profile past email 1 took exactly one path (A browse, B cart, C no action)",
+          set(prof.welcome_path.fillna("").unique()) <= {"", "product", "brand", "cart"})
     wsend = pd.read_csv(DATA / "flow_email_performance.csv")
     first_order = orders[orders.status != "cancelled"].groupby("customer_id").ordered_at.min()
     snd = pd.read_csv(DATA / "welcome_sends.csv", parse_dates=["sent_at"])
@@ -129,6 +129,10 @@ def main():
     ts = snd.sent_at.dt.tz_convert(None) if snd.sent_at.dt.tz is not None else snd.sent_at
     loc = pd.Series([t.tz_convert(z).hour for t, z in zip(snd.sent_at, snd.customer_id.map(p.timezone))])
     check("no welcome email after W1 sends in quiet hours (9pm to 8am local)", ((loc[snd.email_id.ne("W1").values] >= 8) & (loc[snd.email_id.ne("W1").values] < 21)).all())
+    perf_recovery = pd.read_csv(DATA / "recovery_sends.csv", parse_dates=["sent_at"])
+    okk = orders[orders.status != "cancelled"][["customer_id", "ordered_at"]].sort_values("ordered_at")
+    rr = pd.merge_asof(perf_recovery[~perf_recovery.ordered].sort_values("sent_at"), okk, left_on="sent_at", right_on="ordered_at", by="customer_id")
+    check("no recovery email goes out in the 4 days after the person ordered", not ((rr.sent_at - rr.ordered_at) < pd.Timedelta(days=4)).any())
     unsub = prof.dropna(subset=["unsubscribed_at"])
     check("unsubscribed profiles have email_consent = False", (~unsub.email_consent).all())
 

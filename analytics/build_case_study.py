@@ -60,7 +60,7 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <h2>What I built</h2>
 <table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody>{rows}</tbody></table>
 <ul>
-<li><b>Behavior, not a calendar.</b> The offer goes out at once. An hour later, browsers get education about the product they are looking at; everyone else gets brand education the same day. Carts hand off to recovery. Only people taking no action get the rest of the series: problem to solution, positioning, brand story, proof, offer reminder, all inside 10 days.</li>
+<li><b>One offer, then three paths.</b> Everyone gets the offer at once. After an hour, browsers (Path A) get education about the product they viewed, then objections and reviews; cart adders (Path B) are handed to the cart flow; people who did nothing (Path C) get brand education the same day. Anyone still without an order gets the nurture series inside 10 days. An order at any point exits to post-purchase, which works toward the second order.</li>
 <li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block layout and one number to watch.</li>
 
 <li><b>Higher intent wins.</b> Checkout recovery outranks cart, cart outranks welcome, and welcome outranks browse. Browse recovery is skipped if any email went out in the last 16 hours.</li>
@@ -75,7 +75,7 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 </div><div>
 <ul>
 <li>Welcome email 1 reaches everyone and earns {usd(w1['revenue'])}, {pct(w1['orders']/w1['sent'],2)} orders per send.</li>
-<li>Welcome reacts to behavior. {pct(WM['product']/WM['after_w1'],0)} of subscribers were browsing an hour after the offer; {pct(WM['product_bought']/WM['product'])} of them ordered within 10 days, against {pct(WM['brand_bought']/WM['brand'])} of those who were not. {fmt(WM['product_to_cart'])} browsers added to cart and were handed to cart recovery.</li>
+<li>Welcome sends everyone the offer, then splits by what they did in the first hour. Among pop-up subscribers, {pct(WM['pathA_bought']/WM['pathA'])} of browsers (Path A), {pct(WM['pathB_bought']/WM['pathB'])} of cart adders (Path B) and {pct(WM['pathC_bought']/WM['pathC'])} of those who did nothing (Path C) ordered within 10 days. {fmt(WM['second_order'])} of the {fmt(WM['outcomes']['bought'])} welcome buyers have ordered a second time.</li>
 <li>{fmt(sum(S['quiz_answers'].values()))} subscribers have a saved skin concern, from the quiz or a one-tap answer in welcome.</li>
 <li>Replenishment email 1 earns ${r1['revenue']/r1['sent']:.2f} per send, the highest of any email.</li>
 <li>{pct(lapsed,0)} of customers have gone more than 90 days without an order.</li>

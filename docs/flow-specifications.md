@@ -6,43 +6,45 @@ Priority when flows compete: checkout recovery > cart recovery > welcome > brows
 
 ## Welcome
 
-**Job:** Deliver the offer at once, then react to what each subscriber does until they order.
+**Job:** Turn a pop-up subscriber into a first order, then hand them to post-purchase for the second.
 
-**Trigger:** Joins the list from any of five sources: website pop-up, skin quiz, Meta or TikTok lead ad, giveaway, or the live skin class (webinar). The source is saved on the profile as signup_source.
+**Trigger:** Joins the email list through the website pop-up.
 
-**Who enters:** Trigger filters: has never placed an order (people who opt in at checkout go straight to post-purchase), and did not come from a CRM import (old lists go through a re-permission flow first).
+**Who enters:** Has given marketing consent and has never placed an order.
 
-**Flow filter:** Checked before every email: placed order zero times since starting this flow, and still subscribed.
+**Flow logic**
 
-**Structure:** W1 offer straight away → wait 1 hour → split: browsing the site right now? Yes → WPE product education 1 hour after browsing → wait until 10am next day → split: added to cart? Yes → cart recovery takes over / No → WPO objections, reviews and a cross-sell. No → WBE brand education (myth) the same day → wait until 10am next day → split: clicked WBE? Yes → WOH objection handling (tap to answer) / No → WNA a new angle. Everyone still without an order → the series: S2 problem to solution (day 2), S3 positioning (day 4), S4 relationship (day 5), S5 proof (day 7), S6 offer reminder (day 9). Code expires end of day 10 → split by engagement: 3+ site visits = hidden buyers; clicked or visited = campaigns; nothing = low frequency. At any step: an order exits to post-purchase; a cart, checkout or later browse hands off to that recovery flow and welcome pauses.
+| Component | How this flow handles it |
+|---|---|
+| Trigger | Joins the email list through the website pop-up. |
+| Entry filters | Has given marketing consent, and has never placed an order. This flow is for new subscribers only; anyone who opts in at checkout goes straight to post-purchase. |
+| Flow filters | Checked before every email: has not ordered since entering, and is still subscribed. |
+| Frequency | Two emails on day 0 (the offer and one behavior-based follow-up), then no more than one a day. No more than four marketing emails a week, campaigns included. No campaigns during the 10 days. |
+| Timing | Offer straight away. Behavioral decision after 1 hour. Browsers get product education 1 hour after their last product view; people taking no action get brand education 5 hours after joining. Later emails go at 10am in the subscriber's timezone, never between 9pm and 8am. The code expires at the end of day 10. |
+| Priority | Checkout recovery, then cart recovery, then browse recovery, then welcome. When a higher flow starts, welcome waits until it ends, so nobody gets two competing emails. |
+| Exit conditions | Places an order: leaves at once for post-purchase, whose goal is the second order. Unsubscribes: leaves. Day 10 without an order: split by engagement into hidden buyers, campaigns, or low frequency. |
+
+**Structure:** W1 offer straight away → wait 1 hour → behavioral decision. Path A, browses (viewed a product, no cart): WPE product education 1 hour after browsing → 10am next day → added to cart? yes = move to the cart flow / no = WPO objections, reviews and a cross-sell. Path B, adds to cart (or starts checkout): the abandoned cart or checkout flow takes over (reminder at 1 hour, reassurance and objections on day 1, last reminder on day 3) and welcome waits. Path C, no further action: WBE brand education the same day → 10am next day → clicked? yes = WOH objection handling / no = WNA a new angle. Anyone still without an order → nurture series: S2 problem to solution (day 2), S3 positioning (day 4), S4 relationship (day 5), S5 proof (day 7), S6 offer reminder (day 9). Day 10: code expires → split by engagement. An order at any step exits to post-purchase, which works toward the second order.
 
 **Exits and hand-offs**
-- Orders, at any step: leaves at once and enters post-purchase.
-- Adds to cart or starts checkout, at any step: cart or checkout recovery takes over. Welcome pauses until that flow ends.
-- Browses again after the first day: browse recovery takes over. Welcome pauses until it ends.
-- Unsubscribes: leaves at once.
+- Places an order: post-purchase.
 
 **Rules**
-- Email 1 goes straight away. The second touch comes the same day: one hour after browsing, or five hours after joining.
-- After the first day, no more than one welcome email a day, and no more than four marketing emails a week, campaigns included.
-- No campaigns during the 10 days, so the welcome story is not interrupted.
-- Quiet hours: nothing sends between 9pm and 8am local time. A late email moves to 9am.
-- Priority when flows compete: checkout recovery, then cart recovery, then browse recovery, then welcome.
-- Every email is sent inside 10 days. The code expires at the end of day 10.
+
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Straight away | all | The offer | Give them the offer they signed up for, so they can keep shopping now. | Your 10% off is here, {first_name\|there} | 26,525 | 11.56% | 3.00% | $36,584 |
-| 2 | 1 hour after browsing | product | Product education | Teach the product they are looking at right now: what it does, who it is for, how to use it. | What the {last_viewed_product} actually does | 6,286 | 10.98% | 2.91% | $6,044 |
-| 3 | Next day, 10am | product | Objections, reviews and a cross-sell | Answer the doubts about that product, show people who used it, and suggest what goes with it. | Will the {last_viewed_product} work on your skin? | 4,740 | 9.49% | 2.85% | $4,624 |
-| 4 | Same day, 5 hours in | brand | Brand education: a myth | Introduce the brand by correcting a myth, so Dewly becomes the one that tells the truth. | The skincare myth we hear every week | 19,232 | 5.99% | 0.82% | $7,526 |
-| 5 | Next day, 10am | brand | Objection handling: what's stopping you? | Ask what is holding them back, and answer it. Their tap tells us how engaged they are and why. | Can we ask what's stopping you? | 947 | 15.84% | 2.75% | $1,206 |
-| 6 | Next day, 10am | brand | A new angle: shop by concern | Try a different way in for people who ignored the brand email. | Start with what bothers your skin | 18,001 | 4.93% | 0.68% | $5,372 |
-| 7 | Day 2 | series | Problem to solution | Name the pain point at the very top, then show the product as the answer. | Skin tight by noon, shiny by 3? | 24,532 | 4.41% | 0.80% | $8,855 |
-| 8 | Day 4 | series | Positioning | Back the product fully and compare it honestly with the alternatives. | Why 3 steps beats 10 | 24,137 | 4.06% | 0.69% | $8,179 |
-| 9 | Day 5 | series | Relationship: the brand story | Tell why Dewly exists, tied to the same pain point, not copied from the About page. | I made Dewly because my own skin gave up | 23,814 | 3.57% | 0.45% | $4,829 |
-| 10 | Day 7 | series | Proof: one strong review | Let one detailed review do the selling, with the product details underneath. | "I stopped wearing foundation" | 23,464 | 4.37% | 0.96% | $10,236 |
-| 11 | Day 9 | series | Offer reminder | Remind them the code ends tomorrow. Same style as email 1. | Your 10% ends tomorrow | 22,601 | 6.52% | 1.67% | $17,777 |
+| 1 | Straight away | all | The offer | Give them the offer they signed up for, so they can keep shopping now. | Your 10% off is here, {first_name\|there} | 26,525 | 11.87% | 3.00% | $36,026 |
+| 2 | 1 hour after browsing | A | Product education | Teach the product they are looking at right now: what it does, who it is for, how to use it. | What the {last_viewed_product} actually does | 5,063 | 10.72% | 2.96% | $4,967 |
+| 3 | Next day, 10am | A | Objections, reviews and a cross-sell | Answer the doubts about that product, show people who used it, and suggest what goes with it. | Will the {last_viewed_product} work on your skin? | 4,647 | 9.66% | 2.39% | $3,704 |
+| 4 | Same day, 5 hours in | brand | Brand education: a myth | Introduce the brand by correcting a myth, so Dewly becomes the one that tells the truth. | The skincare myth we hear every week | 19,275 | 5.77% | 0.84% | $7,647 |
+| 5 | Next day, 10am | brand | Objection handling: what's stopping you? | Ask what is holding them back, and answer it. Their tap tells us how engaged they are and why. | Can we ask what's stopping you? | 905 | 16.02% | 2.76% | $1,007 |
+| 6 | Next day, 10am | brand | A new angle: shop by concern | Try a different way in for people who ignored the brand email. | Start with what bothers your skin | 18,082 | 4.58% | 0.55% | $4,520 |
+| 7 | Day 2 | series | Problem to solution | Name the pain point at the very top, then show the product as the answer. | Skin tight by noon, shiny by 3? | 24,607 | 4.38% | 0.71% | $7,859 |
+| 8 | Day 4 | series | Positioning | Back the product fully and compare it honestly with the alternatives. | Why 3 steps beats 10 | 24,228 | 3.89% | 0.59% | $6,445 |
+| 9 | Day 5 | series | Relationship: the brand story | Tell why Dewly exists, tied to the same pain point, not copied from the About page. | I made Dewly because my own skin gave up | 23,930 | 3.35% | 0.49% | $5,020 |
+| 10 | Day 7 | series | Proof: one strong review | Let one detailed review do the selling, with the product details underneath. | "I stopped wearing foundation" | 23,552 | 4.38% | 0.89% | $9,870 |
+| 11 | Day 9 | series | Offer reminder | Remind them the code ends tomorrow. Same style as email 1. | Your 10% ends tomorrow | 22,715 | 6.30% | 1.68% | $17,631 |
 
 **Email blueprints**
 
@@ -183,8 +185,8 @@ Ends: Day 10, code expires, engagement split.
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | all | Still thinking about it? | Remind them of the exact product while they still remember it. | Still thinking about the {product_name}? | 23,797 | 6.41% | 0.63% | $5,412 |
-| 2 | Day 2 | all | How it works on skin like yours | Answer the question that stopped them: is it right for my skin? | Is the {product_name} right for your skin? | 23,476 | 4.32% | 0.38% | $3,116 |
+| 1 | 60 min | all | Still thinking about it? | Remind them of the exact product while they still remember it. | Still thinking about the {product_name}? | 23,742 | 6.30% | 0.72% | $5,800 |
+| 2 | Day 2 | all | How it works on skin like yours | Answer the question that stopped them: is it right for my skin? | Is the {product_name} right for your skin? | 23,416 | 4.23% | 0.33% | $2,746 |
 
 **Email blueprints**
 
@@ -230,9 +232,9 @@ Ends: Day 2, flow ends. No third email. Low intent does not earn more pressure.
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | all | Your cart is saved | Get them back to the cart while the decision is fresh. | You left something in your cart | 6,620 | 13.81% | 4.50% | $11,226 |
-| 2 | Day 1 | all | Questions before you buy? | Remove the doubt that is stopping the order. | A few answers before you decide | 6,297 | 7.56% | 1.87% | $4,456 |
-| 3 | Day 3 | all | Still here | A last, polite nudge before the flow lets go. | Your cart is still here | 6,130 | 5.42% | 1.32% | $3,395 |
+| 1 | 60 min | all | Your cart is saved | Get them back to the cart while the decision is fresh. | You left something in your cart | 6,691 | 14.39% | 5.01% | $12,919 |
+| 2 | Day 1 | all | Questions before you buy? | Remove the doubt that is stopping the order. | A few answers before you decide | 6,337 | 8.08% | 2.13% | $5,325 |
+| 3 | Day 3 | all | Still here | A last, polite nudge before the flow lets go. | Your cart is still here | 6,189 | 5.78% | 1.47% | $3,768 |
 
 **Email blueprints**
 
@@ -286,9 +288,9 @@ Ends: Day 3, flow ends. Cart stays saved for 30 days.
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | 60 min | all | Finish your order | Get them back into checkout with one tap. | Your order is almost done | 5,938 | 17.56% | 5.41% | $12,839 |
-| 2 | Day 1 | all | Shipping and returns, answered | Answer the questions people stop on. | Shipping, returns and everything in between | 5,594 | 9.06% | 2.34% | $5,058 |
-| 3 | Day 2 | all | Last reminder | One final reminder before the checkout expires. | Last reminder about your order | 5,435 | 7.54% | 1.73% | $3,875 |
+| 1 | 60 min | all | Finish your order | Get them back into checkout with one tap. | Your order is almost done | 5,848 | 17.82% | 5.37% | $12,235 |
+| 2 | Day 1 | all | Shipping and returns, answered | Answer the questions people stop on. | Shipping, returns and everything in between | 5,508 | 9.33% | 2.51% | $5,708 |
+| 3 | Day 2 | all | Last reminder | One final reminder before the checkout expires. | Last reminder about your order | 5,349 | 7.27% | 1.61% | $3,119 |
 
 **Email blueprints**
 
@@ -339,11 +341,11 @@ Ends: Day 2, flow ends. Checkout link stays live for 7 days.
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 1 | all | How to use it | Help them use the product correctly from day one. | How to get the most from your {product_name} | 7,400 | 14.84% | 0.00% | $0 |
-| 2 | Day 4 | all | Your AM and PM routine | Place their product inside a full routine. | Where your {product_name} fits in your routine | 4,790 | 8.35% | 0.00% | $0 |
-| 3 | Day 14 | all | How is your skin? | Collect a review while the result is fresh. | Two weeks in. How's your skin? | 7,089 | 9.42% | 0.00% | $0 |
-| 4 | Day 21 | all | Pairs well with | Suggest the one product that completes their routine. | The step that goes with your {product_name} | 4,503 | 5.69% | 0.49% | $1,121 |
-| 5 | Day 30 | all | Give $10, get $10 | Turn a happy customer into a referral. | Give a friend $10 off Dewly | 4,199 | 3.81% | 0.00% | $0 |
+| 1 | Day 1 | all | How to use it | Help them use the product correctly from day one. | How to get the most from your {product_name} | 7,492 | 14.60% | 0.00% | $0 |
+| 2 | Day 4 | all | Your AM and PM routine | Place their product inside a full routine. | Where your {product_name} fits in your routine | 4,800 | 7.79% | 0.00% | $0 |
+| 3 | Day 14 | all | How is your skin? | Collect a review while the result is fresh. | Two weeks in. How's your skin? | 7,138 | 10.24% | 0.00% | $0 |
+| 4 | Day 21 | all | Pairs well with | Suggest the one product that completes their routine. | The step that goes with your {product_name} | 4,477 | 5.81% | 0.76% | $1,839 |
+| 5 | Day 30 | all | Give $10, get $10 | Turn a happy customer into a referral. | Give a friend $10 off Dewly | 4,191 | 4.15% | 0.00% | $0 |
 
 **Email blueprints**
 
@@ -412,8 +414,8 @@ Ends: Day 30, hands off to replenishment. Replenishment is already counting down
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Supply − 7 days | all | Running low? | Get the reorder before they run out. | Running low on {product_name}? | 5,607 | 15.71% | 5.30% | $15,527 |
-| 2 | Supply + 5 days | all | Your refill, one tap away | Catch the people who ran out and did not reorder. | Your {product_name} refill is ready | 4,842 | 9.56% | 2.66% | $7,036 |
+| 1 | Supply − 7 days | all | Running low? | Get the reorder before they run out. | Running low on {product_name}? | 5,575 | 16.75% | 5.38% | $15,444 |
+| 2 | Supply + 5 days | all | Your refill, one tap away | Catch the people who ran out and did not reorder. | Your {product_name} refill is ready | 4,763 | 10.64% | 3.00% | $7,959 |
 
 **Email blueprints**
 
@@ -456,9 +458,9 @@ Ends: Run-out + 5 days, flow ends. Win-back starts at day 90 if they still have 
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 90 | all | We saved your routine | Remind them what worked for them. | Your Dewly routine is saved | 3,698 | 6.54% | 2.76% | $5,556 |
-| 2 | Day 97 | all | What changed? | Learn why they stopped, and keep the relationship. | Can we ask you something? | 3,468 | 3.81% | 1.18% | $2,092 |
-| 3 | Day 111 | all | 15% to come back | Use the one offer in the flow on the people still undecided. | 15% off your next order, just for you | 3,219 | 7.61% | 2.52% | $3,962 |
+| 1 | Day 90 | all | We saved your routine | Remind them what worked for them. | Your Dewly routine is saved | 3,594 | 6.51% | 2.59% | $4,723 |
+| 2 | Day 97 | all | What changed? | Learn why they stopped, and keep the relationship. | Can we ask you something? | 3,391 | 4.04% | 1.15% | $2,078 |
+| 3 | Day 111 | all | 15% to come back | Use the one offer in the flow on the people still undecided. | 15% off your next order, just for you | 3,142 | 7.13% | 2.04% | $2,994 |
 
 **Email blueprints**
 
@@ -509,8 +511,8 @@ Ends: Day 111, flow ends. Silent customers move to a low-frequency segment.
 
 | # | When | Path | Email | Goal | Subject | Sent | Click | Orders per send | Revenue |
 |---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Day 1 | all | You're a Dewly VIP | Make them feel noticed. | You're officially a Dewly VIP | 247 | 19.43% | 0.00% | $0 |
-| 2 | Day 8 | all | Early access | Deliver the first benefit and ask for a referral. | You get it first: our new launch | 241 | 10.79% | 0.00% | $0 |
+| 1 | Day 1 | all | You're a Dewly VIP | Make them feel noticed. | You're officially a Dewly VIP | 255 | 19.22% | 0.00% | $0 |
+| 2 | Day 8 | all | Early access | Deliver the first benefit and ask for a referral. | You get it first: our new launch | 248 | 11.29% | 0.00% | $0 |
 
 **Email blueprints**
 

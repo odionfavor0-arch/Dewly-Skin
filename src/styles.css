@@ -157,3 +157,12 @@ footer { font-size: 14px; color: var(--mut); }
 @media (max-width: 600px) { .wf-svgwrap { overflow-x: auto; margin: 0 -12px; padding: 0 12px; } .wf-svg { min-width: 540px; } .wf-swipe { display: block; } }
 .wfn .t.sm { font-size: 11px; }
 .wfn-head rect { fill: var(--ink); stroke: var(--ink); } .wfn-head .t { fill: var(--bg); font-size: 12px; }
+table.logic th[scope=row] { width: 11em; color: var(--ink); font-size: 15px; vertical-align: top; }
+table.logic td { font-size: 15px; }
+.wfn-decide rect { fill: var(--ink); stroke: var(--ink); } .wfn-decide .t { fill: var(--bg); font-size: 13px; }
+.wfn-pathA rect { fill: var(--tealbg); stroke: var(--teal); stroke-width: 2; } .wfn-pathA .t { fill: var(--teal); font-size: 13.5px; }
+.wfn-pathB rect { fill: var(--coralbg); stroke: var(--coral); stroke-width: 2; } .wfn-pathB .t { fill: var(--coral); font-size: 13.5px; }
+.wfn-pathC rect { fill: var(--blush); stroke: var(--plum); stroke-width: 2; } .wfn-pathC .t { fill: var(--plum); font-size: 13.5px; }
+.wfn-cart rect { fill: var(--card); stroke: var(--coral); stroke-dasharray: 5 3; } .wfn-cart { cursor: pointer; }
+.wfn-cart:hover rect, .wfn-cart.on rect { fill: var(--coralbg); stroke-width: 2.4; }
+@media (max-width: 600px) { table.logic th[scope=row] { width: 7.5em; font-size: 14px; } table.logic td { font-size: 14px; } }

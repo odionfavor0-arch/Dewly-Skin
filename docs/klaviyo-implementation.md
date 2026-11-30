@@ -22,7 +22,7 @@ This is a build specification. No live Klaviyo account is connected.
 
 | Flow | Trigger | Trigger filter | Flow filter (checked before every email) | Smart Sending |
 |---|---|---|---|---|
-| Welcome | Added to list (any of the 5 sign-up forms) | Placed Order zero times over all time; `signup_source` is not `crm_import` | Placed Order zero times since starting this flow; can receive email marketing | Off for email 1, on for the rest |
+| Welcome | Added to list via the pop-up form | Placed Order zero times over all time; `signup_source` is not `crm_import` | Placed Order zero times since starting this flow; can receive email marketing | Off for email 1, on for the rest |
 | Browse recovery | Viewed Product | — | Added to Cart zero times since starting; Placed Order zero times since starting | On, 16 hours |
 | Cart recovery | Added to Cart | — | Started Checkout zero times since starting; Placed Order zero times since starting | On |
 | Checkout recovery | Started Checkout | — | Placed Order zero times since starting | Off |
@@ -35,23 +35,20 @@ All waits for emails 2 onward in welcome, post-purchase and replenishment use "W
 
 ## Welcome flow build, step by step
 
-1. Trigger: Added to List. Trigger filters as above.
-2. W1, no delay. Dynamic block: if `skin_concern` is set (quiz), show discovery for that concern; otherwise "shop by concern" tiles and bestsellers.
-3. Time delay: 1 hour.
-4. Conditional split: Viewed Product at least once in the last 1 hour.
-   - Yes → time delay until 1 hour after the last Viewed Product → WPE (dynamic block from the last Viewed Product event) → delay until 10:00 next day (recipient's timezone) → conditional split: Added to Cart at least once since starting this flow.
-     - Yes → nothing more here: the cart and checkout flows take over (they have higher priority, and the welcome flow filter removes anyone who orders).
-     - No → WPO (objections, reviews of that product, cross-sell block).
-   - No → delay until 5 hours after joining (smart send time inside 08:00–21:00) → WBE → delay until 10:00 next day → conditional split: Clicked WBE.
-     - Yes → WOH. Each answer button links with `?reason=` and updates the profile property `hesitation`.
-     - No → WNA. Each concern button updates `skin_concern`.
-5. All branches → S2 (day 2), S3 (day 4), S4 (day 5), S5 (day 7), S6 (day 9). Delays use "until 10:00 in the recipient's timezone".
-6. Day 10 conditional split on Active on Site count since starting the flow:
-   - 3 or more → add to the "Hidden buyers" list.
-   - Clicked Email or Viewed Product at least once → `engagement = engaged`.
-   - Neither → `engagement = low`; campaigns send to them at most once a week.
+Flow name: Dewly Skin, pop-up sign-up to first purchase and second order.
 
-Pausing welcome while a recovery flow runs: add to the welcome flow filter "Started Checkout zero times in the last 2 days" and "Added to Cart zero times in the last 3 days". Klaviyo skips an email when a flow filter fails, so add a short wait before each series email for anyone who was skipped. Browse recovery is a separate flow with Smart Sending on, so it never lands on the same day as a welcome email.
+1. Trigger: Added to List, with the list's pop-up form as the source. Trigger filters: can receive email marketing; Placed Order zero times over all time.
+2. W1, no delay. If `skin_concern` is set, the discovery block shows that concern; otherwise bestsellers and "shop by concern" tiles.
+3. Time delay: 1 hour.
+4. The behavioral decision is two conditional splits in a row:
+   - Split 1: Started Checkout or Added to Cart at least once in the last 1 hour? Yes = **Path B**. End the welcome branch here; the abandoned cart and checkout flows (higher priority) send the cart reminder, the reassurance email and the last reminder. Then go to step 6.
+   - Split 2: Viewed Product at least once in the last 1 hour? Yes = **Path A**. No = **Path C**.
+5. Path A: delay until 1 hour after the last Viewed Product → WPE (dynamic product block from the last Viewed Product event) → delay until 10:00 next day → split: Added to Cart since starting this flow? Yes → end the branch (cart flow takes over), then step 6. No → WPO (objections, reviews of that product, cross-sell).
+   Path C: delay until 5 hours after joining (smart send time inside 08:00 to 21:00) → WBE → delay until 10:00 next day → split: Clicked WBE? Yes → WOH (answer buttons set the profile property `hesitation`). No → WNA (concern buttons set `skin_concern`).
+6. All paths: S2 (day 2), S3 (day 4), S4 (day 5), S5 (day 7), S6 (day 9). Delays use "until 10:00 in the recipient's timezone".
+7. Day 10: split on Active on Site count since starting: 3 or more → "Hidden buyers" list; clicked or visited → `engagement = engaged`; neither → `engagement = low`.
+
+Welcome waits while a recovery flow runs: add to the welcome flow filter "Started Checkout zero times in the last 2 days" and "Added to Cart zero times in the last 3 days". Klaviyo skips an email when a flow filter fails, so the series emails use short waits that re-check before sending.
 
 ## Coupons
 

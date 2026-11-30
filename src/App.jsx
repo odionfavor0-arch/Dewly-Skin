@@ -3,7 +3,7 @@ import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Legend, Cart
 import S from './data/summary.json'
 import PROFILES from './data/profiles_sample.json'
 import { FLOWS } from './flows.js'
-import { WelcomeDiagram, WelcomeSources, WELCOME_NUMBERS } from './WelcomeFlow.jsx'
+import { WelcomeDiagram, WELCOME_NUMBERS } from './WelcomeFlow.jsx'
 
 const fmt = n => Math.round(n).toLocaleString('en-US')
 const usd = n => '$' + fmt(n)
@@ -35,7 +35,7 @@ export default function App() {
           <div className="stats">
             <div className="stat"><b>{fmt(T.customers)}</b><span>customers with a delivered order</span></div>
             <div className="stat"><b>{fmt(T.visitors_last_month)}</b><span>site visitors, October 2026</span></div>
-            <div className="stat"><b>{pct(T.signup_rate_last_month)}</b><span>pop-up sign-up rate</span></div>
+            <div className="stat"><b>{pct(T.signup_rate_last_month)}</b><span>of site visitors join the list</span></div>
             <div className="stat"><b>{usd2(T.first_order_aov_usd)}</b><span>average first order</span></div>
             <div className="stat"><b>{pct(T.repeat_rate, 0)}</b><span>customers who ordered again</span></div>
           </div>
@@ -213,44 +213,46 @@ function Block({ b: [k, t, s] }) {
 }
 
 /* ---------------------------------------------------------------- welcome, branching */
+const CART = Object.fromEntries(FLOWS.find(f => f.key === 'cart').emails.map(e => [e.id, e]))
 const PATH_GROUPS = [
-  ['all', 'Straight away, for everyone', 'They signed up for an offer, so the first email gives it to them with the code at the top.', ['W1']],
-  ['product', 'Browsing branch', 'For people browsing an hour after email 1. The next email is about the product they are looking at, sent while they still have it open.', ['WPE', 'WPO']],
-  ['brand', 'Brand branch', 'For people who are not browsing. They get brand education the same day. Whether they click it decides the next email.', ['WBE', 'WOH', 'WNA']],
-  ['series', 'The series, for anyone still without an order', 'People taking no action get the rest of the series inside 10 days. Email 1, the offer, was step one.', ['S2', 'S3', 'S4', 'S5', 'S6']],
+  ['all', 'Welcome email 1, for everyone', 'They signed up for an offer, so they get it straight away, with the code at the top.', ['W1']],
+  ['A', 'Path A · Browses', 'Viewed a product in the hour after email 1 but did not add it to cart. The next email is about that product, sent while they still have it in mind. If they then add to cart, they move to Path B.', ['WPE', 'WPO']],
+  ['B', 'Path B · Adds to cart', 'Added to cart or started checkout. They leave the browsing logic and the abandoned cart (or checkout) flow takes over. Welcome waits until that flow ends.', ['C1', 'C2', 'C3']],
+  ['C', 'Path C · No further action', 'Did not browse or add anything. They get brand education the same day, and whether they click it decides the next email.', ['WBE', 'WOH', 'WNA']],
+  ['series', 'Welcome nurture series, for anyone still without an order', 'Whichever path they took, people without an order get the rest of the series inside 10 days. Email 1, the offer, was step one.', ['S2', 'S3', 'S4', 'S5', 'S6']],
 ]
 function WelcomeView({ flow }) {
   const [picked, setPicked] = useState('W1')
   const { M, ORDERED } = WELCOME_NUMBERS
-  const byId = Object.fromEntries(flow.emails.map(e => [e.id, e]))
+  const byId = { ...Object.fromEntries(flow.emails.map(e => [e.id, e])), ...CART }
   const pick = id => { setPicked(id); document.getElementById('email-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'center' }) }
   return (
     <>
-      <h2>Welcome reacts to what each subscriber does</h2>
-      <p>The offer goes out straight away. An hour later the flow checks what the person is doing. Browsers get an email about the product they're looking at. Everyone else gets brand education the same day. Anyone who adds to cart is handed to cart recovery. Anyone who still hasn't acted gets the rest of the series inside 10 days. {fmt(ORDERED)} of {fmt(M.entered)} subscribers ({pct(ORDERED / M.entered)}) ordered during those 10 days.</p>
-      <div className="facts">
-        <div className="card"><h3>Entry and trigger</h3><p style={{ margin: 0 }}>{flow.trigger}</p><div style={{ marginTop: 10 }}><WelcomeSources /></div></div>
-        <div className="card"><h3>Filters</h3><p>{flow.entry}</p><p style={{ margin: 0 }}>{flow.filter}</p><h3 style={{ marginTop: 12 }}>Exits</h3><ul>{flow.exits.map(x => <li key={x}>{x}</li>)}</ul></div>
-        <div className="card"><h3>Frequency, timing and priority</h3><ul>{flow.rules.map(x => <li key={x}>{x}</li>)}</ul></div>
-      </div>
+      <h2>{flow.title}</h2>
+      <p>Subscribers don't all get the same sequence. Everyone gets the offer, then one behavioral decision sends each person down the path that fits what they did: browsing, adding to cart, or nothing yet. Anyone who orders leaves for post-purchase, where the work on the second order starts. {fmt(ORDERED)} of {fmt(M.entered)} pop-up subscribers ({pct(ORDERED / M.entered)}) ordered within the 10 days, and {fmt(M.second_order)} of them have already ordered again.</p>
+      <div className="scroll" style={{ marginBottom: 22 }}><table className="logic">
+        <thead><tr><th>Component</th><th>How this flow handles it</th></tr></thead>
+        <tbody>{flow.logic.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+      </table></div>
       <WelcomeDiagram onPick={pick} picked={picked} />
-      <h2 style={{ marginTop: 34 }}>Every email, by path</h2>
-      <p>Each email has one goal. Tap "Show the layout" for the block-by-block layout.</p>
+      <p className="note" style={{ marginTop: 10 }}>Numbers on this page are for pop-up subscribers. The other {fmt(M.all_sources - M.entered)} subscribers (quiz, lead ads, giveaway, live class) go through the same logic and are counted on the overview.</p>
+      <h2 style={{ marginTop: 30 }}>The emails, path by path</h2>
+      <p>Each email has one job. Tap "Show the layout" for the block-by-block layout.</p>
       {PATH_GROUPS.map(([k, title, note, ids]) => (
         <section key={k} style={{ marginBottom: 22 }}>
           <h3 style={{ fontSize: 20 }}>{title}</h3>
-          <p className="note" style={{ fontSize: 15 }}>{note}</p>
-          <div className="grid2">{ids.map(id => <EmailCard key={id} e={byId[id]} on={picked === id} />)}</div>
+          <p className="note" style={{ fontSize: 15 }}>{note}{k === 'B' && <> <a href="#flow-cart">See the full cart recovery flow</a>.</>}</p>
+          <div className="grid2">{ids.map(id => <EmailCard key={id} e={byId[id]} on={picked === id} stats={M.emails[id]} />)}</div>
         </section>
       ))}
     </>
   )
 }
 
-function EmailCard({ e, on }) {
+function EmailCard({ e, on, stats }) {
   const [open, setOpen] = useState(false)
   const [variant, setVariant] = useState('popup')
-  const p = PERF[e.id]
+  const p = stats || PERF[e.id]
   const rate = { click: p.clicked / p.sent, order: p.orders / p.sent }[e.target.metric]
   const wire = variant === 'quiz' && e.wireQuiz ? e.wireQuiz : e.wire
   return (
