@@ -70,6 +70,8 @@ FLOWS = {
         ("W1", "Offer: your code", 0.58, 0.120, 0.25),
         ("WPE", "Product education: the product you're looking at", 0.55, 0.110, 0.24),
         ("WPO", "Objections, reviews and a cross-sell", 0.52, 0.090, 0.27),
+        ("WCB1", "Your code works on your cart", 0.60, 0.180, 0.40),
+        ("WCB2", "Questions before you buy?", 0.52, 0.100, 0.35),
         ("WBE", "Brand education: the myth we hear most", 0.46, 0.060, 0.14),
         ("WOH", "Objection handling: what's stopping you?", 0.50, 0.140, 0.15),
         ("WNA", "A different angle: shop by skin concern", 0.40, 0.050, 0.14),
@@ -270,7 +272,7 @@ class Sim:
         self.events.append((c["id"], t0, "subscribed", "", c["source"]))
         if c["concern"]:
             self.events.append((c["id"], t0, "answered_quiz", "", c["concern"]))
-        st = {"pause": None, "last": None, "order": None, "viewed": [], "clicked": set()}
+        st = {"pause": None, "last": None, "order": None, "viewed": [], "clicked": set(), "cart_at": None, "cart_items": [], "cart_done": False}
         mult = c["intent"]
 
         def local_ok(t):
@@ -287,19 +289,14 @@ class Sim:
             t_end, intent, prods = self.session_with_intent(c, t, p_cart, 0.5)
             wf["visits"] += 1
             st["viewed"] += [(t, p) for p in prods]
+            # Welcome owns the first 10 days: no browse, cart or checkout recovery flow sends.
+            # Cart intent is handled inside welcome by the Path B emails.
             if intent in ("cart", "checkout"):
+                st["cart_at"], st["cart_items"] = t_end, prods
                 if not wf["path"]:
                     wf["path"] = "cart"        # Path B: added to cart before the 1-hour decision
-                else:
-                    wf["moved_to_cart"] = True  # moved into the cart path later
-            if intent in ("cart", "checkout") or (intent == "browse" and wf["path"] and t > t0 + timedelta(hours=20)):
-                o, trig = self.abandon(c, t_end, intent, prods, True, st["last"])
-                if trig:
-                    wf["handoffs"] += 1
-                    st["pause"] = trig + timedelta(hours={"browse": 60, "cart": 84, "checkout": 60}[intent])
-                if o and o["status"] != "cancelled":
-                    st["order"], wf["outcome"], wf["bought_email"] = o, "bought", intent
-                    return True
+                elif not st["cart_done"]:
+                    wf["moved_to_cart"] = True  # added to cart later: gets the Path B emails next
             return False
 
         def organic(t_from, t_to, p):
@@ -311,7 +308,7 @@ class Sim:
             """Send one welcome email. Returns True when the flow should stop."""
             if st["pause"] and t < st["pause"]:
                 t = local_ok(st["pause"])
-            if st["last"] and eid not in ("WPE", "WBE") and t - st["last"] < timedelta(hours=20):
+            if st["last"] and eid not in ("WPE", "WBE", "WCB1") and t - st["last"] < timedelta(hours=20):
                 t = st["last"] + timedelta(hours=20)
             if eid != "W1":
                 t = local_ok(t)
@@ -334,7 +331,7 @@ class Sim:
                 self.events.append((c["id"], t + timedelta(minutes=1), "answered_quiz", "", c["concern"]))
             ts = t + timedelta(minutes=int(rng.integers(1, 20)))
             if rng.random() < min(0.9, conv * min(mult, 1.4)):
-                basket = [st["viewed"][-1][1]] if eid in ("WPE", "WPO") and st["viewed"] else None
+                basket = (st["cart_items"] or None) if eid in ("WCB1", "WCB2") else [st["viewed"][-1][1]] if eid in ("WPE", "WPO") and st["viewed"] else None
                 ts, v = self.browse(c["id"], ts, 0.8)
                 wf["visits"] += 1
                 o = self.place_order(c, ts + timedelta(minutes=int(rng.integers(2, 25))), "welcome", eid, basket)
@@ -355,16 +352,28 @@ class Sim:
         if organic(t0 + timedelta(minutes=5), t0 + timedelta(minutes=55), 0.18):
             return st["order"]
         recent = [t for t, _ in st["viewed"] if t >= t0]
+        def cart_emails(t_first):
+            """Path B, inside welcome: the code on their cart, then reassurance next morning."""
+            st["cart_done"] = True
+            if email("WCB1", local_ok(t_first)):
+                return True
+            if organic(st["last"], st["last"] + timedelta(hours=20), 0.10):
+                return True
+            return email("WCB2", self.at_local(st["last"], tz, 1))
+
         if wf["path"] == "cart":
-            pass  # Path B: cart or checkout recovery is running; welcome waits, then the series
+            if cart_emails(st["cart_at"] + timedelta(hours=1)):
+                return st["order"]
         elif recent:
             wf["path"] = "product"
             if email("WPE", local_ok(max(recent) + timedelta(hours=1))):
                 return st["order"]
             if organic(st["last"], d(1), 0.15):
                 return st["order"]
-            if wf["handoffs"]:  # added to cart: cart or checkout recovery took over
+            if st["cart_at"]:  # added to cart: moves to the Path B emails, still inside welcome
                 wf["branch2"] = "cart"
+                if cart_emails(d(1)):
+                    return st["order"]
             else:
                 wf["branch2"] = "objections"
                 if email("WPO", d(1)):
@@ -384,6 +393,11 @@ class Sim:
         for k, (eid, day) in enumerate(series):
             if organic(st["last"] or t0, d(day), 0.08):
                 return st["order"]
+            # split before each series email: added to cart since the last email? -> Path B emails first
+            if st["cart_at"] and not st["cart_done"]:
+                if cart_emails(d(day)):
+                    return st["order"]
+                continue
             if email(eid, d(day)):
                 return st["order"]
         organic(st["last"], d(10, 20), 0.05)
@@ -579,7 +593,7 @@ def run():
         visits = rng.poisson(2.2)
         horizon = t_first[i] if i in chosen else AS_OF
         for _ in range(visits):
-            tv = c["signed_up_at"] + timedelta(days=float(rng.uniform(10, 400)))
+            tv = c["signed_up_at"] + timedelta(days=float(rng.uniform(11, 400)))
             if tv >= horizon:
                 continue
             t_end, intent, prods = sim.session_with_intent(c, tv, 0.26, 0.45)
@@ -787,7 +801,7 @@ def welcome_map(prof, orders, sends):
                                        orders=("ordered", "sum"), revenue=("revenue_usd", "sum"))
     m = {"entered": int(len(w)), "all_sources": int(len(prof))}
     m["emails"] = {k: dict(sent=int(r.sent), opened=int(r.opened), clicked=int(r.clicked), orders=int(r.orders), revenue=round(float(r.revenue), 2))
-                   for k, r in em.iterrows() if k in ("W1", "WPE", "WPO", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6", "C1", "C2", "C3", "K1", "K2", "K3")}
+                   for k, r in em.iterrows() if k in ("W1", "WPE", "WPO", "WCB1", "WCB2", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6")}
     bought = w.welcome_outcome == "bought"
     m["bought_first_hour"] = int(((w.welcome_path == "") & bought).sum())
     m["decided"] = int((w.welcome_path != "").sum())
@@ -823,7 +837,7 @@ def welcome_stories(prof, orders, ev, sends):
     a = [c for c in pop[(pop.welcome_path == "product") & (pop.welcome_outcome == "bought")].customer_id
          if c in o1.index and o1.loc[c, "email_id"] in ("WPE", "WPO")]
     b = [c for c in pop[(pop.welcome_path == "cart") & (pop.welcome_outcome == "bought")].customer_id
-         if c in o1.index and o1.loc[c, "source"] in ("cart", "checkout") and mins(c) > 30]
+         if c in o1.index and o1.loc[c, "email_id"] in ("WCB1", "WCB2")]
     c_ = [c for c in pop[(pop.welcome_path == "brand") & (pop.welcome_outcome == "bought")].customer_id
           if c in o1.index and o1.loc[c, "email_id"] in ("S5", "S6")]
     okd = orders[orders.status == "delivered"].sort_values("ordered_at")

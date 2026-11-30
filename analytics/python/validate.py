@@ -116,8 +116,8 @@ def main():
           (src_rev.reindex(perf_rev.index, fill_value=0) - perf_rev).abs().max() < 1)
     # welcome flow structure
     w_ids = set(perf[perf.flow == "welcome"].email_id.unique())
-    check("welcome uses the behavior emails (W1, WPE, WPO, WBE, WOH, WNA, S2-S6)",
-          w_ids == {"W1", "WPE", "WPO", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6"})
+    check("welcome uses only its own emails (W1, WPE, WPO, WCB1, WCB2, WBE, WOH, WNA, S2-S6)",
+          w_ids == {"W1", "WPE", "WPO", "WCB1", "WCB2", "WBE", "WOH", "WNA", "S2", "S3", "S4", "S5", "S6"})
     check("every profile past email 1 took exactly one path (A browse, B cart, C no action)",
           set(prof.welcome_path.fillna("").unique()) <= {"", "product", "brand", "cart"})
     wsend = pd.read_csv(DATA / "flow_email_performance.csv")
@@ -132,6 +132,10 @@ def main():
     perf_recovery = pd.read_csv(DATA / "recovery_sends.csv", parse_dates=["sent_at"])
     okk = orders[orders.status != "cancelled"][["customer_id", "ordered_at"]].sort_values("ordered_at")
     rr = pd.merge_asof(perf_recovery[~perf_recovery.ordered].sort_values("sent_at"), okk, left_on="sent_at", right_on="ordered_at", by="customer_id")
+    rsu = perf_recovery.customer_id.map(p.signed_up_at)
+    check("no browse, cart or checkout recovery email during someone's 10-day welcome",
+          not ((perf_recovery.sent_at - rsu) < pd.Timedelta(days=10, hours=12)).any(),
+          f"{int(((perf_recovery.sent_at - rsu) < pd.Timedelta(days=10, hours=12)).sum())} inside")
     check("no recovery email goes out in the 4 days after the person ordered", not ((rr.sent_at - rr.ordered_at) < pd.Timedelta(days=4)).any())
     unsub = prof.dropna(subset=["unsubscribed_at"])
     check("unsubscribed profiles have email_consent = False", (~unsub.email_consent).all())

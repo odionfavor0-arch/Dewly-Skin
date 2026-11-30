@@ -60,10 +60,10 @@ th, td {{ text-align: left; padding: 4pt 6pt; border-bottom: 0.6pt solid #e6d8d2
 <h2>What I built</h2>
 <table><thead><tr><th>Flow</th><th>Trigger</th><th class=n>Emails</th><th class=n>Sent</th><th class=n>Orders</th><th class=n>Revenue</th><th class=n>Per send</th></tr></thead><tbody>{rows}</tbody></table>
 <ul>
-<li><b>One offer, then three paths.</b> Everyone gets the offer at once. After an hour, browsers (Path A) get education about the product they viewed, then objections and reviews; cart adders (Path B) are handed to the cart flow; people who did nothing (Path C) get brand education the same day. Anyone still without an order gets the nurture series inside 10 days. An order at any point exits to post-purchase, which works toward the second order.</li>
+<li><b>One offer, then three paths.</b> Everyone gets the offer at once. After an hour, browsers (Path A) get education about the product they viewed, then objections and reviews; cart adders (Path B) get the code on their cart, then answers to their doubts; people who did nothing (Path C) get brand education the same day. Anyone still without an order gets the nurture series inside 10 days. Every path stays inside welcome until the person orders.</li>
 <li><b>One job per email.</b> Each email has a goal, subject line, preview text, a block-by-block layout and one number to watch.</li>
 
-<li><b>Higher intent wins.</b> Checkout recovery outranks cart, cart outranks welcome, and welcome outranks browse. Browse recovery is skipped if any email went out in the last 16 hours.</li>
+<li><b>Each flow owns its moment.</b> Welcome owns a subscriber's first 10 days, so browse, cart and checkout recovery stay out of it. After that, checkout outranks cart, and cart outranks browse.</li>
 <li><b>Two discounts only.</b> WELCOME10 for the first order, BACK15 in the last win-back email. Recovery emails answer questions instead.</li>
 </ul>
 

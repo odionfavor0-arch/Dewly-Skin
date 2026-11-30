@@ -4,22 +4,22 @@
   "profiles": 26525,
   "customers": 5000,
   "subscribed_now": 20750,
-  "orders_all": 8025,
-  "orders_delivered": 7931,
-  "refunded": 58,
-  "cancelled": 36,
-  "revenue_usd": 378480.2,
-  "gross_profit_usd": 263418.3,
-  "aov_usd": 47.72,
-  "first_order_aov_usd": 44.3,
-  "repeat_customers": 1537,
-  "events": 284154,
-  "flow_emails": 325675,
+  "orders_all": 8206,
+  "orders_delivered": 8095,
+  "refunded": 72,
+  "cancelled": 39,
+  "revenue_usd": 393632.85,
+  "gross_profit_usd": 274016.05,
+  "aov_usd": 48.63,
+  "first_order_aov_usd": 45.29,
+  "repeat_customers": 1586,
+  "events": 291044,
+  "flow_emails": 310482,
   "visitors_last_month": 41946,
   "signups_last_month": 1697,
   "signup_rate_last_month": 0.0405,
-  "gross_margin": 0.696,
-  "repeat_rate": 0.3074
+  "gross_margin": 0.6961,
+  "repeat_rate": 0.3172
  },
  "channels": [
   {
@@ -56,291 +56,291 @@
  "monthly": [
   {
    "month": "2024-11",
-   "Browse recovery": 68,
+   "Browse recovery": 0,
    "Campaigns": 0,
-   "Cart recovery": 303,
-   "Checkout recovery": 240,
+   "Cart recovery": 0,
+   "Checkout recovery": 0,
    "Direct and organic": 0,
    "Post-purchase": 0,
    "Replenishment": 0,
-   "Welcome flow": 1966,
+   "Welcome flow": 1904,
    "Win-back": 0
   },
   {
    "month": "2024-12",
-   "Browse recovery": 200,
-   "Campaigns": 273,
-   "Cart recovery": 137,
-   "Checkout recovery": 99,
-   "Direct and organic": 150,
-   "Post-purchase": 22,
-   "Replenishment": 0,
-   "Welcome flow": 2682,
+   "Browse recovery": 0,
+   "Campaigns": 241,
+   "Cart recovery": 102,
+   "Checkout recovery": 0,
+   "Direct and organic": 216,
+   "Post-purchase": 32,
+   "Replenishment": 70,
+   "Welcome flow": 3300,
    "Win-back": 0
   },
   {
    "month": "2025-01",
-   "Browse recovery": 165,
-   "Campaigns": 759,
-   "Cart recovery": 299,
-   "Checkout recovery": 662,
-   "Direct and organic": 536,
+   "Browse recovery": 166,
+   "Campaigns": 827,
+   "Cart recovery": 188,
+   "Checkout recovery": 143,
+   "Direct and organic": 594,
    "Post-purchase": 0,
-   "Replenishment": 126,
-   "Welcome flow": 3096,
-   "Win-back": 70
+   "Replenishment": 308,
+   "Welcome flow": 2806,
+   "Win-back": 0
   },
   {
    "month": "2025-02",
-   "Browse recovery": 337,
-   "Campaigns": 1902,
-   "Cart recovery": 440,
-   "Checkout recovery": 532,
-   "Direct and organic": 1081,
+   "Browse recovery": 108,
+   "Campaigns": 795,
+   "Cart recovery": 54,
+   "Checkout recovery": 80,
+   "Direct and organic": 1347,
    "Post-purchase": 0,
-   "Replenishment": 357,
-   "Welcome flow": 2571,
-   "Win-back": 28
+   "Replenishment": 120,
+   "Welcome flow": 2947,
+   "Win-back": 98
   },
   {
    "month": "2025-03",
-   "Browse recovery": 139,
-   "Campaigns": 2241,
-   "Cart recovery": 548,
-   "Checkout recovery": 808,
-   "Direct and organic": 836,
-   "Post-purchase": 0,
-   "Replenishment": 716,
-   "Welcome flow": 2730,
-   "Win-back": 38
+   "Browse recovery": 54,
+   "Campaigns": 1596,
+   "Cart recovery": 250,
+   "Checkout recovery": 64,
+   "Direct and organic": 1159,
+   "Post-purchase": 82,
+   "Replenishment": 471,
+   "Welcome flow": 3787,
+   "Win-back": 82
   },
   {
    "month": "2025-04",
-   "Browse recovery": 131,
-   "Campaigns": 2190,
-   "Cart recovery": 666,
-   "Checkout recovery": 895,
-   "Direct and organic": 1304,
-   "Post-purchase": 0,
-   "Replenishment": 569,
-   "Welcome flow": 3018,
-   "Win-back": 219
+   "Browse recovery": 289,
+   "Campaigns": 2490,
+   "Cart recovery": 381,
+   "Checkout recovery": 133,
+   "Direct and organic": 1665,
+   "Post-purchase": 50,
+   "Replenishment": 495,
+   "Welcome flow": 4268,
+   "Win-back": 0
   },
   {
    "month": "2025-05",
-   "Browse recovery": 246,
-   "Campaigns": 2829,
-   "Cart recovery": 434,
-   "Checkout recovery": 605,
-   "Direct and organic": 2099,
-   "Post-purchase": 38,
-   "Replenishment": 311,
-   "Welcome flow": 3073,
-   "Win-back": 159
+   "Browse recovery": 102,
+   "Campaigns": 3596,
+   "Cart recovery": 187,
+   "Checkout recovery": 156,
+   "Direct and organic": 2727,
+   "Post-purchase": 0,
+   "Replenishment": 726,
+   "Welcome flow": 4748,
+   "Win-back": 472
   },
   {
    "month": "2025-06",
-   "Browse recovery": 310,
-   "Campaigns": 3440,
-   "Cart recovery": 998,
-   "Checkout recovery": 206,
-   "Direct and organic": 2045,
-   "Post-purchase": 184,
-   "Replenishment": 430,
-   "Welcome flow": 3125,
-   "Win-back": 308
+   "Browse recovery": 172,
+   "Campaigns": 3978,
+   "Cart recovery": 411,
+   "Checkout recovery": 60,
+   "Direct and organic": 3494,
+   "Post-purchase": 42,
+   "Replenishment": 436,
+   "Welcome flow": 4271,
+   "Win-back": 410
   },
   {
    "month": "2025-07",
-   "Browse recovery": 301,
-   "Campaigns": 3486,
-   "Cart recovery": 789,
-   "Checkout recovery": 528,
-   "Direct and organic": 3087,
-   "Post-purchase": 80,
-   "Replenishment": 693,
-   "Welcome flow": 3658,
-   "Win-back": 243
+   "Browse recovery": 223,
+   "Campaigns": 4582,
+   "Cart recovery": 267,
+   "Checkout recovery": 160,
+   "Direct and organic": 2563,
+   "Post-purchase": 0,
+   "Replenishment": 1054,
+   "Welcome flow": 4221,
+   "Win-back": 251
   },
   {
    "month": "2025-08",
-   "Browse recovery": 302,
-   "Campaigns": 3025,
-   "Cart recovery": 1186,
-   "Checkout recovery": 1120,
-   "Direct and organic": 3424,
-   "Post-purchase": 0,
-   "Replenishment": 903,
-   "Welcome flow": 4190,
-   "Win-back": 242
+   "Browse recovery": 90,
+   "Campaigns": 4530,
+   "Cart recovery": 214,
+   "Checkout recovery": 64,
+   "Direct and organic": 2965,
+   "Post-purchase": 101,
+   "Replenishment": 1102,
+   "Welcome flow": 5315,
+   "Win-back": 677
   },
   {
    "month": "2025-09",
-   "Browse recovery": 320,
-   "Campaigns": 4590,
-   "Cart recovery": 772,
-   "Checkout recovery": 755,
-   "Direct and organic": 4271,
-   "Post-purchase": 0,
-   "Replenishment": 985,
-   "Welcome flow": 4583,
-   "Win-back": 167
+   "Browse recovery": 335,
+   "Campaigns": 4883,
+   "Cart recovery": 412,
+   "Checkout recovery": 156,
+   "Direct and organic": 4343,
+   "Post-purchase": 60,
+   "Replenishment": 1391,
+   "Welcome flow": 4715,
+   "Win-back": 418
   },
   {
    "month": "2025-10",
-   "Browse recovery": 226,
-   "Campaigns": 4765,
-   "Cart recovery": 1083,
-   "Checkout recovery": 1149,
-   "Direct and organic": 3719,
-   "Post-purchase": 111,
-   "Replenishment": 1114,
-   "Welcome flow": 4420,
-   "Win-back": 723
+   "Browse recovery": 241,
+   "Campaigns": 5356,
+   "Cart recovery": 505,
+   "Checkout recovery": 234,
+   "Direct and organic": 3661,
+   "Post-purchase": 60,
+   "Replenishment": 1372,
+   "Welcome flow": 6400,
+   "Win-back": 388
   },
   {
    "month": "2025-11",
-   "Browse recovery": 235,
-   "Campaigns": 5221,
-   "Cart recovery": 588,
-   "Checkout recovery": 1069,
-   "Direct and organic": 3296,
-   "Post-purchase": 0,
-   "Replenishment": 1162,
-   "Welcome flow": 5468,
-   "Win-back": 488
+   "Browse recovery": 498,
+   "Campaigns": 5267,
+   "Cart recovery": 543,
+   "Checkout recovery": 139,
+   "Direct and organic": 4032,
+   "Post-purchase": 102,
+   "Replenishment": 1043,
+   "Welcome flow": 5859,
+   "Win-back": 593
   },
   {
    "month": "2025-12",
-   "Browse recovery": 468,
-   "Campaigns": 4952,
-   "Cart recovery": 991,
-   "Checkout recovery": 927,
-   "Direct and organic": 4407,
-   "Post-purchase": 126,
-   "Replenishment": 1256,
-   "Welcome flow": 4533,
-   "Win-back": 382
+   "Browse recovery": 316,
+   "Campaigns": 5770,
+   "Cart recovery": 513,
+   "Checkout recovery": 206,
+   "Direct and organic": 4557,
+   "Post-purchase": 48,
+   "Replenishment": 802,
+   "Welcome flow": 6752,
+   "Win-back": 564
   },
   {
    "month": "2026-01",
-   "Browse recovery": 400,
-   "Campaigns": 6422,
-   "Cart recovery": 1089,
-   "Checkout recovery": 808,
-   "Direct and organic": 4685,
-   "Post-purchase": 178,
-   "Replenishment": 1143,
-   "Welcome flow": 4104,
-   "Win-back": 771
+   "Browse recovery": 248,
+   "Campaigns": 5591,
+   "Cart recovery": 344,
+   "Checkout recovery": 449,
+   "Direct and organic": 4246,
+   "Post-purchase": 112,
+   "Replenishment": 1227,
+   "Welcome flow": 5850,
+   "Win-back": 522
   },
   {
    "month": "2026-02",
-   "Browse recovery": 228,
-   "Campaigns": 6406,
-   "Cart recovery": 1594,
-   "Checkout recovery": 1158,
-   "Direct and organic": 3250,
-   "Post-purchase": 54,
-   "Replenishment": 1389,
-   "Welcome flow": 4946,
-   "Win-back": 550
+   "Browse recovery": 86,
+   "Campaigns": 5863,
+   "Cart recovery": 202,
+   "Checkout recovery": 273,
+   "Direct and organic": 5331,
+   "Post-purchase": 256,
+   "Replenishment": 1591,
+   "Welcome flow": 5485,
+   "Win-back": 458
   },
   {
    "month": "2026-03",
-   "Browse recovery": 565,
-   "Campaigns": 5591,
-   "Cart recovery": 1044,
-   "Checkout recovery": 827,
-   "Direct and organic": 4411,
-   "Post-purchase": 130,
-   "Replenishment": 1119,
-   "Welcome flow": 5242,
-   "Win-back": 383
+   "Browse recovery": 494,
+   "Campaigns": 8256,
+   "Cart recovery": 528,
+   "Checkout recovery": 134,
+   "Direct and organic": 6013,
+   "Post-purchase": 32,
+   "Replenishment": 1182,
+   "Welcome flow": 7350,
+   "Win-back": 259
   },
   {
    "month": "2026-04",
-   "Browse recovery": 521,
-   "Campaigns": 6549,
-   "Cart recovery": 1137,
-   "Checkout recovery": 912,
-   "Direct and organic": 4687,
-   "Post-purchase": 177,
-   "Replenishment": 1488,
-   "Welcome flow": 5328,
-   "Win-back": 492
+   "Browse recovery": 461,
+   "Campaigns": 6213,
+   "Cart recovery": 657,
+   "Checkout recovery": 347,
+   "Direct and organic": 5153,
+   "Post-purchase": 38,
+   "Replenishment": 1698,
+   "Welcome flow": 5791,
+   "Win-back": 732
   },
   {
    "month": "2026-05",
-   "Browse recovery": 512,
-   "Campaigns": 7295,
-   "Cart recovery": 1537,
-   "Checkout recovery": 1309,
-   "Direct and organic": 5409,
-   "Post-purchase": 314,
-   "Replenishment": 1984,
-   "Welcome flow": 5546,
-   "Win-back": 576
+   "Browse recovery": 369,
+   "Campaigns": 7338,
+   "Cart recovery": 554,
+   "Checkout recovery": 186,
+   "Direct and organic": 5152,
+   "Post-purchase": 0,
+   "Replenishment": 1689,
+   "Welcome flow": 6872,
+   "Win-back": 819
   },
   {
    "month": "2026-06",
-   "Browse recovery": 448,
-   "Campaigns": 6648,
-   "Cart recovery": 875,
-   "Checkout recovery": 1191,
-   "Direct and organic": 4396,
-   "Post-purchase": 130,
-   "Replenishment": 1538,
-   "Welcome flow": 6086,
-   "Win-back": 818
+   "Browse recovery": 318,
+   "Campaigns": 7857,
+   "Cart recovery": 546,
+   "Checkout recovery": 246,
+   "Direct and organic": 4828,
+   "Post-purchase": 32,
+   "Replenishment": 1138,
+   "Welcome flow": 6814,
+   "Win-back": 961
   },
   {
    "month": "2026-07",
-   "Browse recovery": 643,
-   "Campaigns": 6449,
-   "Cart recovery": 1522,
-   "Checkout recovery": 1054,
-   "Direct and organic": 6068,
-   "Post-purchase": 123,
-   "Replenishment": 1263,
-   "Welcome flow": 5532,
-   "Win-back": 469
+   "Browse recovery": 486,
+   "Campaigns": 6033,
+   "Cart recovery": 769,
+   "Checkout recovery": 307,
+   "Direct and organic": 6497,
+   "Post-purchase": 0,
+   "Replenishment": 2006,
+   "Welcome flow": 7911,
+   "Win-back": 869
   },
   {
    "month": "2026-08",
-   "Browse recovery": 647,
-   "Campaigns": 6588,
-   "Cart recovery": 1243,
-   "Checkout recovery": 1977,
-   "Direct and organic": 5632,
-   "Post-purchase": 38,
-   "Replenishment": 1442,
-   "Welcome flow": 6260,
-   "Win-back": 843
+   "Browse recovery": 455,
+   "Campaigns": 8169,
+   "Cart recovery": 688,
+   "Checkout recovery": 178,
+   "Direct and organic": 7221,
+   "Post-purchase": 136,
+   "Replenishment": 2102,
+   "Welcome flow": 8151,
+   "Win-back": 817
   },
   {
    "month": "2026-09",
-   "Browse recovery": 568,
-   "Campaigns": 7024,
-   "Cart recovery": 1057,
-   "Checkout recovery": 1270,
-   "Direct and organic": 5120,
-   "Post-purchase": 60,
-   "Replenishment": 1574,
-   "Welcome flow": 5453,
-   "Win-back": 643
+   "Browse recovery": 387,
+   "Campaigns": 7546,
+   "Cart recovery": 611,
+   "Checkout recovery": 222,
+   "Direct and organic": 6826,
+   "Post-purchase": 38,
+   "Replenishment": 1472,
+   "Welcome flow": 7181,
+   "Win-back": 818
   },
   {
    "month": "2026-10",
-   "Browse recovery": 566,
-   "Campaigns": 8515,
-   "Cart recovery": 1681,
-   "Checkout recovery": 960,
-   "Direct and organic": 6052,
-   "Post-purchase": 74,
-   "Replenishment": 1841,
-   "Welcome flow": 7088,
-   "Win-back": 1183
+   "Browse recovery": 454,
+   "Campaigns": 6872,
+   "Cart recovery": 637,
+   "Checkout recovery": 288,
+   "Direct and organic": 7221,
+   "Post-purchase": 124,
+   "Replenishment": 2034,
+   "Welcome flow": 7380,
+   "Win-back": 872
   }
  ],
  "monthly_signups": [
@@ -443,49 +443,49 @@
  ],
  "revenue_by_source": [
   {
-   "source": "Campaigns",
-   "orders": 1997,
-   "revenue": 107160.0
+   "source": "Welcome flow",
+   "orders": 2948,
+   "revenue": 130079.5
   },
   {
-   "source": "Welcome flow",
-   "orders": 2368,
-   "revenue": 104696.9
+   "source": "Campaigns",
+   "orders": 2149,
+   "revenue": 113649.0
   },
   {
    "source": "Direct and organic",
-   "orders": 1544,
-   "revenue": 79965.0
+   "orders": 1732,
+   "revenue": 91811.0
   },
   {
    "source": "Replenishment",
-   "orders": 443,
-   "revenue": 23403.0
-  },
-  {
-   "source": "Cart recovery",
-   "orders": 561,
-   "revenue": 22012.6
-  },
-  {
-   "source": "Checkout recovery",
-   "orders": 538,
-   "revenue": 21062.7
+   "orders": 473,
+   "revenue": 25529.0
   },
   {
    "source": "Win-back",
-   "orders": 196,
-   "revenue": 9794.7
+   "orders": 212,
+   "revenue": 11079.35
+  },
+  {
+   "source": "Cart recovery",
+   "orders": 259,
+   "revenue": 9563.0
   },
   {
    "source": "Browse recovery",
-   "orders": 250,
-   "revenue": 8546.3
+   "orders": 175,
+   "revenue": 6352.0
+  },
+  {
+   "source": "Checkout recovery",
+   "orders": 121,
+   "revenue": 4225.0
   },
   {
    "source": "Post-purchase",
-   "orders": 34,
-   "revenue": 1839.0
+   "orders": 26,
+   "revenue": 1345.0
   }
  ],
  "flows": {
@@ -493,136 +493,136 @@
    {
     "email_id": "B1",
     "name": "Still thinking about it?",
-    "sent": 23742,
-    "sent_12m": 17227,
-    "opened": 10745,
-    "clicked": 1495,
-    "orders": 172,
-    "revenue": 5800.1
+    "sent": 19634,
+    "sent_12m": 14641,
+    "opened": 8940,
+    "clicked": 1303,
+    "orders": 127,
+    "revenue": 4505.0
    },
    {
     "email_id": "B2",
     "name": "How it works on skin like yours",
-    "sent": 23416,
-    "sent_12m": 17046,
-    "opened": 9411,
-    "clicked": 991,
-    "orders": 78,
-    "revenue": 2746.2
+    "sent": 19374,
+    "sent_12m": 14488,
+    "opened": 7844,
+    "clicked": 874,
+    "orders": 48,
+    "revenue": 1847.0
    }
   ],
   "cart": [
    {
     "email_id": "C1",
     "name": "Your cart is saved",
-    "sent": 6691,
-    "sent_12m": 4620,
-    "opened": 3565,
-    "clicked": 963,
-    "orders": 335,
-    "revenue": 12919.3
+    "sent": 3941,
+    "sent_12m": 2947,
+    "opened": 2096,
+    "clicked": 599,
+    "orders": 181,
+    "revenue": 6574.0
    },
    {
     "email_id": "C2",
     "name": "Questions before you buy?",
-    "sent": 6337,
-    "sent_12m": 4391,
-    "opened": 2932,
-    "clicked": 512,
-    "orders": 135,
-    "revenue": 5325.2
+    "sent": 3748,
+    "sent_12m": 2820,
+    "opened": 1792,
+    "clicked": 304,
+    "orders": 40,
+    "revenue": 1568.0
    },
    {
     "email_id": "C3",
     "name": "Still here for 24 more hours",
-    "sent": 6189,
-    "sent_12m": 4300,
-    "opened": 2642,
-    "clicked": 358,
-    "orders": 91,
-    "revenue": 3768.1
+    "sent": 3684,
+    "sent_12m": 2772,
+    "opened": 1642,
+    "clicked": 199,
+    "orders": 38,
+    "revenue": 1421.0
    }
   ],
   "checkout": [
    {
     "email_id": "K1",
     "name": "Finish your order",
-    "sent": 5848,
-    "sent_12m": 3997,
-    "opened": 3264,
-    "clicked": 1042,
-    "orders": 314,
-    "revenue": 12235.2
+    "sent": 3207,
+    "sent_12m": 2388,
+    "opened": 1821,
+    "clicked": 589,
+    "orders": 76,
+    "revenue": 2722.0
    },
    {
     "email_id": "K2",
     "name": "Shipping and returns, answered",
-    "sent": 5508,
-    "sent_12m": 3778,
-    "opened": 2656,
-    "clicked": 514,
-    "orders": 138,
-    "revenue": 5708.1
+    "sent": 3118,
+    "sent_12m": 2326,
+    "opened": 1513,
+    "clicked": 320,
+    "orders": 28,
+    "revenue": 939.0
    },
    {
     "email_id": "K3",
     "name": "Last reminder",
-    "sent": 5349,
-    "sent_12m": 3680,
-    "opened": 2410,
-    "clicked": 389,
-    "orders": 86,
-    "revenue": 3119.4
+    "sent": 3079,
+    "sent_12m": 2301,
+    "opened": 1390,
+    "clicked": 239,
+    "orders": 17,
+    "revenue": 564.0
    }
   ],
   "post_purchase": [
    {
     "email_id": "P1",
     "name": "How to use it",
-    "sent": 7492,
-    "sent_12m": 5137,
-    "opened": 4626,
-    "clicked": 1094,
+    "sent": 7613,
+    "sent_12m": 5169,
+    "opened": 4758,
+    "clicked": 1123,
     "orders": 0,
     "revenue": 0.0
    },
    {
     "email_id": "P2",
     "name": "Your AM and PM routine",
-    "sent": 4800,
-    "sent_12m": 3143,
-    "opened": 2383,
-    "clicked": 374,
+    "sent": 4798,
+    "sent_12m": 3117,
+    "opened": 2378,
+    "clicked": 395,
     "orders": 0,
     "revenue": 0.0
    },
    {
     "email_id": "P3",
     "name": "How is your skin?",
-    "sent": 7138,
-    "sent_12m": 4954,
-    "opened": 3404,
-    "clicked": 731,
+    "sent": 7274,
+    "sent_12m": 5020,
+    "opened": 3458,
+    "clicked": 707,
     "orders": 0,
     "revenue": 0.0
    },
    {
     "email_id": "P4",
     "name": "Pairs well with",
-    "sent": 4477,
-    "sent_12m": 2996,
-    "opened": 1893,
-    "clicked": 260,
-    "orders": 34,
-    "revenue": 1839.0
+    "sent": 4501,
+    "sent_12m": 2987,
+    "opened": 1897,
+    "clicked": 277,
+    "orders": 26,
+    "revenue": 1345.0
    },
    {
     "email_id": "P5",
     "name": "Give $10, get $10",
-    "sent": 4191,
-    "sent_12m": 2830,
-    "opened": 1650,
-    "clicked": 174,
+    "sent": 4211,
+    "sent_12m": 2840,
+    "opened": 1668,
+    "clicked": 159,
     "orders": 0,
     "revenue": 0.0
    }
@@ -631,42 +631,42 @@
    {
     "email_id": "R1",
     "name": "Running low?",
-    "sent": 5575,
-    "sent_12m": 4007,
-    "opened": 2936,
-    "clicked": 934,
-    "orders": 300,
-    "revenue": 15444.0
+    "sent": 5726,
+    "sent_12m": 4115,
+    "opened": 2994,
+    "clicked": 917,
+    "orders": 332,
+    "revenue": 17623.0
    },
    {
     "email_id": "R2",
     "name": "Your refill, one tap away",
-    "sent": 4763,
-    "sent_12m": 3461,
-    "opened": 2216,
-    "clicked": 507,
-    "orders": 143,
-    "revenue": 7959.0
+    "sent": 4898,
+    "sent_12m": 3571,
+    "opened": 2304,
+    "clicked": 526,
+    "orders": 141,
+    "revenue": 7906.0
    }
   ],
   "vip": [
    {
     "email_id": "V1",
     "name": "You're a Dewly VIP",
-    "sent": 255,
-    "sent_12m": 197,
-    "opened": 173,
-    "clicked": 49,
+    "sent": 299,
+    "sent_12m": 234,
+    "opened": 210,
+    "clicked": 60,
     "orders": 0,
     "revenue": 0.0
    },
    {
     "email_id": "V2",
     "name": "Early access, before everyone",
-    "sent": 248,
-    "sent_12m": 195,
-    "opened": 130,
-    "clicked": 28,
+    "sent": 288,
+    "sent_12m": 226,
+    "opened": 170,
+    "clicked": 46,
     "orders": 0,
     "revenue": 0.0
    }
@@ -677,326 +677,315 @@
     "name": "Offer: your code",
     "sent": 26525,
     "sent_12m": 16299,
-    "opened": 15497,
-    "clicked": 3148,
-    "orders": 796,
-    "revenue": 36026.1
+    "opened": 15253,
+    "clicked": 3125,
+    "orders": 811,
+    "revenue": 37588.5
    },
    {
     "email_id": "WPE",
     "name": "Product education: the product you're looking at",
-    "sent": 5063,
-    "sent_12m": 3088,
-    "opened": 2781,
-    "clicked": 543,
-    "orders": 150,
-    "revenue": 4967.1
+    "sent": 5006,
+    "sent_12m": 3051,
+    "opened": 2709,
+    "clicked": 538,
+    "orders": 125,
+    "revenue": 4039.2
    },
    {
     "email_id": "WPO",
     "name": "Objections, reviews and a cross-sell",
-    "sent": 4647,
-    "sent_12m": 2835,
-    "opened": 2431,
-    "clicked": 449,
-    "orders": 111,
-    "revenue": 3704.4
+    "sent": 4595,
+    "sent_12m": 2807,
+    "opened": 2390,
+    "clicked": 440,
+    "orders": 113,
+    "revenue": 3681.0
+   },
+   {
+    "email_id": "WCB1",
+    "name": "Your code works on your cart",
+    "sent": 4596,
+    "sent_12m": 2787,
+    "opened": 2761,
+    "clicked": 823,
+    "orders": 348,
+    "revenue": 14487.3
+   },
+   {
+    "email_id": "WCB2",
+    "name": "Questions before you buy?",
+    "sent": 4235,
+    "sent_12m": 2554,
+    "opened": 2215,
+    "clicked": 431,
+    "orders": 156,
+    "revenue": 6541.0
    },
    {
     "email_id": "WBE",
     "name": "Brand education: the myth we hear most",
-    "sent": 19275,
-    "sent_12m": 11877,
-    "opened": 8926,
-    "clicked": 1112,
-    "orders": 161,
-    "revenue": 7647.3
+    "sent": 19319,
+    "sent_12m": 11921,
+    "opened": 8944,
+    "clicked": 1161,
+    "orders": 163,
+    "revenue": 7373.7
    },
    {
     "email_id": "WOH",
     "name": "Objection handling: what's stopping you?",
-    "sent": 905,
-    "sent_12m": 553,
-    "opened": 476,
-    "clicked": 145,
-    "orders": 25,
-    "revenue": 1007.1
+    "sent": 994,
+    "sent_12m": 595,
+    "opened": 493,
+    "clicked": 130,
+    "orders": 14,
+    "revenue": 658.8
    },
    {
     "email_id": "WNA",
     "name": "A different angle: shop by skin concern",
-    "sent": 18082,
-    "sent_12m": 11151,
-    "opened": 7156,
-    "clicked": 829,
-    "orders": 99,
-    "revenue": 4519.8
+    "sent": 18110,
+    "sent_12m": 11206,
+    "opened": 7169,
+    "clicked": 880,
+    "orders": 144,
+    "revenue": 6409.8
    },
    {
     "email_id": "S2",
     "name": "Problem to solution",
-    "sent": 24607,
-    "sent_12m": 15120,
-    "opened": 10371,
-    "clicked": 1078,
-    "orders": 174,
-    "revenue": 7858.8
+    "sent": 23593,
+    "sent_12m": 14505,
+    "opened": 9961,
+    "clicked": 1006,
+    "orders": 164,
+    "revenue": 7472.7
    },
    {
     "email_id": "S3",
     "name": "Positioning: why Dewly over the rest",
-    "sent": 24228,
-    "sent_12m": 14915,
-    "opened": 9671,
-    "clicked": 943,
-    "orders": 144,
-    "revenue": 6444.9
+    "sent": 23924,
+    "sent_12m": 14720,
+    "opened": 9729,
+    "clicked": 968,
+    "orders": 182,
+    "revenue": 9219.6
    },
    {
     "email_id": "S4",
     "name": "Relationship: the brand story",
-    "sent": 23930,
-    "sent_12m": 14740,
-    "opened": 9112,
-    "clicked": 802,
-    "orders": 117,
-    "revenue": 5020.2
+    "sent": 23645,
+    "sent_12m": 14573,
+    "opened": 8996,
+    "clicked": 769,
+    "orders": 109,
+    "revenue": 5156.1
    },
    {
     "email_id": "S5",
     "name": "Proof: one review that says it all",
-    "sent": 23552,
-    "sent_12m": 14539,
-    "opened": 9207,
-    "clicked": 1031,
-    "orders": 210,
-    "revenue": 9869.9
+    "sent": 23362,
+    "sent_12m": 14412,
+    "opened": 9169,
+    "clicked": 1010,
+    "orders": 221,
+    "revenue": 9686.7
    },
    {
     "email_id": "S6",
     "name": "Offer reminder: code ends tomorrow",
-    "sent": 22715,
-    "sent_12m": 14092,
-    "opened": 9770,
-    "clicked": 1432,
-    "orders": 381,
-    "revenue": 17631.3
+    "sent": 22941,
+    "sent_12m": 14208,
+    "opened": 9794,
+    "clicked": 1366,
+    "orders": 398,
+    "revenue": 17765.1
    }
   ],
   "winback": [
    {
     "email_id": "X1",
     "name": "We saved your routine",
-    "sent": 3594,
-    "sent_12m": 2680,
-    "opened": 1437,
-    "clicked": 234,
-    "orders": 93,
-    "revenue": 4723.0
+    "sent": 3666,
+    "sent_12m": 2764,
+    "opened": 1429,
+    "clicked": 250,
+    "orders": 99,
+    "revenue": 5452.0
    },
    {
     "email_id": "X2",
     "name": "What changed?",
-    "sent": 3391,
-    "sent_12m": 2548,
-    "opened": 1196,
-    "clicked": 137,
-    "orders": 39,
-    "revenue": 2078.0
+    "sent": 3417,
+    "sent_12m": 2586,
+    "opened": 1164,
+    "clicked": 165,
+    "orders": 45,
+    "revenue": 2592.0
    },
    {
     "email_id": "X3",
     "name": "15% to come back",
-    "sent": 3142,
-    "sent_12m": 2389,
-    "opened": 1181,
-    "clicked": 224,
-    "orders": 64,
-    "revenue": 2993.7
+    "sent": 3161,
+    "sent_12m": 2422,
+    "opened": 1206,
+    "clicked": 249,
+    "orders": 68,
+    "revenue": 3035.35
    }
   ]
  },
  "welcome": {
   "entered": 26525,
-  "buyers": 2368,
-  "recovered_in_window": 776
+  "buyers": 2948,
+  "recovered_in_window": 0
  },
- "reviews": 403,
- "referrals": 73,
+ "reviews": 396,
+ "referrals": 65,
  "quiz_answers": {
-  "dryness": 1474,
-  "breakouts": 1462,
-  "dullness": 1046,
-  "sensitivity": 845
+  "dryness": 1492,
+  "breakouts": 1440,
+  "dullness": 1056,
+  "sensitivity": 853
  },
  "welcome_map": {
   "entered": 14602,
   "all_sources": 26525,
   "emails": {
-   "C1": {
-    "sent": 1476,
-    "opened": 752,
-    "clicked": 164,
-    "orders": 84,
-    "revenue": 3414.9
-   },
-   "C2": {
-    "sent": 1351,
-    "opened": 599,
-    "clicked": 91,
-    "orders": 54,
-    "revenue": 2178.5
-   },
-   "C3": {
-    "sent": 1139,
-    "opened": 507,
-    "clicked": 63,
-    "orders": 36,
-    "revenue": 1632.3
-   },
-   "K1": {
-    "sent": 1479,
-    "opened": 803,
-    "clicked": 252,
-    "orders": 134,
-    "revenue": 5247.1
-   },
-   "K2": {
-    "sent": 1305,
-    "opened": 619,
-    "clicked": 114,
-    "orders": 72,
-    "revenue": 3127.2
-   },
-   "K3": {
-    "sent": 1144,
-    "opened": 520,
-    "clicked": 74,
-    "orders": 36,
-    "revenue": 1231.7
-   },
    "S2": {
-    "sent": 13508,
-    "opened": 5678,
-    "clicked": 616,
-    "orders": 98,
-    "revenue": 4451.4
+    "sent": 12961,
+    "opened": 5429,
+    "clicked": 565,
+    "orders": 94,
+    "revenue": 4568.4
    },
    "S3": {
-    "sent": 13295,
-    "opened": 5330,
+    "sent": 13168,
+    "opened": 5372,
     "clicked": 554,
-    "orders": 83,
-    "revenue": 3888.0
+    "orders": 104,
+    "revenue": 5212.8
    },
    "S4": {
-    "sent": 13116,
-    "opened": 4999,
-    "clicked": 447,
-    "orders": 64,
-    "revenue": 2784.6
+    "sent": 13008,
+    "opened": 4926,
+    "clicked": 426,
+    "orders": 54,
+    "revenue": 2463.3
    },
    "S5": {
-    "sent": 12893,
-    "opened": 4982,
-    "clicked": 568,
-    "orders": 118,
-    "revenue": 5670.9
+    "sent": 12859,
+    "opened": 4981,
+    "clicked": 530,
+    "orders": 119,
+    "revenue": 5073.3
    },
    "S6": {
-    "sent": 12047,
-    "opened": 5205,
-    "clicked": 751,
-    "orders": 187,
-    "revenue": 9189.4
+    "sent": 12649,
+    "opened": 5376,
+    "clicked": 768,
+    "orders": 238,
+    "revenue": 10732.5
    },
    "W1": {
     "sent": 14602,
-    "opened": 8516,
-    "clicked": 1810,
-    "orders": 448,
-    "revenue": 20620.8
+    "opened": 8372,
+    "clicked": 1790,
+    "orders": 469,
+    "revenue": 21344.4
    },
    "WBE": {
-    "sent": 10474,
-    "opened": 4852,
-    "clicked": 629,
-    "orders": 87,
-    "revenue": 4308.3
+    "sent": 10552,
+    "opened": 4976,
+    "clicked": 633,
+    "orders": 89,
+    "revenue": 3852.0
+   },
+   "WCB1": {
+    "sent": 2610,
+    "opened": 1559,
+    "clicked": 449,
+    "orders": 169,
+    "revenue": 7228.8
+   },
+   "WCB2": {
+    "sent": 2433,
+    "opened": 1255,
+    "clicked": 242,
+    "orders": 85,
+    "revenue": 3555.0
    },
    "WNA": {
-    "sent": 9797,
-    "opened": 3875,
-    "clicked": 465,
-    "orders": 53,
-    "revenue": 2358.0
+    "sent": 9894,
+    "opened": 3855,
+    "clicked": 485,
+    "orders": 74,
+    "revenue": 3236.4
    },
    "WOH": {
-    "sent": 512,
-    "opened": 262,
-    "clicked": 84,
-    "orders": 17,
-    "revenue": 692.1
+    "sent": 542,
+    "opened": 277,
+    "clicked": 77,
+    "orders": 9,
+    "revenue": 416.7
    },
    "WPE": {
-    "sent": 2895,
-    "opened": 1576,
-    "clicked": 297,
-    "orders": 82,
-    "revenue": 2599.2
+    "sent": 2802,
+    "opened": 1533,
+    "clicked": 306,
+    "orders": 71,
+    "revenue": 2339.1
    },
    "WPO": {
-    "sent": 2670,
-    "opened": 1381,
-    "clicked": 254,
-    "orders": 64,
-    "revenue": 2153.7
+    "sent": 2567,
+    "opened": 1319,
+    "clicked": 237,
+    "orders": 54,
+    "revenue": 1711.8
    }
   },
-  "bought_first_hour": 448,
-  "decided": 14154,
-  "pathA": 2895,
-  "pathA_bought": 356,
+  "bought_first_hour": 469,
+  "decided": 14133,
+  "pathA": 2802,
+  "pathA_bought": 295,
   "pathB": 774,
-  "pathB_bought": 150,
-  "pathC": 10485,
-  "pathC_bought": 845,
-  "A_to_cart": 119,
-  "A_objections": 2680,
-  "C_engaged": 517,
-  "C_new_angle": 9820,
-  "moved_to_cart": 2097,
-  "series_entered": 13508,
+  "pathB_bought": 102,
+  "pathC": 10557,
+  "pathC_bought": 763,
+  "A_to_cart": 155,
+  "A_objections": 2576,
+  "C_engaged": 544,
+  "C_new_angle": 9919,
+  "moved_to_cart": 2069,
+  "series_entered": 12961,
   "outcomes": {
-   "bought": 1799,
-   "hidden_buyer": 1005,
-   "engaged": 7380,
-   "unengaged": 4048,
-   "unsubscribed": 370
+   "bought": 1629,
+   "hidden_buyer": 1366,
+   "engaged": 7008,
+   "unengaged": 4239,
+   "unsubscribed": 360
   },
-  "second_order": 566,
+  "second_order": 539,
   "first_order_by_source": {
-   "welcome": 1312,
-   "checkout": 246,
-   "cart": 179,
-   "browse": 62
+   "welcome": 1629
   }
  },
  "welcome_stories": [
   {
    "name": "Maya",
-   "id": "C02371",
+   "id": "C03088",
    "source": "popup",
    "concern": "",
    "path": "product",
-   "branch": "objections",
+   "branch": "",
    "outcome": "bought",
-   "state": "GA",
+   "state": "MI",
    "timeline": [
     {
-     "h": -0.08,
+     "h": -0.03,
      "k": "viewed_product",
-     "p": "P01",
+     "p": "P04",
      "d": "signup session"
     },
     {
@@ -1013,90 +1002,89 @@
      "d": "sent"
     },
     {
-     "h": 0.72,
+     "h": 0.57,
      "k": "viewed_product",
-     "p": "P04",
+     "p": "P03",
      "d": ""
     },
     {
-     "h": 0.79,
+     "h": 0.62,
      "k": "viewed_product",
      "p": "P02",
      "d": ""
     },
     {
-     "h": 1.68,
-     "k": "email",
-     "p": "WPE",
-     "f": "welcome",
-     "d": "opened"
+     "h": 0.68,
+     "k": "viewed_product",
+     "p": "P01",
+     "d": ""
     },
     {
-     "h": 21.96,
+     "h": 1.53,
      "k": "email",
-     "p": "WPO",
+     "p": "WPE",
      "f": "welcome",
      "d": "ordered"
     },
     {
-     "h": 22.03,
+     "h": 1.7,
      "k": "viewed_product",
-     "p": "P06",
+     "p": "P03",
      "d": ""
     },
     {
-     "h": 22.07,
+     "h": 1.91,
      "k": "added_to_cart",
-     "p": "P02",
-     "d": "O000395"
+     "p": "P01",
+     "d": "O000468"
     },
     {
-     "h": 22.1,
+     "h": 1.95,
      "k": "started_checkout",
-     "p": "P02",
-     "d": "O000395"
+     "p": "P01",
+     "d": "O000468"
     },
     {
-     "h": 22.13,
+     "h": 1.97,
      "k": "placed_order",
-     "p": "P02",
-     "d": "O000395"
+     "p": "P01",
+     "d": "O000468"
     },
     {
-     "h": 107.43,
+     "h": 89.1,
      "k": "order_delivered",
-     "p": "P02",
-     "d": "O000395"
+     "p": "P01",
+     "d": "O000468"
     },
     {
-     "h": 117.55,
+     "h": 123.27,
      "k": "email",
      "p": "P1",
      "f": "post_purchase",
      "d": "sent"
     },
     {
-     "h": 189.98,
+     "h": 194.92,
      "k": "email",
      "p": "P2",
      "f": "post_purchase",
      "d": "sent"
     }
    ],
-   "second_order_days": 39.0
+   "second_order_days": 127.3
   },
   {
    "name": "Jordan",
-   "id": "C05834",
+   "id": "C02746",
    "source": "popup",
    "concern": "",
    "path": "cart",
    "branch": "",
    "outcome": "bought",
-   "state": "TN",
+   "state": "TX",
    "timeline": [
     {
-     "h": -0.07,
+     "h": -0.03,
      "k": "viewed_product",
      "p": "P06",
      "d": "signup session"
@@ -1115,77 +1103,89 @@
      "d": "clicked"
     },
     {
-     "h": 0.09,
+     "h": 0.07,
      "k": "viewed_product",
-     "p": "P01",
+     "p": "P03",
      "d": ""
     },
     {
-     "h": 0.18,
+     "h": 0.1,
      "k": "added_to_cart",
-     "p": "P01",
+     "p": "P03",
      "d": ""
     },
     {
-     "h": 1.18,
+     "h": 1.1,
      "k": "email",
-     "p": "C1",
-     "f": "cart",
+     "p": "WCB1",
+     "f": "welcome",
      "d": "ordered"
     },
     {
-     "h": 2.56,
+     "h": 1.12,
+     "k": "viewed_product",
+     "p": "P03",
+     "d": ""
+    },
+    {
+     "h": 1.15,
+     "k": "viewed_product",
+     "p": "P06",
+     "d": ""
+    },
+    {
+     "h": 1.28,
      "k": "added_to_cart",
-     "p": "P01",
-     "d": "O001154"
+     "p": "P03",
+     "d": "O000476"
     },
     {
-     "h": 2.61,
+     "h": 1.32,
      "k": "started_checkout",
-     "p": "P01",
-     "d": "O001154"
+     "p": "P03",
+     "d": "O000476"
     },
     {
-     "h": 2.63,
+     "h": 1.34,
      "k": "placed_order",
-     "p": "P01",
-     "d": "O001154"
+     "p": "P03",
+     "d": "O000476"
     },
     {
-     "h": 112.51,
+     "h": 140.68,
      "k": "order_delivered",
-     "p": "P01",
-     "d": "O001154"
+     "p": "P03",
+     "d": "O000476"
     },
     {
-     "h": 146.63,
+     "h": 161.72,
      "k": "email",
      "p": "P1",
      "f": "post_purchase",
-     "d": "opened"
+     "d": "sent"
     },
     {
-     "h": 218.38,
+     "h": 233.89,
      "k": "email",
      "p": "P2",
      "f": "post_purchase",
-     "d": "opened"
+     "d": "sent"
     }
    ],
-   "second_order_days": 79.6
+   "second_order_days": 64.8
   },
   {
    "name": "Priya",
-   "id": "C19584",
+   "id": "C18085",
    "source": "popup",
-   "concern": "dullness",
+   "concern": "",
    "path": "brand",
    "branch": "new_angle",
    "outcome": "bought",
-   "state": "TN",
+   "state": "MI",
    "timeline": [
     {
-     "h": -0.02,
+     "h": -0.07,
      "k": "viewed_product",
      "p": "P02",
      "d": "signup session"
@@ -1201,219 +1201,185 @@
      "k": "email",
      "p": "W1",
      "f": "welcome",
-     "d": "opened"
-    },
-    {
-     "h": 13.51,
-     "k": "email",
-     "p": "WBE",
-     "f": "welcome",
-     "d": "opened"
-    },
-    {
-     "h": 37.76,
-     "k": "email",
-     "p": "WNA",
-     "f": "welcome",
-     "d": "clicked"
-    },
-    {
-     "h": 37.77,
-     "k": "answered_quiz",
-     "p": "",
-     "d": "dullness"
-    },
-    {
-     "h": 37.92,
-     "k": "viewed_product",
-     "p": "P01",
-     "d": ""
-    },
-    {
-     "h": 37.97,
-     "k": "added_to_cart",
-     "p": "P01",
-     "d": ""
-    },
-    {
-     "h": 38.97,
-     "k": "email",
-     "p": "C1",
-     "f": "cart",
      "d": "sent"
     },
     {
-     "h": 62.97,
+     "h": 14.38,
      "k": "email",
-     "p": "C2",
-     "f": "cart",
-     "d": "opened"
+     "p": "WBE",
+     "f": "welcome",
+     "d": "sent"
     },
     {
-     "h": 110.97,
+     "h": 38.47,
      "k": "email",
-     "p": "C3",
-     "f": "cart",
-     "d": "opened"
+     "p": "WNA",
+     "f": "welcome",
+     "d": "sent"
     },
     {
-     "h": 133.84,
+     "h": 62.22,
      "k": "email",
      "p": "S2",
      "f": "welcome",
-     "d": "opened"
+     "d": "sent"
     },
     {
-     "h": 157.69,
+     "h": 87.25,
      "k": "email",
      "p": "S3",
      "f": "welcome",
      "d": "opened"
     },
     {
-     "h": 181.56,
+     "h": 111.45,
      "k": "email",
      "p": "S4",
      "f": "welcome",
      "d": "opened"
     },
     {
-     "h": 205.47,
+     "h": 159.48,
      "k": "email",
      "p": "S5",
      "f": "welcome",
      "d": "sent"
     },
     {
-     "h": 229.91,
+     "h": 207.18,
      "k": "email",
      "p": "S6",
      "f": "welcome",
      "d": "ordered"
     },
     {
-     "h": 230.09,
-     "k": "viewed_product",
-     "p": "P03",
-     "d": ""
-    },
-    {
-     "h": 230.11,
+     "h": 207.52,
      "k": "viewed_product",
      "p": "P02",
      "d": ""
     },
     {
-     "h": 230.41,
+     "h": 207.54,
+     "k": "viewed_product",
+     "p": "P03",
+     "d": ""
+    },
+    {
+     "h": 207.65,
      "k": "added_to_cart",
-     "p": "P05",
-     "d": "O005653"
+     "p": "P03",
+     "d": "O005629"
     },
     {
-     "h": 230.45,
+     "h": 207.68,
      "k": "started_checkout",
-     "p": "P05",
-     "d": "O005653"
+     "p": "P03",
+     "d": "O005629"
     },
     {
-     "h": 230.48,
+     "h": 207.71,
      "k": "placed_order",
-     "p": "P05",
-     "d": "O005653"
+     "p": "P03",
+     "d": "O005629"
     }
    ],
-   "second_order_days": 99.7
+   "second_order_days": 41.3
   }
  ],
  "segments": [
   {
    "stage": "Subscriber, no order",
-   "count": 16861
+   "count": 16873
   },
   {
    "stage": "Unsubscribed, no order",
-   "count": 4664
+   "count": 4652
   },
   {
    "stage": "Lapsed",
-   "count": 2195
+   "count": 2199
   },
   {
    "stage": "Inactive",
-   "count": 1460
+   "count": 1463
   },
   {
    "stage": "Active",
-   "count": 657
+   "count": 664
   },
   {
    "stage": "At risk",
-   "count": 350
+   "count": 366
   },
   {
    "stage": "New customer",
-   "count": 338
+   "count": 308
   }
  ],
  "vip": [
   {
    "tier": "Member",
-   "count": 4223
+   "count": 4168
   },
   {
    "tier": "Insider",
-   "count": 586
+   "count": 602
   },
   {
    "tier": "VIP",
-   "count": 191
+   "count": 230
   }
  ],
  "rfm_grid": [
   {
    "r": 1,
    "f": 1,
-   "n": 804
+   "n": 786
   },
   {
    "r": 1,
    "f": 2,
-   "n": 139
+   "n": 158
   },
   {
    "r": 1,
    "f": 3,
-   "n": 38
+   "n": 43
   },
   {
    "r": 1,
    "f": 4,
-   "n": 19
+   "n": 12
+  },
+  {
+   "r": 1,
+   "f": 5,
+   "n": 1
   },
   {
    "r": 2,
    "f": 1,
-   "n": 699
+   "n": 703
   },
   {
    "r": 2,
    "f": 2,
-   "n": 186
+   "n": 155
   },
   {
    "r": 2,
    "f": 3,
-   "n": 61
+   "n": 70
   },
   {
    "r": 2,
    "f": 4,
-   "n": 43
+   "n": 63
   },
   {
    "r": 2,
    "f": 5,
-   "n": 11
+   "n": 9
   },
   {
    "r": 3,
@@ -1423,32 +1389,32 @@
   {
    "r": 3,
    "f": 2,
-   "n": 187
+   "n": 192
   },
   {
    "r": 3,
    "f": 3,
-   "n": 54
+   "n": 61
   },
   {
    "r": 3,
    "f": 4,
-   "n": 55
+   "n": 54
   },
   {
    "r": 3,
    "f": 5,
-   "n": 24
+   "n": 13
   },
   {
    "r": 4,
    "f": 1,
-   "n": 678
+   "n": 654
   },
   {
    "r": 4,
    "f": 2,
-   "n": 158
+   "n": 178
   },
   {
    "r": 4,
@@ -1463,83 +1429,83 @@
   {
    "r": 4,
    "f": 5,
-   "n": 32
+   "n": 36
   },
   {
    "r": 5,
    "f": 1,
-   "n": 602
+   "n": 591
   },
   {
    "r": 5,
    "f": 2,
-   "n": 198
+   "n": 192
   },
   {
    "r": 5,
    "f": 3,
-   "n": 90
+   "n": 78
   },
   {
    "r": 5,
    "f": 4,
-   "n": 75
+   "n": 87
   },
   {
    "r": 5,
    "f": 5,
-   "n": 35
+   "n": 52
   }
  ],
  "cohorts": [
   {
    "cohort": "2024 Q4",
-   "customers": 139,
-   "repeat_60": 0.1727,
-   "repeat_90": 0.2662,
-   "repeat_180": 0.3094
+   "customers": 127,
+   "repeat_60": 0.1969,
+   "repeat_90": 0.3307,
+   "repeat_180": 0.3858
   },
   {
    "cohort": "2025 Q1",
-   "customers": 370,
-   "repeat_60": 0.1838,
-   "repeat_90": 0.2946,
-   "repeat_180": 0.3243
+   "customers": 324,
+   "repeat_60": 0.1975,
+   "repeat_90": 0.2963,
+   "repeat_180": 0.3765
   },
   {
    "cohort": "2025 Q2",
-   "customers": 441,
-   "repeat_60": 0.1791,
-   "repeat_90": 0.2766,
-   "repeat_180": 0.3265
+   "customers": 517,
+   "repeat_60": 0.2166,
+   "repeat_90": 0.3075,
+   "repeat_180": 0.3617
   },
   {
    "cohort": "2025 Q3",
-   "customers": 583,
-   "repeat_60": 0.1852,
-   "repeat_90": 0.3173,
-   "repeat_180": 0.3979
+   "customers": 575,
+   "repeat_60": 0.2261,
+   "repeat_90": 0.32,
+   "repeat_180": 0.367
   },
   {
    "cohort": "2025 Q4",
-   "customers": 669,
-   "repeat_60": 0.2018,
-   "repeat_90": 0.2945,
-   "repeat_180": 0.3587
+   "customers": 732,
+   "repeat_60": 0.2049,
+   "repeat_90": 0.2869,
+   "repeat_180": 0.347
   },
   {
    "cohort": "2026 Q1",
-   "customers": 702,
-   "repeat_60": 0.1952,
-   "repeat_90": 0.2877,
-   "repeat_180": 0.3462
+   "customers": 750,
+   "repeat_60": 0.2107,
+   "repeat_90": 0.3,
+   "repeat_180": 0.3667
   },
   {
    "cohort": "2026 Q2",
-   "customers": 316,
-   "repeat_60": 0.212,
-   "repeat_90": 0.3006,
-   "repeat_180": 0.3481
+   "customers": 280,
+   "repeat_60": 0.1857,
+   "repeat_90": 0.2679,
+   "repeat_180": 0.3179
   }
  ],
  "products": [
@@ -1550,8 +1516,8 @@
    "price": 22,
    "unit_cost": 6.2,
    "days_supply": 60,
-   "units": 1679,
-   "first_order_units": 1029
+   "units": 1762,
+   "first_order_units": 1037
   },
   {
    "id": "P02",
@@ -1560,8 +1526,8 @@
    "price": 38,
    "unit_cost": 10.6,
    "days_supply": 45,
-   "units": 2962,
-   "first_order_units": 1783
+   "units": 2987,
+   "first_order_units": 1765
   },
   {
    "id": "P03",
@@ -1570,8 +1536,8 @@
    "price": 32,
    "unit_cost": 9.0,
    "days_supply": 60,
-   "units": 2141,
-   "first_order_units": 1302
+   "units": 2244,
+   "first_order_units": 1312
   },
   {
    "id": "P04",
@@ -1580,8 +1546,8 @@
    "price": 28,
    "unit_cost": 8.4,
    "days_supply": 45,
-   "units": 1422,
-   "first_order_units": 840
+   "units": 1457,
+   "first_order_units": 826
   },
   {
    "id": "P05",
@@ -1590,8 +1556,8 @@
    "price": 42,
    "unit_cost": 12.6,
    "days_supply": 75,
-   "units": 993,
-   "first_order_units": 592
+   "units": 1045,
+   "first_order_units": 626
   },
   {
    "id": "P06",
@@ -1600,8 +1566,8 @@
    "price": 26,
    "unit_cost": 7.3,
    "days_supply": 90,
-   "units": 1041,
-   "first_order_units": 629
+   "units": 976,
+   "first_order_units": 567
   },
   {
    "id": "P07",
@@ -1610,8 +1576,8 @@
    "price": 79,
    "unit_cost": 25.8,
    "days_supply": 60,
-   "units": 850,
-   "first_order_units": 499
+   "units": 942,
+   "first_order_units": 567
   }
  ]
 }

@@ -21,20 +21,19 @@ const N = {
   PB: { x: BX, y: 330, w: 170, h: 62, kind: 'pathB', t: 'Path B · Adds to cart', s: `cart or checkout · ${fmt(M.pathB)}` },
   PC: { x: CCX, y: 330, w: 220, h: 62, kind: 'pathC', t: 'Path C · No further action', s: `no browse, no cart · ${fmt(M.pathC)}` },
   WPE: { x: AX, y: 420, w: 170, h: 50, kind: 'email', id: 'WPE', t: 'Product education', s: '1 hour after browsing' },
-  C1: { x: BX, y: 420, w: 170, h: 50, kind: 'cart', id: 'C1', t: 'Cart reminder', s: 'cart flow · 1 hour later' },
+  WAITB0: { x: BX, y: 428, w: 170, h: 28, kind: 'wait', t: 'Wait 1 hour after the cart' },
   WBE: { x: CCX, y: 420, w: 220, h: 50, kind: 'email', id: 'WBE', t: 'Brand education: a myth', s: 'same day, 5 hours in' },
   WAITA: { x: AX, y: 488, w: 160, h: 28, kind: 'wait', t: 'Wait until 10am next day' },
-  WAITB: { x: BX, y: 488, w: 160, h: 28, kind: 'wait', t: 'Wait 1 day' },
   WAITC: { x: CCX, y: 488, w: 180, h: 28, kind: 'wait', t: 'Wait until 10am next day' },
   SPLITA: { x: AX, y: 534, w: 160, h: 38, kind: 'split', t: 'Added to cart?' },
-  C2: { x: BX, y: 534, w: 170, h: 50, kind: 'cart', id: 'C2', t: 'Reassurance + objections', s: 'cart flow · day 1' },
+  WCB1: { x: BX, y: 534, w: 170, h: 50, kind: 'email', id: 'WCB1', t: 'Your code works on your cart', s: 'the items they left' },
   SPLITC: { x: CCX, y: 534, w: 200, h: 38, kind: 'split', t: 'Clicked the brand email?' },
   WPO: { x: AX, y: 604, w: 170, h: 50, kind: 'email', id: 'WPO', t: 'Objections + reviews', s: 'plus a cross-sell' },
-  WAITB2: { x: BX, y: 604, w: 160, h: 28, kind: 'wait', t: 'Wait 2 days' },
+  WAITB: { x: BX, y: 604, w: 160, h: 28, kind: 'wait', t: 'Wait until 10am next day' },
   WOH: { x: 435, y: 604, w: 108, h: 50, kind: 'email', id: 'WOH', t: 'Objection handling', s: 'tap to answer' },
   WNA: { x: 547, y: 604, w: 108, h: 50, kind: 'email', id: 'WNA', t: 'A new angle', s: 'shop by concern' },
-  C3: { x: BX, y: 650, w: 170, h: 50, kind: 'cart', id: 'C3', t: 'Last reminder', s: 'cart flow · day 3' },
-  SERIES: { x: CX, y: 730, w: 440, h: 32, kind: 'head', t: 'No order yet: welcome nurture series, inside 10 days' },
+  WCB2: { x: BX, y: 650, w: 170, h: 50, kind: 'email', id: 'WCB2', t: 'Questions before you buy?', s: 'shipping, returns, reviews' },
+  SERIES: { x: CX, y: 724, w: 460, h: 40, kind: 'head', t: 'No order yet: welcome nurture series, inside 10 days', s: 'before each email: added to cart since the last one? then the Path B emails go first' },
   S2: { x: CX, y: 780, w: 360, h: 46, kind: 'email', id: 'S2', t: 'Day 2 · Problem to solution', s: sub('S2') },
   S3: { x: CX, y: 836, w: 360, h: 46, kind: 'email', id: 'S3', t: 'Day 4 · Positioning', s: sub('S3') },
   S4: { x: CX, y: 892, w: 360, h: 46, kind: 'email', id: 'S4', t: 'Day 5 · Relationship: brand story', s: sub('S4') },
@@ -61,14 +60,14 @@ const EDGES = [
   ['ENTRY', 'FILTER'], ['FILTER', 'W1'], ['W1', 'WAIT1'], ['WAIT1', 'DECIDE'],
   ['DECIDE', 'PA'], ['DECIDE', 'PB'], ['DECIDE', 'PC'],
   ['PA', 'WPE'], ['WPE', 'WAITA'], ['WAITA', 'SPLITA'], ['SPLITA', 'WPO', 'No', fmt(M.A_objections)],
-  ['PB', 'C1'], ['C1', 'WAITB'], ['WAITB', 'C2'], ['C2', 'WAITB2'], ['WAITB2', 'C3'],
+  ['PB', 'WAITB0'], ['WAITB0', 'WCB1'], ['WCB1', 'WAITB'], ['WAITB', 'WCB2'],
   ['PC', 'WBE'], ['WBE', 'WAITC'], ['WAITC', 'SPLITC'], ['SPLITC', 'WOH', 'Yes', fmt(M.C_engaged)], ['SPLITC', 'WNA', 'No', fmt(M.C_new_angle)],
-  ['WPO', 'SERIES'], ['C3', 'SERIES'], ['WOH', 'SERIES'], ['WNA', 'SERIES'],
+  ['WPO', 'SERIES'], ['WCB2', 'SERIES'], ['WOH', 'SERIES'], ['WNA', 'SERIES'],
   ['SERIES', 'S2'], ['S2', 'S3'], ['S3', 'S4'], ['S4', 'S5'], ['S5', 'S6'], ['S6', 'WAIT10'], ['WAIT10', 'SPLIT10'],
   ['SPLIT10', 'HIDDEN'], ['SPLIT10', 'ENG'], ['SPLIT10', 'LOW'],
 ].map(([a, b, label, n]) => ({ a, b, label, n, pts: elbow(a, b) }))
-// Path A shoppers who add to cart move across to the cart flow
-const A_TO_B = { a: 'SPLITA', b: 'C2', label: 'Yes', n: fmt(M.A_to_cart), pts: [[N.SPLITA.x + N.SPLITA.w / 2, 553], [N.C2.x - N.C2.w / 2 - 2, 553]] }
+// Path A shoppers who add to cart move across to the Path B emails, still inside welcome
+const A_TO_B = { a: 'SPLITA', b: 'WCB1', label: 'Yes', n: fmt(M.A_to_cart), pts: [[N.SPLITA.x + N.SPLITA.w / 2, 553], [N.WCB1.x - N.WCB1.w / 2 - 2, 553]] }
 EDGES.push(A_TO_B)
 const EDGE = Object.fromEntries(EDGES.map(e => [e.a + '>' + e.b, e]))
 const NEXT = {}
@@ -110,7 +109,6 @@ const decided = M.pathA + M.pathB + M.pathC
 const pA = M.pathA / decided, pB = M.pathB / decided
 const pAtoB = M.A_to_cart / (M.A_to_cart + M.A_objections)
 const pEngaged = M.C_engaged / (M.C_engaged + M.C_new_angle)
-const pBbuy = M.pathB_bought / M.pathB
 const o = M.outcomes, day10 = o.hidden_buyer + o.engaged + o.unengaged
 const ORDERED = o.bought
 function randomRoute() {
@@ -121,12 +119,11 @@ function randomRoute() {
   if (r < pA) {
     stops.push('WPE'); if (buy('WPE')) return { stops, end: 'buy' }
     stops.push('SPLITA')
-    if (Math.random() < pAtoB) { stops.push('C2', 'C3') }
+    if (Math.random() < pAtoB) { stops.push('WCB1'); if (buy('WCB1')) return { stops, end: 'buy' }; stops.push('WCB2'); if (buy('WCB2')) return { stops, end: 'buy' } }
     else { stops.push('WPO'); if (buy('WPO')) return { stops, end: 'buy' } }
   } else if (r < pA + pB) {
-    stops.push('C1')
-    if (Math.random() < pBbuy) { const k = Math.random(); if (k < 0.6) return { stops, end: 'buy' }; stops.push(k < 0.85 ? 'C2' : 'C3'); return { stops, end: 'buy' } }
-    stops.push('C3')
+    stops.push('WCB1'); if (buy('WCB1')) return { stops, end: 'buy' }
+    stops.push('WCB2'); if (buy('WCB2')) return { stops, end: 'buy' }
   } else {
     stops.push('WBE'); if (buy('WBE')) return { stops, end: 'buy' }
     const k = Math.random() < pEngaged ? 'WOH' : 'WNA'
@@ -148,13 +145,12 @@ function routePoints(r) {
 // three real pop-up subscribers, one per path
 const STORY_COLORS = ['var(--teal)', 'var(--coral)', 'var(--plum)']
 const STORY_END = 264
-const CART_NODE = { C1: 'C1', C2: 'C2', C3: 'C3', K1: 'C1', K2: 'C2', K3: 'C3' }
 const PATH_NAME = { product: 'Path A · browses', cart: 'Path B · adds to cart', brand: 'Path C · no further action' }
 const STORIES = S.welcome_stories.map((st, i) => {
   const wp = [{ h: 0, n: 'ENTRY' }]
   let bought = null
   for (const e of st.timeline) {
-    const node = e.k === 'email' ? (N[e.p] && e.f === 'welcome' ? e.p : CART_NODE[e.p]) : null
+    const node = e.k === 'email' && e.f === 'welcome' && N[e.p] ? e.p : null
     if (node && wp.at(-1).n !== node) wp.push({ h: e.h, n: node })
     if (e.k === 'placed_order') { bought = e.h; break }
   }
@@ -177,7 +173,6 @@ function storyPos(st, h) {
 
 const PRODUCT = Object.fromEntries(S.products.map(p => [p.id, p.name]))
 const EMAIL_LABEL = Object.fromEntries(Object.values(N).filter(n => n.id).map(n => [n.id, n.t.replace(/^Welcome email 1 · /, 'Welcome email 1: ')]))
-const RECOVERY = { C1: 'Cart reminder', C2: 'Cart: reassurance + objections', C3: 'Cart: last reminder', K1: 'Checkout reminder', K2: 'Checkout: shipping and returns', K3: 'Checkout: last reminder' }
 const when = h => { const d = Math.floor(h / 24), hr = Math.floor(h % 24), mi = Math.round((h * 60) % 60); return d ? `${d} day${d > 1 ? 's' : ''} ${hr}h in` : hr ? `${hr}h ${mi}m in` : `${mi} min in` }
 function storyLines(st) {
   const lines = []
@@ -185,12 +180,11 @@ function storyLines(st) {
     if (e.h > STORY_END) break
     if (e.k === 'email') {
       if (e.f === 'welcome') lines.push({ h: e.h, text: `${EMAIL_LABEL[e.p] || e.p} (${e.d})` })
-      else if (RECOVERY[e.p]) lines.push({ h: e.h, text: `${RECOVERY[e.p]} (${e.d}). Welcome waits.` })
     } else if (e.k === 'viewed_product' && e.d !== 'signup session') lines.push({ h: e.h, text: `Views ${PRODUCT[e.p] || e.p}` })
     else if (e.k === 'added_to_cart' && !e.d) lines.push({ h: e.h, text: `Adds ${PRODUCT[e.p] || e.p} to cart` })
     else if (e.k === 'answered_quiz') lines.push({ h: e.h, text: `Skin concern saved: ${e.d}` })
     else if (e.k === 'placed_order') {
-      lines.push({ h: e.h, text: `First order (${e.d}). Leaves welcome for post-purchase${st.second_order_days ? `, and orders again on day ${Math.round(st.second_order_days)}` : ''}.` })
+      lines.push({ h: e.h, text: `First order (${e.d}). Leaves welcome${st.second_order_days ? `. Later orders again, on day ${Math.round(st.second_order_days)}` : ''}.` })
       break
     }
   }
@@ -265,10 +259,10 @@ export function WelcomeDiagram({ onPick, picked }) {
       <div className="wf-grid">
         <div className="wf-svgwrap">
           <p className="note wf-swipe">Swipe sideways to see the whole flow.</p>
-          <svg viewBox="0 0 650 1250" className="wf-svg" role="img" aria-label="Welcome flow: pop-up sign-up, offer email, a one-hour behavioral decision into three paths (browses, adds to cart, no further action), then the nurture series, with an exit to post-purchase on order">
+          <svg viewBox="0 0 650 1250" className="wf-svg" role="img" aria-label="Welcome flow: pop-up sign-up, offer email, a one-hour behavioral decision into three paths (browses, adds to cart, no further action), each with its own welcome emails, then the nurture series, with an exit on order">
             <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--stone)" /></marker></defs>
             <rect x={RAIL.x - RAIL.w / 2} y={RAIL.y} width={RAIL.w} height={RAIL.h} rx="10" fill="var(--coralbg)" stroke="var(--coral)" strokeDasharray="4 3" />
-            <text transform={`translate(${RAIL.x + 4},${RAIL.y + RAIL.h / 2}) rotate(-90)`} textAnchor="middle" fontSize="11.5" fontWeight="700" fill="var(--coral)">Exit at any step: order → post-purchase, toward the second order · {fmt(ORDERED)} ordered · {fmt(M.second_order)} ordered again</text>
+            <text transform={`translate(${RAIL.x + 4},${RAIL.y + RAIL.h / 2}) rotate(-90)`} textAnchor="middle" fontSize="11.5" fontWeight="700" fill="var(--coral)">Exit at any step: places an order → leaves welcome · {fmt(ORDERED)} ordered</text>
             {EDGES.map((e, i) => (
               <g key={i}>
                 <polyline points={e.pts.map(p => p.join(',')).join(' ')} fill="none" stroke={e === A_TO_B ? 'var(--coral)' : 'var(--stone)'} strokeWidth="1.4" markerEnd="url(#ar)" />
@@ -291,7 +285,7 @@ export function WelcomeDiagram({ onPick, picked }) {
           {mode === 'all' ? (
             <>
               <h3>Each dot is a pop-up subscriber</h3>
-              <p>Dots take each path in the same share as the {fmt(M.entered)} pop-up subscribers in the data. A dot turns coral when that person orders, and leaves for post-purchase.</p>
+              <p>Dots take each path in the same share as the {fmt(M.entered)} pop-up subscribers in the data. A dot turns coral when that person orders and leaves the flow.</p>
               <div className="nums" style={{ gridTemplateColumns: 'repeat(2,minmax(0,1fr))' }}>
                 <div><b>{pct(M.pathA_bought / M.pathA)}</b><span>of Path A (browsers) ordered</span></div>
                 <div><b>{pct(M.pathB_bought / M.pathB)}</b><span>of Path B (cart) ordered</span></div>

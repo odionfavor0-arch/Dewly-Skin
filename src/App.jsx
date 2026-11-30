@@ -213,23 +213,22 @@ function Block({ b: [k, t, s] }) {
 }
 
 /* ---------------------------------------------------------------- welcome, branching */
-const CART = Object.fromEntries(FLOWS.find(f => f.key === 'cart').emails.map(e => [e.id, e]))
 const PATH_GROUPS = [
   ['all', 'Welcome email 1, for everyone', 'They signed up for an offer, so they get it straight away, with the code at the top.', ['W1']],
-  ['A', 'Path A · Browses', 'Viewed a product in the hour after email 1 but did not add it to cart. The next email is about that product, sent while they still have it in mind. If they then add to cart, they move to Path B.', ['WPE', 'WPO']],
-  ['B', 'Path B · Adds to cart', 'Added to cart or started checkout. They leave the browsing logic and the abandoned cart (or checkout) flow takes over. Welcome waits until that flow ends.', ['C1', 'C2', 'C3']],
+  ['A', 'Path A · Browses', 'Viewed a product in the hour after email 1 but did not add it to cart. The next email is about that product, sent while they still have it in mind. If they then add to cart, they move to the Path B emails.', ['WPE', 'WPO']],
+  ['B', 'Path B · Adds to cart', 'Added to cart or started checkout. They get welcome emails written for cart intent: the code on their cart, then answers to the doubts that stop people at checkout. Path A browsers who add to cart later move here too.', ['WCB1', 'WCB2']],
   ['C', 'Path C · No further action', 'Did not browse or add anything. They get brand education the same day, and whether they click it decides the next email.', ['WBE', 'WOH', 'WNA']],
   ['series', 'Welcome nurture series, for anyone still without an order', 'Whichever path they took, people without an order get the rest of the series inside 10 days. Email 1, the offer, was step one.', ['S2', 'S3', 'S4', 'S5', 'S6']],
 ]
 function WelcomeView({ flow }) {
   const [picked, setPicked] = useState('W1')
   const { M, ORDERED } = WELCOME_NUMBERS
-  const byId = { ...Object.fromEntries(flow.emails.map(e => [e.id, e])), ...CART }
+  const byId = Object.fromEntries(flow.emails.map(e => [e.id, e]))
   const pick = id => { setPicked(id); document.getElementById('email-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'center' }) }
   return (
     <>
       <h2>{flow.title}</h2>
-      <p>Subscribers don't all get the same sequence. Everyone gets the offer, then one behavioral decision sends each person down the path that fits what they did: browsing, adding to cart, or nothing yet. Anyone who orders leaves for post-purchase, where the work on the second order starts. {fmt(ORDERED)} of {fmt(M.entered)} pop-up subscribers ({pct(ORDERED / M.entered)}) ordered within the 10 days, and {fmt(M.second_order)} of them have already ordered again.</p>
+      <p>Subscribers don't all get the same sequence. Everyone gets the offer, then one behavioral decision sends each person down the path that fits what they did: browsing, adding to cart, or nothing yet. Every path stays inside this flow until the person orders. {fmt(ORDERED)} of {fmt(M.entered)} pop-up subscribers ({pct(ORDERED / M.entered)}) ordered within the 10 days, and {fmt(M.second_order)} of them have since ordered a second time.</p>
       <div className="scroll" style={{ marginBottom: 22 }}><table className="logic">
         <thead><tr><th>Component</th><th>How this flow handles it</th></tr></thead>
         <tbody>{flow.logic.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
@@ -241,7 +240,7 @@ function WelcomeView({ flow }) {
       {PATH_GROUPS.map(([k, title, note, ids]) => (
         <section key={k} style={{ marginBottom: 22 }}>
           <h3 style={{ fontSize: 20 }}>{title}</h3>
-          <p className="note" style={{ fontSize: 15 }}>{note}{k === 'B' && <> <a href="#flow-cart">See the full cart recovery flow</a>.</>}</p>
+          <p className="note" style={{ fontSize: 15 }}>{note}</p>
           <div className="grid2">{ids.map(id => <EmailCard key={id} e={byId[id]} on={picked === id} stats={M.emails[id]} />)}</div>
         </section>
       ))}
